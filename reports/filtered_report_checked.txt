@@ -31,37 +31,38 @@ DROP duplicate :: vless://4311aa80-7260-45e7-93bb-417a52324a0f@nl.fatvenv.space:
 DROP duplicate :: vless://4311aa80-7260-45e7-93bb-417a52324a0f@usa.fatvenv.space:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=usa.fatvenv.space&fp=chrome&pbk=b5wyXcCQs36TMrKnnqUBQwo9B01OmJpg8uFVq2bBxyc&sid=907424b5a0a3c2a1&packetEncoding=xudp##🇺🇸
 DROP duplicate :: vless://4311aa80-7260-45e7-93bb-417a52324a0f@dem.fatvenv.space:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=dem.fatvenv.space&fp=chrome&pbk=b5wyXcCQs36TMrKnnqUBQwo9B01OmJpg8uFVq2bBxyc&sid=907424b5a0a3c2a1&packetEncoding=xudp##🇩🇪
 DROP unsupported/blocked :: https://pozor.bond/sub/hocyo2cp32gb
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@185.215.132.9:19999#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206TlRpSEJnNjRmc1k4dThEYkdydHlwRDlnUEdTTDM4NnA@46.17.42.129:18443#Notorgames_0
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpBZGF3ZmZGTUh5bWxhc1JiMFZPUDNIRmY3c1RHNXNKeA==@152.53.1.57:8388#Notorgames_0
-DROP unsupported/blocked :: ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6UndJNkttOVZPcVFqdlN4Y0NmYzhQUXFGUEM3MlBNc3RNVkhib0tMb0pQaz0@92.5.189.6:59924#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@82.110.60.9:19999#Notorgames_0
-DROP unsupported/blocked :: ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6cURxN3FrcHNzZFpVMU12Uk94b0lieVh6RlBsVzA0cUNiQW1CTWY3ckFMbz0@129.146.75.79:50356#Notorgames_0
-DROP unsupported/blocked :: ss://MjAyMi1ibGFrZTMtYWVzLTEyOC1nY206M0VDYU52aERta0pzVmFQeDV2NFVOdz09@54.226.63.204:12103#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206TXlTZWNyZXRQYXNzMTIz@43.161.217.165:80#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206TXlTZWNyZXRQYXNzMTIz@43.161.217.165:8388#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206TlRpSEJnNjRmc1k4dThEYkdydHlwRDlnUEdTTDM4NnA=@46.17.42.129:18443#Notorgames_0
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpYVkRjNzl5Q2pES1R4RWZLV21ONUdR@185.125.100.214:1080#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206NW1LalhBR3JsaUlBbFl3V0RlRnprQ0VNSWdRZEZRTGU@48.103.218.77:18443#Notorgames_0
-DROP unsupported/blocked :: ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6ZndJYnp3Z1BiR3MwcUdneUJtRng1dWVtSGIzSENPNjBtTnhVU1l5ZnNGTT0@92.5.98.240:59924#Notorgames_0
-DROP unsupported/blocked :: ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6aG5OUThZekk1NEdrVFh3ZFZnVThlNzhGZHk0V2NuMFpzcExIK3lIT0xJRT0@129.151.87.6:61312#Notorgames_0
-DROP unsupported/blocked :: ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6dkJONEoxNWkrbTJJWGhzVzNndEpFMzcvdURySG9UKy9RL2J4WkdNNUlrND0@161.118.253.154:56927#Notorgames_0
-DROP unsupported/blocked :: ss://MjAyMi1ibGFrZTMtYWVzLTI1Ni1nY206NU9obnhaUTAwV0hLN3FreDlqQ1NIQkxOTXhzODUyOGdzNnRyOHlzUzdmMD06UTFCR2VqTmllV2R5ZW5OQmFrMUtVRE5EUWxSQlpqZGxSazE2TTBabGRuUT0=@lte.most:50443#Notorgames_0
-DROP unsupported/blocked :: ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6RVAvMGtJamsxOGM0M3Rma3FlSnFkVlFtOGxHQXJ0ZVlraGh3Z0JKM3E3MD0@161.153.38.61:50356#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND1AMTg1LjIxNS4xMzIuOToxOTk5OQ==#Notorgames_0
-DROP unsupported/blocked :: ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6dEZsSStHQ05uQmNLVUUwR3VvSE9haHZoNmcwSHpkVThZSk55UkRnR1dUVT0@129.146.116.143:50356#Notorgames_0
-DROP unsupported/blocked :: ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6WWFVeHFuMUQ1bG5WbXdKTzFVdmRVaDBzZDc5aUhSeVZRWFF5SUFGVTI4ND0@129.221.246.25:56927#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@185.215.132.18:19999#Notorgames_0
-DROP unsupported/blocked :: ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6ZXVJQVVoUGRTbk1tOHdXVzh5QTh1MkszQWxJTG9QbU80cUM5RDdXbWJCWT0@92.5.7.111:59924#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@185.215.132.9:19999#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND1AMTg1LjIxNS4xMzIuMTg6MTk5OTk=#Notorgames_0
-DROP unsupported/blocked :: ss://MjAyMi1ibGFrZTMtYWVzLTEyOC1nY206N04rd3A0OGxsK0lhdE5VeXlFeWEvZz09@54.226.63.204:12217#Notorgames_0
-DROP unsupported/blocked :: ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6bWxySWhlU25HOGp5M1luVUpLS2JlSnhuZEg4TCtYdmkwUUZGQnU3UG5QVT0@129.221.234.229:56927#Notorgames_0
-DROP unsupported/blocked :: ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@47.254.167.157:443#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@185.215.132.18:19999#Notorgames_0
-DROP unsupported/blocked :: ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6N214TFZtMC9xcjZGcTFQN0lYQnZDSjlQVXpkTmt1VUlRa2lCV256OEVwQT0@141.148.243.126:45819#Notorgames_0
-DROP unsupported/blocked :: ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6TDM1Wm9RamppaERtVkkzWWNESzBVTWdjanBveGRNdFZEU3RWMk5INzR4dz0@129.151.82.249:61312#Notorgames_0
-DROP unsupported/blocked :: ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6WkY1elZWak52dGNUa0VXaUsxc05BekNWWkIrSGd1OWhIemVPZGpCb0tNUT0@147.224.251.204:50356#Notorgames_0
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNToxYzU3NjU0MzA4ZGY2ZDliOTNiMmJmNzQ5ZGQ5ZjIxZWQ3MzU1YWFiOGZkN2ZmYmI@finland.astroapps.io:443?plugin=v2ray-plugin%3Bmode%3Dwebsocket%3Bhost%3Dfinland.astroapps.io%3Bpat
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpjOTE3Yjk2ZTA4NGVhNjdhMGYyMTAzMWYxMjg0ZjllZTllMWQ4MzczMjFjZTYzNjI@denmark.astroapps.io:443?plugin=v2ray-plugin%3Bmode%3Dwebsocket%3Bhost%3Ddenmark.astroapps.io%3Bpat
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpjOTE3Yjk2ZTA4NGVhNjdhMGYyMTAzMWYxMjg0ZjllZTllMWQ4MzczMjFjZTYzNjI=@denmark.astroapps.io:443?plugin=v2ray-plugin%3Bmode%3Dwebsocket%3Bhost%3Ddenmark.astroapps.io%3Bpa
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206ekROVmVkUkZQUWV4Rzl2@51.222.141.125:445#Notorgames_0
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTowMzRiNWQ5NDA0Yjc5YTJkZjYyZmNiNzdhNDljZjc0ODMwNjc2NTQ0OGQ4YjVlOTM@italy.astroapps.io:443?plugin=v2ray-plugin%3Bmode%3Dwebsocket%3Bhost%3Ditaly.astroapps.io%3Bpath%3D
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206a0RXdlhZWm9UQmNHa0M0@51.79.49.116:8882#Notorgames_0
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpmODI1NmZkZjYwN2E4MDE1YTAyYjQ2ZGYxNTYzYzJmMzVlYmFmZjBkNTZmMjkyM2E=@hongkong.astroapps.io:443?plugin=v2ray-plugin%3Bmode%3Dwebsocket%3Bhost%3Dhongkong.astroapps.io%3B
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo4MDZhMjkxZDZmYTk4NDg5MDI1ODAyYWUxMjg1ZGY2MzgxMWVkNDk5MDExZGNmMzU=@india.astroapps.io:443?plugin=v2ray-plugin%3Bmode%3Dwebsocket%3Bhost%3Dindia.astroapps.io%3Bpath%3
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo1YWNmNzg5ZGQ3YzJiZjQwYTY3MGEzNDI4MDBlZmY1NzAwM2MyYjE2NGMzYzhmNTM=@bulgaria.astroapps.io:443?plugin=v2ray-plugin%3Bmode%3Dwebsocket%3Bhost%3Dbulgaria.astroapps.io%3B
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTowMzRiNWQ5NDA0Yjc5YTJkZjYyZmNiNzdhNDljZjc0ODMwNjc2NTQ0OGQ4YjVlOTM@italy.astroapps.io:443?plugin=v2ray-plugin%3Bmode%3Dwebsocket%3Bhost%3Ditaly.astroapps.io%3Bpath%3D
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTphOTM3OTM4YjRmYmZmYmRjMzI1N2Q4M2U5ZDY4Y2IyYmFmM2NiNjU0MDBkOWNhM2Y@australia.astroapps.io:443?plugin=v2ray-plugin%3Bmode%3Dwebsocket%3Bhost%3Daustralia.astroapps.io%3
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo1YWNmNzg5ZGQ3YzJiZjQwYTY3MGEzNDI4MDBlZmY1NzAwM2MyYjE2NGMzYzhmNTM@bulgaria.astroapps.io:443?plugin=v2ray-plugin%3Bmode%3Dwebsocket%3Bhost%3Dbulgaria.astroapps.io%3Bp
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpjNDBkNjBkMWM4NDdlNjMwOTgwNThjNzUyNDY4MGYzNDljOTA0MmY5MzJkOGU3OWM@belgium.astroapps.io:443?plugin=v2ray-plugin%3Bmode%3Dwebsocket%3Bhost%3Dbelgium.astroapps.io%3Bpat
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206cEtFVzhKUEJ5VFZUTHRN@15.204.247.244:4444#Notorgames_0
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNToxMDQyNDNkOGE0MTBmNGU1NDAxM2I3ZmRiNTdjNGI2ODhkOTI5YzdiNWI4OWU4NmI=@estonia.astroapps.io:443?plugin=v2ray-plugin%3Bmode%3Dwebsocket%3Bhost%3Destonia.astroapps.io%3Bpa
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo4MDZhMjkxZDZmYTk4NDg5MDI1ODAyYWUxMjg1ZGY2MzgxMWVkNDk5MDExZGNmMzU@india.astroapps.io:443?plugin=v2ray-plugin%3Bmode%3Dwebsocket%3Bhost%3Dindia.astroapps.io%3Bpath%3D
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpmODI1NmZkZjYwN2E4MDE1YTAyYjQ2ZGYxNTYzYzJmMzVlYmFmZjBkNTZmMjkyM2E=@hongkong.astroapps.io:443?plugin=v2ray-plugin%3Bmode%3Dwebsocket%3Bhost%3Dhongkong.astroapps.io%3B
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpjOTE3Yjk2ZTA4NGVhNjdhMGYyMTAzMWYxMjg0ZjllZTllMWQ4MzczMjFjZTYzNjI=@denmark.astroapps.io:443?plugin=v2ray-plugin%3Bmode%3Dwebsocket%3Bhost%3Ddenmark.astroapps.io%3Bpa
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNToxMDQyNDNkOGE0MTBmNGU1NDAxM2I3ZmRiNTdjNGI2ODhkOTI5YzdiNWI4OWU4NmI=@estonia.astroapps.io:443?plugin=v2ray-plugin%3Bmode%3Dwebsocket%3Bhost%3Destonia.astroapps.io%3Bpa
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpjNDBkNjBkMWM4NDdlNjMwOTgwNThjNzUyNDY4MGYzNDljOTA0MmY5MzJkOGU3OWM=@belgium.astroapps.io:443?plugin=v2ray-plugin%3Bmode%3Dwebsocket%3Bhost%3Dbelgium.astroapps.io%3Bpa
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNToxYzU3NjU0MzA4ZGY2ZDliOTNiMmJmNzQ5ZGQ5ZjIxZWQ3MzU1YWFiOGZkN2ZmYmI=@finland.astroapps.io:443?plugin=v2ray-plugin%3Bmode%3Dwebsocket%3Bhost%3Dfinland.astroapps.io%3Bpa
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpmODI1NmZkZjYwN2E4MDE1YTAyYjQ2ZGYxNTYzYzJmMzVlYmFmZjBkNTZmMjkyM2E@hongkong.astroapps.io:443?plugin=v2ray-plugin%3Bmode%3Dwebsocket%3Bhost%3Dhongkong.astroapps.io%3Bp
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNToxMDQyNDNkOGE0MTBmNGU1NDAxM2I3ZmRiNTdjNGI2ODhkOTI5YzdiNWI4OWU4NmI@estonia.astroapps.io:443?plugin=v2ray-plugin%3Bmode%3Dwebsocket%3Bhost%3Destonia.astroapps.io%3Bpat
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTowMzRiNWQ5NDA0Yjc5YTJkZjYyZmNiNzdhNDljZjc0ODMwNjc2NTQ0OGQ4YjVlOTM=@italy.astroapps.io:443?plugin=v2ray-plugin%3Bmode%3Dwebsocket%3Bhost%3Ditaly.astroapps.io%3Bpath%3
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpjNDBkNjBkMWM4NDdlNjMwOTgwNThjNzUyNDY4MGYzNDljOTA0MmY5MzJkOGU3OWM=@belgium.astroapps.io:443?plugin=v2ray-plugin%3Bmode%3Dwebsocket%3Bhost%3Dbelgium.astroapps.io%3Bpa
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNToxYzU3NjU0MzA4ZGY2ZDliOTNiMmJmNzQ5ZGQ5ZjIxZWQ3MzU1YWFiOGZkN2ZmYmI=@finland.astroapps.io:443?plugin=v2ray-plugin%3Bmode%3Dwebsocket%3Bhost%3Dfinland.astroapps.io%3Bpa
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTphOTM3OTM4YjRmYmZmYmRjMzI1N2Q4M2U5ZDY4Y2IyYmFmM2NiNjU0MDBkOWNhM2Y=@australia.astroapps.io:443?plugin=v2ray-plugin%3Bmode%3Dwebsocket%3Bhost%3Daustralia.astroapps.io%
+DROP unsupported/blocked :: ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0=@8.209.80.17:443#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.45:19999?#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1jZmI6SmRtUks5Z01FcUZnczhuUA@5.188.181.201:9003?#Notorgames_0
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.212:8080?#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.63:19999?#Notorgames_0
 DROP unsupported/blocked :: #profile-title:🍏 CID VPN 🍏
 DROP unsupported/blocked :: #profile-update-interval:1
 DROP unsupported/blocked :: #support-url:https://t.me/CID_VPN_HELP_bot
@@ -69,24 +70,28 @@ DROP unsupported/blocked :: #profile-web-page-url:https://t.me/CID_VPN
 DROP unsupported/blocked :: #subscription-userinfo: upload=0; download=0; total=0; expire=0
 DROP unsupported/blocked :: # profile-title: 🏴 ЧЕРНЫЕ СПИСКИ 🏴 BLACK LISTS | Полная • Full | VLESS
 DROP unsupported/blocked :: # profile-update-interval: 1
-DROP unsupported/blocked :: # Date/Time: 2026-11-28 / 22:17 (Moscow)
-DROP unsupported/blocked :: # Количество: 251
+DROP unsupported/blocked :: # Date/Time: 2026-11-29 / 05:50 (Moscow)
+DROP unsupported/blocked :: # Количество: 1967
 DROP unsupported/blocked :: # For more info and VPN-configs - visit: www.github.com/igareck/vpn-configs-for-russia
-DROP duplicate :: vless://3eb053cb-d6f8-4b31-8180-222e1cc6f8ff@djj.zjlo.top:23169?security=tls&type=tcp&packetEncoding=none&allowInsecure=0&sni=djj.zjlo.top&flow=xtls-rprx-vision&fp=safari##🇯🇵
 DROP unsupported/blocked :: #announce: Обновлено: 2026-10-18 14:05:51
 DROP unsupported/blocked :: #profile-web-page-url: https://github.com/terik21/HiddifySubs-VlessKeys
 DROP unsupported/blocked :: #profile-title: WhiteKeys
 DROP unsupported/blocked :: #support-url: https://t.me/freekesha21
 DROP unsupported/blocked :: #profile-update-interval: 1
+DROP unsupported/blocked :: #profile-title:🍏 CID VPN 🍏 WhiteList
+DROP unsupported/blocked :: #profile-update-interval:1
+DROP unsupported/blocked :: #support-url:https://t.me/CID_VPN_HELP_bot
+DROP unsupported/blocked :: #profile-web-page-url:https://t.me/CID_VPN
+DROP unsupported/blocked :: #subscription-userinfo: upload=0; download=0; total=0; expire=0
 DROP unsupported/blocked :: # profile-title: 🏳️ БЕЛЫЕ СПИСКИ 🏳️ WHITE LISTS | CIDR | Только VK, Yandex, CDNvideo, Beeline
 DROP unsupported/blocked :: # profile-update-interval: 1
-DROP unsupported/blocked :: # Date/Time: 2026-11-28 / 21:44 (Moscow)
-DROP unsupported/blocked :: # Количество: 0
+DROP unsupported/blocked :: # Date/Time: 2026-11-29 / 07:16 (Moscow)
+DROP unsupported/blocked :: # Количество: 5
 DROP unsupported/blocked :: # For more info and VPN-configs - visit: www.github.com/igareck/vpn-configs-for-russia
 DROP unsupported/blocked :: # profile-title: 🏳️ БЕЛЫЕ СПИСКИ 🏳️ WHITE LISTS | CIDR | Mobile-150-(1)
 DROP unsupported/blocked :: # profile-update-interval: 1
-DROP unsupported/blocked :: # Date/Time: 2026-11-28 / 21:44 (Moscow)
-DROP unsupported/blocked :: # Количество: 40
+DROP unsupported/blocked :: # Date/Time: 2026-11-29 / 07:16 (Moscow)
+DROP unsupported/blocked :: # Количество: 20
 DROP unsupported/blocked :: # For more info and VPN-configs - visit: www.github.com/igareck/vpn-configs-for-russia
 DROP unsupported/blocked :: #profile-update-interval: 1
 DROP unsupported/blocked :: #profile-title: 👻GhostVPN
@@ -95,39 +100,34 @@ DROP unsupported/blocked :: #profile-web-page-url: https://t.me/GhostVpn_net
 DROP unsupported/blocked :: #announce: base64:8J+RuyBHaG9zdFZQTiAtINCR0YvRgdGC0YDRi9C5INC4INCd0LDQtNGR0LbQvdGL0Lkg0JLQn9CdCuKciO+4jyDQotC10LvQtdCz0YDQsNC8OiBAR2hvc3RWcG5fbmV0
 DROP unsupported/blocked :: # profile-title: 🏳️ БЕЛЫЕ СПИСКИ 🏳️ WHITE LISTS | CIDR | Полная • Full
 DROP unsupported/blocked :: # profile-update-interval: 1
-DROP unsupported/blocked :: # Date/Time: 2026-11-28 / 21:44 (Moscow)
-DROP unsupported/blocked :: # Количество: 40
+DROP unsupported/blocked :: # Date/Time: 2026-11-29 / 07:16 (Moscow)
+DROP unsupported/blocked :: # Количество: 25
 DROP unsupported/blocked :: # For more info and VPN-configs - visit: www.github.com/igareck/vpn-configs-for-russia
-DROP duplicate :: vless://3cdf6618-2b99-422a-b4bd-cf88b4201cac@189.74.115.9:443?security=reality&flow=xtls-rprx-vision&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8&sni=api.mediaroshcha.cc&fp=chrome##🇦🇹
-DROP duplicate :: vless://3cdf6618-2b99-422a-b4bd-cf88b4201cac@189.74.115.9:443?security=reality&flow=xtls-rprx-vision&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8&sni=api.mediaroshcha.cc&fp=edge##🇦🇹
-DROP duplicate :: vless://3cdf6618-2b99-422a-b4bd-cf88b4201cac@189.74.115.9:443?security=reality&flow=xtls-rprx-vision&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8&sni=api.mediaroshcha.cc&fp=firefox##🇦🇹
-DROP duplicate :: vless://3cdf6618-2b99-422a-b4bd-cf88b4201cac@189.74.115.9:443?security=reality&flow=xtls-rprx-vision&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8&sni=api.mediaroshcha.cc&fp=ios##🇦🇹
-DROP duplicate :: vless://3cdf6618-2b99-422a-b4bd-cf88b4201cac@189.74.115.9:443?security=reality&flow=xtls-rprx-vision&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8&sni=api.mediaroshcha.cc&fp=safari##🇦🇹
-DROP duplicate :: vless://99604a18-30df-473f-9aad-58ac518f904b@189.74.115.9:443?type=tcp&security=reality&flow=xtls-rprx-vision&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8&sni=api.mediaroshcha.cc&fp=edge##🇦🇹
-DROP duplicate :: vless://99604a18-30df-473f-9aad-58ac518f904b@189.74.115.9:443?type=tcp&security=reality&flow=xtls-rprx-vision&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8&sni=api.mediaroshcha.cc&fp=firefox##🇦🇹
-DROP duplicate :: vless://99604a18-30df-473f-9aad-58ac518f904b@189.74.115.9:443?type=tcp&security=reality&flow=xtls-rprx-vision&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8&sni=api.mediaroshcha.cc&fp=ios##🇦🇹
-DROP duplicate :: vless://99604a18-30df-473f-9aad-58ac518f904b@189.74.115.9:443?type=tcp&security=reality&flow=xtls-rprx-vision&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8&sni=api.mediaroshcha.cc&fp=qq##🇦🇹
-DROP duplicate :: vless://99604a18-30df-473f-9aad-58ac518f904b@189.74.115.9:443?type=tcp&security=reality&flow=xtls-rprx-vision&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8&sni=api.mediaroshcha.cc&fp=safari##🇦🇹
-DROP duplicate :: vless://3cdf6618-2b99-422a-b4bd-cf88b4201cac@189.74.117.24:443?security=reality&flow=xtls-rprx-vision&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8&sni=api.videodolina.cc&fp=android##🇫🇷
-DROP duplicate :: vless://3cdf6618-2b99-422a-b4bd-cf88b4201cac@189.74.117.24:443?security=reality&flow=xtls-rprx-vision&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8&sni=api.videodolina.cc&fp=edge##🇫🇷
-DROP duplicate :: vless://3cdf6618-2b99-422a-b4bd-cf88b4201cac@189.74.117.24:443?security=reality&flow=xtls-rprx-vision&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8&sni=api.videodolina.cc&fp=firefox##🇫🇷
-DROP duplicate :: vless://3cdf6618-2b99-422a-b4bd-cf88b4201cac@189.74.117.24:443?security=reality&flow=xtls-rprx-vision&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8&sni=api.videodolina.cc&fp=ios##🇫🇷
-DROP duplicate :: vless://3cdf6618-2b99-422a-b4bd-cf88b4201cac@189.74.117.24:443?security=reality&flow=xtls-rprx-vision&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8&sni=api.videodolina.cc&fp=safari##🇫🇷
-DROP duplicate :: vless://3cdf6618-2b99-422a-b4bd-cf88b4201cac@189.74.116.8:443?security=reality&flow=xtls-rprx-vision&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8&sni=api.mediatropa.cc&fp=chrome##🇵🇱
-DROP duplicate :: vless://3cdf6618-2b99-422a-b4bd-cf88b4201cac@189.74.116.8:443?security=reality&flow=xtls-rprx-vision&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8&sni=api.mediatropa.cc&fp=edge##🇵🇱
-DROP duplicate :: vless://3cdf6618-2b99-422a-b4bd-cf88b4201cac@189.74.116.8:443?security=reality&flow=xtls-rprx-vision&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8&sni=api.mediatropa.cc&fp=firefox##🇵🇱
-DROP duplicate :: vless://3cdf6618-2b99-422a-b4bd-cf88b4201cac@189.74.116.8:443?security=reality&flow=xtls-rprx-vision&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8&sni=api.mediatropa.cc&fp=ios##🇵🇱
-DROP duplicate :: vless://3cdf6618-2b99-422a-b4bd-cf88b4201cac@189.74.116.8:443?security=reality&flow=xtls-rprx-vision&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8&sni=api.mediatropa.cc&fp=qq##🇵🇱
-DROP duplicate :: vless://99604a18-30df-473f-9aad-58ac518f904b@189.74.116.8:443?security=reality&flow=xtls-rprx-vision&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8&sni=api.mediatropa.cc&fp=android##🇵🇱
-DROP duplicate :: vless://99604a18-30df-473f-9aad-58ac518f904b@189.74.116.8:443?security=reality&flow=xtls-rprx-vision&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8&sni=api.mediatropa.cc&fp=chrome##🇵🇱
-DROP duplicate :: vless://99604a18-30df-473f-9aad-58ac518f904b@189.74.116.8:443?security=reality&flow=xtls-rprx-vision&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8&sni=api.mediatropa.cc&fp=edge##🇵🇱
-DROP duplicate :: vless://99604a18-30df-473f-9aad-58ac518f904b@189.74.116.8:443?security=reality&flow=xtls-rprx-vision&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8&sni=api.mediatropa.cc&fp=firefox##🇵🇱
-DROP duplicate :: vless://99604a18-30df-473f-9aad-58ac518f904b@189.74.116.8:443?security=reality&flow=xtls-rprx-vision&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8&sni=api.mediatropa.cc&fp=ios##🇵🇱
-DROP duplicate :: vless://f4b08bf1-d9bd-4755-aa88-ba922282c608@pyskyzoc.edgecdn.pro:443/?type=ws&encryption=none&flow=&host=locationfree.icu&path=%2Fuseraction%2Fcollect%2F33de51ecdc75%2F&security=tls&sni=help.cs-on.ru&alpn=http%2F1.1&fp=android##🇺🇸
-DROP duplicate :: vless://f4b08bf1-d9bd-4755-aa88-ba922282c608@pyskyzoc.edgecdn.pro:443/?type=ws&encryption=none&flow=&host=locationfree.icu&path=%2Fuseraction%2Fcollect%2F33de51ecdc75%2F&security=tls&sni=help.cs-on.ru&alpn=http%2F1.1&fp=firefox##🇺🇸
-DROP duplicate :: vless://f4b08bf1-d9bd-4755-aa88-ba922282c608@pyskyzoc.edgecdn.pro:443/?type=ws&encryption=none&flow=&host=locationfree.icu&path=%2Fuseraction%2Fcollect%2F33de51ecdc75%2F&security=tls&sni=help.cs-on.ru&alpn=http%2F1.1&fp=ios##🇺🇸
-DROP duplicate :: vless://f4b08bf1-d9bd-4755-aa88-ba922282c608@pyskyzoc.edgecdn.pro:443/?type=ws&encryption=none&flow=&host=locationfree.icu&path=%2Fuseraction%2Fcollect%2F33de51ecdc75%2F&security=tls&sni=help.cs-on.ru&alpn=http%2F1.1&fp=edge##🇺🇸
-DROP duplicate :: vless://f4b08bf1-d9bd-4755-aa88-ba922282c608@pyskyzoc.edgecdn.pro:443/?type=ws&encryption=none&flow=&host=locationfree.icu&path=%2Fuseraction%2Fcollect%2F33de51ecdc75%2F&security=tls&sni=help.cs-on.ru&alpn=http%2F1.1&fp=safari##🇺🇸
+DROP duplicate :: vless://f121ffc8-f6dc-4728-a871-a05e3f9cf8c5@165.231.157.162:8443?security=tls&flow=xtls-rprx-vision&sni=usr-6b09ce88-api-v3.alcors.net&fp=android##🇫🇮
+DROP duplicate :: vless://f121ffc8-f6dc-4728-a871-a05e3f9cf8c5@165.231.157.162:8443?security=tls&flow=xtls-rprx-vision&sni=usr-6b09ce88-api-v3.alcors.net&fp=chrome##🇫🇮
+DROP duplicate :: vless://f121ffc8-f6dc-4728-a871-a05e3f9cf8c5@165.231.157.162:8443?security=tls&flow=xtls-rprx-vision&sni=usr-6b09ce88-api-v3.alcors.net&fp=edge##🇫🇮
+DROP duplicate :: vless://f121ffc8-f6dc-4728-a871-a05e3f9cf8c5@165.231.157.162:8443?security=tls&flow=xtls-rprx-vision&sni=usr-6b09ce88-api-v3.alcors.net&fp=firefox##🇫🇮
+DROP duplicate :: vless://f121ffc8-f6dc-4728-a871-a05e3f9cf8c5@165.231.157.162:8443?security=tls&flow=xtls-rprx-vision&sni=usr-6b09ce88-api-v3.alcors.net&fp=qq##🇫🇮
+DROP duplicate :: vless://5c22376c-beb2-441d-a5b6-cc91e996af49@194.156.117.6:443?type=grpc&security=tls&sni=v.bebebebe.globalinetforallalwaysandneverbanyoubelieveme.com&mode=gun&serviceName=v-bebebebe-globalinetforallalwaysandneverbanyoubelieveme-com&fp=chrome##🇱🇻
+DROP duplicate :: vless://5c22376c-beb2-441d-a5b6-cc91e996af49@194.156.117.6:443?type=grpc&security=tls&sni=v.bebebebe.globalinetforallalwaysandneverbanyoubelieveme.com&mode=gun&serviceName=v-bebebebe-globalinetforallalwaysandneverbanyoubelieveme-com&fp=edge##🇱🇻
+DROP duplicate :: vless://5c22376c-beb2-441d-a5b6-cc91e996af49@194.156.117.6:443?type=grpc&security=tls&sni=v.bebebebe.globalinetforallalwaysandneverbanyoubelieveme.com&mode=gun&serviceName=v-bebebebe-globalinetforallalwaysandneverbanyoubelieveme-com&fp=firefox##🇱🇻
+DROP duplicate :: vless://5c22376c-beb2-441d-a5b6-cc91e996af49@194.156.117.6:443?type=grpc&security=tls&sni=v.bebebebe.globalinetforallalwaysandneverbanyoubelieveme.com&mode=gun&serviceName=v-bebebebe-globalinetforallalwaysandneverbanyoubelieveme-com&fp=ios##🇱🇻
+DROP duplicate :: vless://5c22376c-beb2-441d-a5b6-cc91e996af49@194.156.117.6:443?type=grpc&security=tls&sni=v.bebebebe.globalinetforallalwaysandneverbanyoubelieveme.com&mode=gun&serviceName=v-bebebebe-globalinetforallalwaysandneverbanyoubelieveme-com&fp=qq##🇱🇻
+DROP duplicate :: vless://ecf6424f-b280-46c9-8522-08c814b3fb69@160.5.217.204:80?type=ws##🇳🇱
+DROP duplicate :: vless://Fluffy_VPN-IrUwcGXw@195.209.218.113:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=absolute-disaster.org&pbk=vXErM6MX4mVr214wRWwRcS52KgfxcY6ont639bH8HSE&fp=chrome##🇳🇱
+DROP duplicate :: vless://Fluffy_VPN-IrUwcGXw@195.209.218.113:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=absolute-disaster.org&pbk=vXErM6MX4mVr214wRWwRcS52KgfxcY6ont639bH8HSE&fp=edge##🇳🇱
+DROP duplicate :: vless://Fluffy_VPN-IrUwcGXw@195.209.218.113:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=absolute-disaster.org&pbk=vXErM6MX4mVr214wRWwRcS52KgfxcY6ont639bH8HSE&fp=firefox##🇳🇱
+DROP duplicate :: vless://Fluffy_VPN-IrUwcGXw@195.209.218.113:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=absolute-disaster.org&pbk=vXErM6MX4mVr214wRWwRcS52KgfxcY6ont639bH8HSE&fp=ios##🇳🇱
+DROP duplicate :: vless://Fluffy_VPN-IrUwcGXw@195.209.218.113:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=absolute-disaster.org&pbk=vXErM6MX4mVr214wRWwRcS52KgfxcY6ont639bH8HSE&fp=safari##🇳🇱
+DROP duplicate :: vless://cdb0d0b3-9a61-4bdc-b2be-0119e4471f54@37.18.14.156:1505?security=reality&sni=iv.kommersant.ru&pbk=5nRL3eh_pQWHdej0It-V9mOapVLSi4PgkgjG9iqhpSw&sid=a5bd715862513387&type=grpc&serviceName=grpc&fp=ios##🌐
+DROP duplicate :: vless://cdb0d0b3-9a61-4bdc-b2be-0119e4471f54@37.18.14.156:1505?security=reality&sni=iv.kommersant.ru&pbk=5nRL3eh_pQWHdej0It-V9mOapVLSi4PgkgjG9iqhpSw&sid=a5bd715862513387&type=grpc&serviceName=grpc&fp=chrome##🌐
+DROP duplicate :: vless://cdb0d0b3-9a61-4bdc-b2be-0119e4471f54@37.18.14.156:1505?security=reality&sni=iv.kommersant.ru&pbk=5nRL3eh_pQWHdej0It-V9mOapVLSi4PgkgjG9iqhpSw&sid=a5bd715862513387&type=grpc&serviceName=grpc&fp=firefox##🌐
+DROP duplicate :: vless://cdb0d0b3-9a61-4bdc-b2be-0119e4471f54@37.18.14.156:1505?security=reality&sni=iv.kommersant.ru&pbk=5nRL3eh_pQWHdej0It-V9mOapVLSi4PgkgjG9iqhpSw&sid=a5bd715862513387&type=grpc&serviceName=grpc&fp=qq##🌐
+DROP duplicate :: vless://cdb0d0b3-9a61-4bdc-b2be-0119e4471f54@37.18.14.156:1505?security=reality&sni=iv.kommersant.ru&pbk=5nRL3eh_pQWHdej0It-V9mOapVLSi4PgkgjG9iqhpSw&sid=a5bd715862513387&type=grpc&serviceName=grpc&fp=safari##🌐
+DROP duplicate :: hysteria2://8d2c3bee-d3eb-499e-9db3-287d01571d86@185.41.161.215:21?sni=fin3.zazadayy.online##🇫🇮
+DROP duplicate :: hysteria2://8d2c3bee-d3eb-499e-9db3-287d01571d86@185.41.161.215:23?sni=fin5.zazadayy.online##🇫🇮
+DROP duplicate :: hysteria2://8d2c3bee-d3eb-499e-9db3-287d01571d86@185.41.161.215:777?sni=fin1.zazadayy.online##🇫🇮
+DROP duplicate :: hysteria2://8d2c3bee-d3eb-499e-9db3-287d01571d86@185.41.161.215:888?sni=fin4.zazadayy.online##🇫🇮
 DROP unsupported/blocked :: https://pozor.bond/sub/hocyo2cp32gb
 DROP unsupported/blocked :: https://pozor.bond/sub/hocyo2cp32gb
 DROP unsupported/blocked :: #profile-title:🍏 CID VPN 🍏
@@ -135,45 +135,42 @@ DROP unsupported/blocked :: #profile-update-interval:1
 DROP unsupported/blocked :: #support-url:https://t.me/CID_VPN_HELP_bot
 DROP unsupported/blocked :: #profile-web-page-url:https://t.me/CID_VPN
 DROP unsupported/blocked :: #subscription-userinfo: upload=0; download=0; total=0; expire=0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@185.215.132.9:19999#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206TlRpSEJnNjRmc1k4dThEYkdydHlwRDlnUEdTTDM4NnA@46.17.42.129:18443#Notorgames_0
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpBZGF3ZmZGTUh5bWxhc1JiMFZPUDNIRmY3c1RHNXNKeA==@152.53.1.57:8388#Notorgames_0
-DROP unsupported/blocked :: ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6UndJNkttOVZPcVFqdlN4Y0NmYzhQUXFGUEM3MlBNc3RNVkhib0tMb0pQaz0@92.5.189.6:59924#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@82.110.60.9:19999#Notorgames_0
-DROP unsupported/blocked :: ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6cURxN3FrcHNzZFpVMU12Uk94b0lieVh6RlBsVzA0cUNiQW1CTWY3ckFMbz0@129.146.75.79:50356#Notorgames_0
-DROP unsupported/blocked :: ss://MjAyMi1ibGFrZTMtYWVzLTEyOC1nY206M0VDYU52aERta0pzVmFQeDV2NFVOdz09@54.226.63.204:12103#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206TXlTZWNyZXRQYXNzMTIz@43.161.217.165:80#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206TXlTZWNyZXRQYXNzMTIz@43.161.217.165:8388#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206TlRpSEJnNjRmc1k4dThEYkdydHlwRDlnUEdTTDM4NnA=@46.17.42.129:18443#Notorgames_0
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpYVkRjNzl5Q2pES1R4RWZLV21ONUdR@185.125.100.214:1080#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206NW1LalhBR3JsaUlBbFl3V0RlRnprQ0VNSWdRZEZRTGU@48.103.218.77:18443#Notorgames_0
-DROP unsupported/blocked :: ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6ZndJYnp3Z1BiR3MwcUdneUJtRng1dWVtSGIzSENPNjBtTnhVU1l5ZnNGTT0@92.5.98.240:59924#Notorgames_0
-DROP unsupported/blocked :: ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6aG5OUThZekk1NEdrVFh3ZFZnVThlNzhGZHk0V2NuMFpzcExIK3lIT0xJRT0@129.151.87.6:61312#Notorgames_0
-DROP unsupported/blocked :: ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6dkJONEoxNWkrbTJJWGhzVzNndEpFMzcvdURySG9UKy9RL2J4WkdNNUlrND0@161.118.253.154:56927#Notorgames_0
-DROP unsupported/blocked :: ss://MjAyMi1ibGFrZTMtYWVzLTI1Ni1nY206NU9obnhaUTAwV0hLN3FreDlqQ1NIQkxOTXhzODUyOGdzNnRyOHlzUzdmMD06UTFCR2VqTmllV2R5ZW5OQmFrMUtVRE5EUWxSQlpqZGxSazE2TTBabGRuUT0=@lte.most:50443#Notorgames_0
-DROP unsupported/blocked :: ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6RVAvMGtJamsxOGM0M3Rma3FlSnFkVlFtOGxHQXJ0ZVlraGh3Z0JKM3E3MD0@161.153.38.61:50356#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND1AMTg1LjIxNS4xMzIuOToxOTk5OQ==#Notorgames_0
-DROP unsupported/blocked :: ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6dEZsSStHQ05uQmNLVUUwR3VvSE9haHZoNmcwSHpkVThZSk55UkRnR1dUVT0@129.146.116.143:50356#Notorgames_0
-DROP unsupported/blocked :: ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6WWFVeHFuMUQ1bG5WbXdKTzFVdmRVaDBzZDc5aUhSeVZRWFF5SUFGVTI4ND0@129.221.246.25:56927#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@185.215.132.18:19999#Notorgames_0
-DROP unsupported/blocked :: ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6ZXVJQVVoUGRTbk1tOHdXVzh5QTh1MkszQWxJTG9QbU80cUM5RDdXbWJCWT0@92.5.7.111:59924#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@185.215.132.9:19999#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND1AMTg1LjIxNS4xMzIuMTg6MTk5OTk=#Notorgames_0
-DROP unsupported/blocked :: ss://MjAyMi1ibGFrZTMtYWVzLTEyOC1nY206N04rd3A0OGxsK0lhdE5VeXlFeWEvZz09@54.226.63.204:12217#Notorgames_0
-DROP unsupported/blocked :: ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6bWxySWhlU25HOGp5M1luVUpLS2JlSnhuZEg4TCtYdmkwUUZGQnU3UG5QVT0@129.221.234.229:56927#Notorgames_0
-DROP unsupported/blocked :: ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@47.254.167.157:443#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@185.215.132.18:19999#Notorgames_0
-DROP unsupported/blocked :: ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6N214TFZtMC9xcjZGcTFQN0lYQnZDSjlQVXpkTmt1VUlRa2lCV256OEVwQT0@141.148.243.126:45819#Notorgames_0
-DROP unsupported/blocked :: ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6TDM1Wm9RamppaERtVkkzWWNESzBVTWdjanBveGRNdFZEU3RWMk5INzR4dz0@129.151.82.249:61312#Notorgames_0
-DROP unsupported/blocked :: ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6WkY1elZWak52dGNUa0VXaUsxc05BekNWWkIrSGd1OWhIemVPZGpCb0tNUT0@147.224.251.204:50356#Notorgames_0
-DROP unsupported/blocked :: #profile-title: WL RUS (selected)
-DROP unsupported/blocked :: #profile-update-interval: 24
-DROP unsupported/blocked :: #announce: Сервера из подписки должны использоваться ТОЛЬКО при белых списках!
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp1c09qQVFYbXlScWNZOGFSQUZGZ2hueVJS@83.166.250.6:51287#106.%20%F0%9F%87%B7%F0%9F%87%BA%20SS%20%7C%20CIDR%3A%20VK%20%7C%20TG%3A%20%40wlrustg
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNToxYzU3NjU0MzA4ZGY2ZDliOTNiMmJmNzQ5ZGQ5ZjIxZWQ3MzU1YWFiOGZkN2ZmYmI@finland.astroapps.io:443?plugin=v2ray-plugin%3Bmode%3Dwebsocket%3Bhost%3Dfinland.astroapps.io%3Bpat
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpjOTE3Yjk2ZTA4NGVhNjdhMGYyMTAzMWYxMjg0ZjllZTllMWQ4MzczMjFjZTYzNjI@denmark.astroapps.io:443?plugin=v2ray-plugin%3Bmode%3Dwebsocket%3Bhost%3Ddenmark.astroapps.io%3Bpat
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpjOTE3Yjk2ZTA4NGVhNjdhMGYyMTAzMWYxMjg0ZjllZTllMWQ4MzczMjFjZTYzNjI=@denmark.astroapps.io:443?plugin=v2ray-plugin%3Bmode%3Dwebsocket%3Bhost%3Ddenmark.astroapps.io%3Bpa
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206ekROVmVkUkZQUWV4Rzl2@51.222.141.125:445#Notorgames_0
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTowMzRiNWQ5NDA0Yjc5YTJkZjYyZmNiNzdhNDljZjc0ODMwNjc2NTQ0OGQ4YjVlOTM@italy.astroapps.io:443?plugin=v2ray-plugin%3Bmode%3Dwebsocket%3Bhost%3Ditaly.astroapps.io%3Bpath%3D
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206a0RXdlhZWm9UQmNHa0M0@51.79.49.116:8882#Notorgames_0
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpmODI1NmZkZjYwN2E4MDE1YTAyYjQ2ZGYxNTYzYzJmMzVlYmFmZjBkNTZmMjkyM2E=@hongkong.astroapps.io:443?plugin=v2ray-plugin%3Bmode%3Dwebsocket%3Bhost%3Dhongkong.astroapps.io%3B
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo4MDZhMjkxZDZmYTk4NDg5MDI1ODAyYWUxMjg1ZGY2MzgxMWVkNDk5MDExZGNmMzU=@india.astroapps.io:443?plugin=v2ray-plugin%3Bmode%3Dwebsocket%3Bhost%3Dindia.astroapps.io%3Bpath%3
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo1YWNmNzg5ZGQ3YzJiZjQwYTY3MGEzNDI4MDBlZmY1NzAwM2MyYjE2NGMzYzhmNTM=@bulgaria.astroapps.io:443?plugin=v2ray-plugin%3Bmode%3Dwebsocket%3Bhost%3Dbulgaria.astroapps.io%3B
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTowMzRiNWQ5NDA0Yjc5YTJkZjYyZmNiNzdhNDljZjc0ODMwNjc2NTQ0OGQ4YjVlOTM@italy.astroapps.io:443?plugin=v2ray-plugin%3Bmode%3Dwebsocket%3Bhost%3Ditaly.astroapps.io%3Bpath%3D
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTphOTM3OTM4YjRmYmZmYmRjMzI1N2Q4M2U5ZDY4Y2IyYmFmM2NiNjU0MDBkOWNhM2Y@australia.astroapps.io:443?plugin=v2ray-plugin%3Bmode%3Dwebsocket%3Bhost%3Daustralia.astroapps.io%3
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo1YWNmNzg5ZGQ3YzJiZjQwYTY3MGEzNDI4MDBlZmY1NzAwM2MyYjE2NGMzYzhmNTM@bulgaria.astroapps.io:443?plugin=v2ray-plugin%3Bmode%3Dwebsocket%3Bhost%3Dbulgaria.astroapps.io%3Bp
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpjNDBkNjBkMWM4NDdlNjMwOTgwNThjNzUyNDY4MGYzNDljOTA0MmY5MzJkOGU3OWM@belgium.astroapps.io:443?plugin=v2ray-plugin%3Bmode%3Dwebsocket%3Bhost%3Dbelgium.astroapps.io%3Bpat
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206cEtFVzhKUEJ5VFZUTHRN@15.204.247.244:4444#Notorgames_0
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNToxMDQyNDNkOGE0MTBmNGU1NDAxM2I3ZmRiNTdjNGI2ODhkOTI5YzdiNWI4OWU4NmI=@estonia.astroapps.io:443?plugin=v2ray-plugin%3Bmode%3Dwebsocket%3Bhost%3Destonia.astroapps.io%3Bpa
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo4MDZhMjkxZDZmYTk4NDg5MDI1ODAyYWUxMjg1ZGY2MzgxMWVkNDk5MDExZGNmMzU@india.astroapps.io:443?plugin=v2ray-plugin%3Bmode%3Dwebsocket%3Bhost%3Dindia.astroapps.io%3Bpath%3D
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpmODI1NmZkZjYwN2E4MDE1YTAyYjQ2ZGYxNTYzYzJmMzVlYmFmZjBkNTZmMjkyM2E=@hongkong.astroapps.io:443?plugin=v2ray-plugin%3Bmode%3Dwebsocket%3Bhost%3Dhongkong.astroapps.io%3B
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpjOTE3Yjk2ZTA4NGVhNjdhMGYyMTAzMWYxMjg0ZjllZTllMWQ4MzczMjFjZTYzNjI=@denmark.astroapps.io:443?plugin=v2ray-plugin%3Bmode%3Dwebsocket%3Bhost%3Ddenmark.astroapps.io%3Bpa
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNToxMDQyNDNkOGE0MTBmNGU1NDAxM2I3ZmRiNTdjNGI2ODhkOTI5YzdiNWI4OWU4NmI=@estonia.astroapps.io:443?plugin=v2ray-plugin%3Bmode%3Dwebsocket%3Bhost%3Destonia.astroapps.io%3Bpa
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpjNDBkNjBkMWM4NDdlNjMwOTgwNThjNzUyNDY4MGYzNDljOTA0MmY5MzJkOGU3OWM=@belgium.astroapps.io:443?plugin=v2ray-plugin%3Bmode%3Dwebsocket%3Bhost%3Dbelgium.astroapps.io%3Bpa
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNToxYzU3NjU0MzA4ZGY2ZDliOTNiMmJmNzQ5ZGQ5ZjIxZWQ3MzU1YWFiOGZkN2ZmYmI=@finland.astroapps.io:443?plugin=v2ray-plugin%3Bmode%3Dwebsocket%3Bhost%3Dfinland.astroapps.io%3Bpa
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpmODI1NmZkZjYwN2E4MDE1YTAyYjQ2ZGYxNTYzYzJmMzVlYmFmZjBkNTZmMjkyM2E@hongkong.astroapps.io:443?plugin=v2ray-plugin%3Bmode%3Dwebsocket%3Bhost%3Dhongkong.astroapps.io%3Bp
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNToxMDQyNDNkOGE0MTBmNGU1NDAxM2I3ZmRiNTdjNGI2ODhkOTI5YzdiNWI4OWU4NmI@estonia.astroapps.io:443?plugin=v2ray-plugin%3Bmode%3Dwebsocket%3Bhost%3Destonia.astroapps.io%3Bpat
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTowMzRiNWQ5NDA0Yjc5YTJkZjYyZmNiNzdhNDljZjc0ODMwNjc2NTQ0OGQ4YjVlOTM=@italy.astroapps.io:443?plugin=v2ray-plugin%3Bmode%3Dwebsocket%3Bhost%3Ditaly.astroapps.io%3Bpath%3
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpjNDBkNjBkMWM4NDdlNjMwOTgwNThjNzUyNDY4MGYzNDljOTA0MmY5MzJkOGU3OWM=@belgium.astroapps.io:443?plugin=v2ray-plugin%3Bmode%3Dwebsocket%3Bhost%3Dbelgium.astroapps.io%3Bpa
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNToxYzU3NjU0MzA4ZGY2ZDliOTNiMmJmNzQ5ZGQ5ZjIxZWQ3MzU1YWFiOGZkN2ZmYmI=@finland.astroapps.io:443?plugin=v2ray-plugin%3Bmode%3Dwebsocket%3Bhost%3Dfinland.astroapps.io%3Bpa
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTphOTM3OTM4YjRmYmZmYmRjMzI1N2Q4M2U5ZDY4Y2IyYmFmM2NiNjU0MDBkOWNhM2Y=@australia.astroapps.io:443?plugin=v2ray-plugin%3Bmode%3Dwebsocket%3Bhost%3Daustralia.astroapps.io%
+DROP unsupported/blocked :: ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0=@8.209.80.17:443#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.45:19999?#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1jZmI6SmRtUks5Z01FcUZnczhuUA@5.188.181.201:9003?#Notorgames_0
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.212:8080?#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.63:19999?#Notorgames_0
 DROP unsupported/blocked :: # profile-title: 🏳️ БЕЛЫЕ СПИСКИ 🏳️ WHITE LISTS | CIDR | Mobile-150-(1)
 DROP unsupported/blocked :: # profile-update-interval: 1
-DROP unsupported/blocked :: # Date/Time: 2026-11-28 / 21:44 (Moscow)
-DROP unsupported/blocked :: # Количество: 40
+DROP unsupported/blocked :: # Date/Time: 2026-11-29 / 07:16 (Moscow)
+DROP unsupported/blocked :: # Количество: 20
 DROP unsupported/blocked :: # For more info and VPN-configs - visit: www.github.com/igareck/vpn-configs-for-russia
 DROP dead endpoint :: 184.170.131.163:443
 DROP dead endpoint :: 79.137.203.200:443
@@ -662,335 +659,177 @@ DROP dead endpoint :: 195.123.240.65:443
 DROP dead endpoint :: arranged-samuel-cradle-hayes.trycloudflare.com:443
 DROP dead endpoint :: 16.106.7.232:20086
 DROP dead endpoint :: 16.106.7.232:20086
-DROP dead endpoint :: 80.66.79.203:443
-DROP dead endpoint :: 45.91.55.14:443
-DROP dead endpoint :: f309e0t.fi4.h1clayd.click:443
-DROP dead endpoint :: 66.90.91.131:443
-DROP dead endpoint :: 45.91.55.14:443
-DROP dead endpoint :: mepladu.speedtec.ru:443
-DROP dead endpoint :: s1.mymediafamily.com:443
-DROP dead endpoint :: 195.209.213.70:443
-DROP dead endpoint :: 31.129.42.83:443
-DROP dead endpoint :: 138.124.106.186:443
+DROP dead endpoint :: c9a07.tornadonext.com:443
+DROP dead endpoint :: ee.prosetupvideo.shop:443
+DROP dead endpoint :: 94.183.195.245:8454
+DROP dead endpoint :: de-04.avroraservice.online:8443
+DROP dead endpoint :: 128.254.186.82:13337
+DROP dead endpoint :: 2.26.27.146:443
+DROP dead endpoint :: 2.29.62.181:443
 DROP dead endpoint :: 62.109.9.14:587
-DROP dead endpoint :: 82.152.141.167:443
-DROP dead endpoint :: 45.91.55.14:443
-DROP dead endpoint :: 153.56.231.124:443
-DROP dead endpoint :: 2.27.40.12:443
-DROP dead endpoint :: 193.233.199.94:443
-DROP dead endpoint :: 37.233.80.144:2095
-DROP dead endpoint :: 84.32.51.135:443
-DROP dead endpoint :: 167.233.178.172:8443
-DROP dead endpoint :: 177.3.217.3:443
-DROP dead endpoint :: 149.33.27.162:443
-DROP dead endpoint :: 94.228.166.160:8443
-DROP dead endpoint :: cedar.filnex.baby:443
-DROP dead endpoint :: 89.125.175.24:8443
-DROP dead endpoint :: 127.0.0.1:443
-DROP dead endpoint :: 201.8.64.226:443
-DROP dead endpoint :: 185.86.145.173:443
-DROP dead endpoint :: 103.106.229.37:21001
-DROP dead endpoint :: 185.86.145.173:443
-DROP dead endpoint :: vks2.grafna.shop:443
-DROP dead endpoint :: 0.0.0.0:9872
-DROP dead endpoint :: 0.0.0.0:1
-DROP dead endpoint :: 77.73.20.134:2099
-DROP dead endpoint :: 86.53.207.113:443
-DROP dead endpoint :: nl-s-2-b1.pythonmakemigreat.wiki:61374
-DROP dead endpoint :: 195.63.138.212:9444
-DROP dead endpoint :: 83.141.79.238:8443
-DROP dead endpoint :: 185.246.155.91:10403
-DROP dead endpoint :: ch5.h1cloud.net:25035
-DROP dead endpoint :: 152.234.245.97:8443
-DROP dead endpoint :: 185.86.145.78:443
-DROP dead endpoint :: 188.225.78.178:443
-DROP dead endpoint :: 77.73.20.134:2100
-DROP dead endpoint :: 189.24.115.57:443
-DROP dead endpoint :: 48.102.167.110:61374
-DROP dead endpoint :: 51.170.191.10:63286
-DROP dead endpoint :: 156.245.234.97:2096
-DROP dead endpoint :: 38.207.178.113:20086
-DROP dead endpoint :: 109.107.189.69:8443
-DROP dead endpoint :: k6t8wxun3s.schoolbag.top:443
-DROP dead endpoint :: pol5.angelsleep9.com:443
-DROP dead endpoint :: 16.192.175.172:2053
-DROP dead endpoint :: 38.180.95.95:20086
-DROP dead endpoint :: 168.113.132.167:52006
-DROP dead endpoint :: 31.56.27.113:443
-DROP dead endpoint :: 77.73.20.131:2099
-DROP dead endpoint :: 82.27.77.74:443
-DROP dead endpoint :: 38.180.95.96:20086
-DROP dead endpoint :: 64.118.130.152:443
-DROP dead endpoint :: 185.242.247.177:8443
-DROP dead endpoint :: 38.244.198.105:20086
-DROP dead endpoint :: 83.171.241.155:25191
-DROP dead endpoint :: 172.233.56.100:443
-DROP dead endpoint :: 194.87.131.9:443
-DROP dead endpoint :: 129.101.99.221:443
-DROP dead endpoint :: 2.26.52.121:61374
-DROP dead endpoint :: 188.225.35.3:443
-DROP dead endpoint :: 31.57.185.176:443
-DROP dead endpoint :: 94.184.22.9:4343
-DROP dead endpoint :: app.streamru17.net:443
-DROP dead endpoint :: 94.26.35.240:25035
-DROP dead endpoint :: 91.108.247.47:15443
-DROP dead endpoint :: 38.207.178.137:20086
-DROP dead endpoint :: 94.26.35.241:25035
-DROP dead endpoint :: 77.232.40.206:443
-DROP dead endpoint :: cabinet.filnex.baby:443
-DROP dead endpoint :: 116.202.179.200:2096
-DROP dead endpoint :: 31.77.158.21:443
-DROP dead endpoint :: msk.substituteme.space:8843
-DROP dead endpoint :: 143.246.41.238:443
-DROP dead endpoint :: 37.18.15.192:2056
-DROP dead endpoint :: 80.96.108.29:8443
-DROP dead endpoint :: app.streamru17.net:443
-DROP dead endpoint :: 37.233.80.144:8443
-DROP dead endpoint :: 91.107.128.98:2082
-DROP dead endpoint :: 50.7.95.230:443
-DROP dead endpoint :: 195.209.221.235:443
-DROP dead endpoint :: 103.143.81.24:20086
-DROP dead endpoint :: cloudehouse24.ru:8443
-DROP dead endpoint :: 94.130.191.176:2087
-DROP dead endpoint :: 159.13.55.48:20000
-DROP dead endpoint :: 151.241.128.46:443
-DROP dead endpoint :: 2.27.40.12:443
-DROP dead endpoint :: 152.32.254.68:5010
-DROP dead endpoint :: 48.102.205.89:22444
 DROP dead endpoint :: 50.7.28.213:443
-DROP dead endpoint :: 48.102.229.114:443
-DROP dead endpoint :: 83.229.127.243:20086
-DROP dead endpoint :: 185.86.145.173:443
-DROP dead endpoint :: sg.fasti.win:443
-DROP dead endpoint :: 79.182.70.199:443
-DROP dead endpoint :: 177.202.64.13:61374
-DROP dead endpoint :: 77.73.20.131:8446
-DROP dead endpoint :: 144.31.1.172:443
-DROP dead endpoint :: 77.73.20.134:2099
-DROP dead endpoint :: 38.180.149.71:20086
-DROP dead endpoint :: 31.56.222.141:8080
-DROP dead endpoint :: archive.filnex.baby:443
-DROP dead endpoint :: 65.109.248.20:2087
-DROP dead endpoint :: 5.161.131.202:2083
-DROP dead endpoint :: 188.68.216.33:443
-DROP dead endpoint :: 87.242.95.170:443
-DROP dead endpoint :: 87.228.32.97:443
-DROP dead endpoint :: 85.193.90.187:443
-DROP dead endpoint :: 37.49.225.52:443
-DROP dead endpoint :: 185.86.145.78:443
-DROP dead endpoint :: 116.202.179.200:2053
-DROP dead endpoint :: 116.202.179.200:8443
-DROP dead endpoint :: 38.180.95.2:20086
-DROP dead endpoint :: 144.31.249.184:443
-DROP dead endpoint :: cloudehouse24.ru:8443
-DROP dead endpoint :: 136.234.9.24:443
-DROP dead endpoint :: 31.59.157.14:2087
-DROP dead endpoint :: 91.211.27.231:42848
-DROP dead endpoint :: ai.smrtai.top:443
-DROP dead endpoint :: 31.76.116.145:7443
-DROP dead endpoint :: 201.58.139.254:25191
-DROP dead endpoint :: 88.216.214.159:443
-DROP dead endpoint :: 31.76.3.37:443
-DROP dead endpoint :: 116.202.179.200:8443
-DROP dead endpoint :: 94.183.164.48:443
-DROP dead endpoint :: 185.86.145.78:443
-DROP dead endpoint :: 31.77.28.173:443
-DROP dead endpoint :: 147.45.221.225:443
-DROP dead endpoint :: 1.160.3.170:19482
-DROP dead endpoint :: fl7.angelsleep9.com:443
-DROP dead endpoint :: 168.113.132.167:52006
-DROP dead endpoint :: 148.113.5.22:443
-DROP dead endpoint :: 188.225.36.219:443
-DROP dead endpoint :: dns.linllc.site:443
-DROP dead endpoint :: 43.110.39.161:443
-DROP dead endpoint :: 91.185.83.4:8444
-DROP dead endpoint :: 31.76.3.51:443
-DROP dead endpoint :: 83.141.79.238:8443
-DROP dead endpoint :: 80.243.228.4:2085
-DROP dead endpoint :: 193.122.106.29:20000
-DROP dead endpoint :: srv-17e124.21freedom.net:11592
-DROP dead endpoint :: 49.12.209.163:8080
-DROP dead endpoint :: 212.102.227.131:15443
-DROP dead endpoint :: 206.245.152.137:37443
-DROP dead endpoint :: 167.233.189.229:8443
-DROP dead endpoint :: 80.243.228.13:2085
-DROP dead endpoint :: 94.130.191.176:2096
-DROP dead endpoint :: 135.136.183.53:443
-DROP dead endpoint :: 45.136.15.212:20086
-DROP dead endpoint :: 31.77.142.19:443
-DROP dead endpoint :: 161.120.223.62:8443
-DROP dead endpoint :: 201.58.139.66:443
-DROP dead endpoint :: 84.32.154.74:443
-DROP dead endpoint :: 201.58.142.38:443
-DROP dead endpoint :: 195.63.138.212:8443
+DROP dead endpoint :: 176.108.240.65:9892
+DROP dead endpoint :: 178.218.198.55:443
+DROP dead endpoint :: go-obsh-auto-drun.keno.su:443
+DROP dead endpoint :: 90e13.lecomain.com:443
+DROP dead endpoint :: 129.159.156.109:50160
+DROP dead endpoint :: dab03.lumariqis.com:443
+DROP dead endpoint :: 213.165.53.128:8443
+DROP dead endpoint :: 187.54.12.146:10455
+DROP dead endpoint :: 185.255.115.96:443
+DROP dead endpoint :: 144.31.225.51:443
+DROP dead endpoint :: 144.34.238.191:43812
+DROP dead endpoint :: 2.26.204.46:31001
+DROP dead endpoint :: bgsg2.hikigo.com:443
+DROP dead endpoint :: 51.68.221.125:443
+DROP dead endpoint :: 191.44.48.239:443
+DROP dead endpoint :: 176.108.244.162:443
 DROP dead endpoint :: 213.176.92.168:10444
-DROP dead endpoint :: 48.103.120.22:443
-DROP dead endpoint :: 146.19.254.171:8443
-DROP dead endpoint :: 2.56.127.202:17101
-DROP dead endpoint :: 144.124.246.61:8442
-DROP dead endpoint :: zfapi.zalolink.com:43149
-DROP dead endpoint :: 48.102.130.17:443
-DROP dead endpoint :: 196.245.217.70:443
-DROP dead endpoint :: 48.102.174.164:37443
-DROP dead endpoint :: 185.246.155.91:10103
-DROP dead endpoint :: 182.16.69.178:443
-DROP dead endpoint :: 195.63.138.212:16443
-DROP dead endpoint :: 185.244.182.162:443
-DROP dead endpoint :: 188.225.36.219:443
-DROP dead endpoint :: 78ec29x.fi2.h1clayd.click:443
+DROP dead endpoint :: 2.26.101.102:443
+DROP dead endpoint :: 195.63.138.212:15443
+DROP dead endpoint :: zorvik.klyck.online:443
+DROP dead endpoint :: 45.194.66.30:443
+DROP dead endpoint :: 89.37.192.226:443
+DROP dead endpoint :: 195.63.138.212:9444
+DROP dead endpoint :: go-obsh-auto-drun.keno.su:443
+DROP dead endpoint :: 132.243.67.190:443
+DROP dead endpoint :: leviko-hk5202.shopingggg.ir:31001
+DROP dead endpoint :: 91.134.39.129:443
+DROP dead endpoint :: 87.121.105.208:443
+DROP dead endpoint :: 176.108.245.131:9880
+DROP dead endpoint :: ee.prosetupvideo.shop:443
+DROP dead endpoint :: 167.235.206.94:9443
+DROP dead endpoint :: 0.0.0.0:9872
+DROP dead endpoint :: cloudehouse24.ru:8443
+DROP dead endpoint :: 48.103.144.118:8443
+DROP dead endpoint :: 0.0.0.0:1
+DROP dead endpoint :: 167.235.206.94:2053
+DROP dead endpoint :: 147.45.63.72:443
+DROP dead endpoint :: ee.prosetupvideo.shop:443
+DROP dead endpoint :: 18.193.69.87:443
+DROP dead endpoint :: 45.132.177.8:9882
+DROP dead endpoint :: 82.202.142.29:9881
+DROP dead endpoint :: 179.254.169.116:8443
+DROP dead endpoint :: 81.163.22.238:443
+DROP dead endpoint :: uk-tube-01.stre4m.net:13337
+DROP dead endpoint :: 128.254.186.57:13337
 DROP dead endpoint :: 195.63.138.212:10444
-DROP dead endpoint :: 48.102.172.114:443
-DROP dead endpoint :: vks3.grafna.shop:443
-DROP dead endpoint :: 31.56.27.113:443
-DROP dead endpoint :: 152.234.248.107:8443
-DROP dead endpoint :: 138.124.80.29:443
-DROP dead endpoint :: 91.107.188.129:2083
-DROP dead endpoint :: 38.180.150.151:20086
-DROP dead endpoint :: 85.189.89.170:20086
-DROP dead endpoint :: 80.249.112.87:2095
-DROP dead endpoint :: 77.73.20.131:8444
-DROP dead endpoint :: music.3apes.online:443
-DROP dead endpoint :: 168.113.252.11:443
-DROP dead endpoint :: 78.159.245.147:445
-DROP dead endpoint :: 187.52.44.79:443
-DROP dead endpoint :: 193.160.208.240:443
-DROP dead endpoint :: 201.58.139.254:25191
-DROP dead endpoint :: 48.102.173.125:444
-DROP dead endpoint :: 193.160.208.240:443
-DROP dead endpoint :: 45.144.136.202:20086
-DROP dead endpoint :: 37.202.244.120:8888
-DROP dead endpoint :: ch5.h1cloud.net:25035
-DROP dead endpoint :: 167.233.189.229:2096
-DROP dead endpoint :: 87.228.101.3:443
-DROP dead endpoint :: 85.14.243.91:8443
-DROP dead endpoint :: 213.178.155.234:8443
-DROP dead endpoint :: 212.102.227.131:12443
-DROP dead endpoint :: 188.225.36.219:443
+DROP dead endpoint :: cloudehouse24.ru:8443
+DROP dead endpoint :: 48.102.229.114:443
+DROP dead endpoint :: 185.71.216.177:2092
+DROP dead endpoint :: cloudehouse24.ru:8443
 DROP dead endpoint :: 167.233.178.172:2053
-DROP dead endpoint :: 93.190.9.142:3090
-DROP dead endpoint :: 78.159.245.147:445
-DROP dead endpoint :: 179.254.191.251:4444
-DROP dead endpoint :: 77.73.20.131:8444
-DROP dead endpoint :: 161.33.20.255:8880
-DROP dead endpoint :: 77.73.20.131:2100
-DROP dead endpoint :: 201.24.50.81:443
-DROP dead endpoint :: 116.202.184.184:27181
+DROP dead endpoint :: cloudehouse24.ru:8443
+DROP dead endpoint :: ee.prosetupvideo.shop:443
+DROP dead endpoint :: uk-tube-01.stre4m.net:13337
+DROP dead endpoint :: b9dd0.lumariqis.com:443
+DROP dead endpoint :: uk-tube-01.stre4m.net:13337
+DROP dead endpoint :: 116.202.179.200:8443
+DROP dead endpoint :: 128.254.186.80:13337
+DROP dead endpoint :: 48.102.214.211:443
+DROP dead endpoint :: 84.32.154.74:443
+DROP dead endpoint :: 201.4.100.25:5443
+DROP dead endpoint :: 94.183.195.245:8452
+DROP dead endpoint :: ee.prosetupvideo.shop:443
+DROP dead endpoint :: 144.124.246.61:8442
+DROP dead endpoint :: 91.107.186.215:443
+DROP dead endpoint :: xinnusvpn.duckdns.org:8443
+DROP dead endpoint :: 127.0.0.1:80
+DROP dead endpoint :: 195.63.138.212:16443
+DROP dead endpoint :: 45.132.178.108:443
+DROP dead endpoint :: 88.119.176.54:443
+DROP dead endpoint :: 84.54.47.216:443
+DROP dead endpoint :: 87.242.103.68:443
+DROP dead endpoint :: 45.132.179.90:443
+DROP dead endpoint :: 138.124.80.29:443
+DROP dead endpoint :: 45.88.177.79:8443
+DROP dead endpoint :: 164.5.224.215:61374
+DROP dead endpoint :: 45.132.179.172:9894
+DROP dead endpoint :: 176.108.245.21:9881
+DROP dead endpoint :: 193.163.203.170:443
+DROP dead endpoint :: deca1.ggdrops.cc:443
+DROP dead endpoint :: pl-b1.golangwikito.cfd:443
+DROP dead endpoint :: 168.113.252.93:9892
+DROP dead endpoint :: depotchannel.lucheeebezlimitnoekino.stream:443
+DROP dead endpoint :: 13.143.187.220:443
+DROP dead endpoint :: go-obsh-auto-drun.keno.su:443
+DROP dead endpoint :: jp.777678.xyz:43812
+DROP dead endpoint :: b3cd32g.es9.h1clayd.click:443
+DROP dead endpoint :: uk-tube-01.stre4m.net:13337
+DROP dead endpoint :: 178.218.198.55:443
+DROP dead endpoint :: 153.52.87.6:8443
+DROP dead endpoint :: plnext-01.avroraservice.online:8443
+DROP dead endpoint :: 72.56.245.146:8881
+DROP dead endpoint :: 45.194.66.30:443
+DROP dead endpoint :: 185.200.199.122:443
+DROP dead endpoint :: vpn-hk-004.fastervpn.world:443
+DROP dead endpoint :: 43.159.41.66:8443
+DROP dead endpoint :: b3cd32g.es9.h1clayd.click:443
+DROP dead endpoint :: uk-tube-01.stre4m.net:13337
+DROP dead endpoint :: 212.127.91.79:443
+DROP dead endpoint :: mepladu.klyck.online:443
+DROP dead endpoint :: 176.108.245.230:9871
+DROP dead endpoint :: 48.102.207.168:443
+DROP dead endpoint :: 128.254.186.190:13337
+DROP dead endpoint :: 45.132.179.172:9872
+DROP dead endpoint :: 37.123.193.151:4942
+DROP dead endpoint :: 45.91.8.180:443
+DROP dead endpoint :: cloud-de01.dynv6.net:443
+DROP dead endpoint :: 18.193.69.87:443
+DROP dead endpoint :: 82.152.141.167:443
+DROP dead endpoint :: 144.31.131.73:443
+DROP dead endpoint :: 89.22.234.77:443
+DROP dead endpoint :: 132.243.66.159:443
+DROP dead endpoint :: ee-b1.prosetupvideo.shop:443
+DROP dead endpoint :: cloudehouse24.ru:8443
+DROP dead endpoint :: 132.243.67.190:443
+DROP dead endpoint :: 176.108.240.65:9889
+DROP dead endpoint :: referred-exposure-perhaps-greetings.trycloudflare.com:443
+DROP dead endpoint :: 195.209.208.242:443
+DROP dead endpoint :: 82.148.241.246:8443
+DROP dead endpoint :: 5.196.245.125:443
+DROP dead endpoint :: 128.254.186.163:13337
+DROP dead endpoint :: 45.150.195.19:443
+DROP dead endpoint :: 193.124.66.172:443
+DROP dead endpoint :: 132.243.66.153:443
+DROP dead endpoint :: 167.233.178.172:2087
+DROP dead endpoint :: 50.7.95.230:443
+DROP dead endpoint :: 95.216.183.196:2087
+DROP dead endpoint :: 109.71.247.170:443
+DROP dead endpoint :: 88.218.170.118:443
+DROP dead endpoint :: 128.254.186.213:13337
+DROP dead endpoint :: 178.218.198.55:443
+DROP dead endpoint :: hssvideo.fantoff.online:443
+DROP dead endpoint :: 201.34.129.176:28038
+DROP dead endpoint :: 45.132.176.63:9881
+DROP dead endpoint :: 91.192.158.104:443
+DROP dead endpoint :: de-04.avroraservice.online:8443
+DROP dead endpoint :: 186.246.13.65:443
+DROP dead endpoint :: uk-tube-01.stre4m.net:13337
+DROP dead endpoint :: 82.40.37.115:443
+DROP dead endpoint :: 45.10.43.219:8443
+DROP dead endpoint :: 94.130.191.176:2087
+DROP dead endpoint :: cloudehouse24.ru:8443
+DROP dead endpoint :: 8.217.1.203:8443
+DROP dead endpoint :: 144.31.0.153:443
+DROP dead endpoint :: 156.226.168.221:35193
+DROP dead endpoint :: 94.183.195.245:8455
+DROP dead endpoint :: 195.63.138.212:8443
+DROP dead endpoint :: 127.0.0.1:80
+DROP dead endpoint :: 132.243.67.190:443
+DROP dead endpoint :: 82.202.138.238:443
+DROP dead endpoint :: 153.52.155.235:443
 DROP dead endpoint :: cloudehouse24.ru:8443
 DROP dead endpoint :: 0.0.0.0:1
-DROP dead endpoint :: 2.26.93.106:443
-DROP dead endpoint :: 45.192.193.54:35600
-DROP dead endpoint :: 185.86.145.78:443
-DROP dead endpoint :: 103.88.243.142:11592
-DROP dead endpoint :: 189.24.101.243:443
-DROP dead endpoint :: 65.109.212.44:2095
-DROP dead endpoint :: germanyafterpool.fun:443
-DROP dead endpoint :: 2.29.217.176:8080
-DROP dead endpoint :: 95.216.183.196:2087
-DROP dead endpoint :: 94.130.191.176:2096
-DROP dead endpoint :: de7.angelsleep9.com:443
-DROP dead endpoint :: 2.56.127.202:17101
-DROP dead endpoint :: nl-s-2-b1.pythonmakemigreat.wiki:443
-DROP dead endpoint :: 2.27.40.12:443
-DROP dead endpoint :: 185.86.145.78:443
-DROP dead endpoint :: 94.183.164.11:443
-DROP dead endpoint :: 193.160.208.240:443
-DROP dead endpoint :: 193.233.208.179:777
-DROP dead endpoint :: 2.26.93.106:443
-DROP dead endpoint :: static-se.snobmenu.xyz:36443
-DROP dead endpoint :: 150.230.229.100:20000
-DROP dead endpoint :: 46.243.233.194:443
-DROP dead endpoint :: cloudehouse24.ru:8443
-DROP dead endpoint :: srv-17e124.21freedom.net:11592
-DROP dead endpoint :: 31.184.244.97:64921
-DROP dead endpoint :: 185.86.145.173:443
-DROP dead endpoint :: 38.180.149.224:20086
-DROP dead endpoint :: 31.76.230.58:8846
-DROP dead endpoint :: app.streamru17.net:443
-DROP dead endpoint :: 89.125.175.204:8443
-DROP dead endpoint :: 188.225.78.178:443
-DROP dead endpoint :: 82.40.63.149:8443
-DROP dead endpoint :: 91.211.27.231:42848
-DROP dead endpoint :: 31.76.31.75:4443
-DROP dead endpoint :: 94.139.250.226:443
-DROP dead endpoint :: cloudehouse24.ru:8443
-DROP dead endpoint :: 91.108.247.47:15443
-DROP dead endpoint :: 136.234.25.220:12443
-DROP dead endpoint :: 91.211.27.217:58509
-DROP dead endpoint :: 45.88.177.79:8443
-DROP dead endpoint :: 201.10.91.216:25035
-DROP dead endpoint :: 65.109.253.200:2087
-DROP dead endpoint :: 138.124.80.29:443
-DROP dead endpoint :: 103.88.243.142:11592
-DROP dead endpoint :: 45.136.14.140:20086
-DROP dead endpoint :: chcdn.fius.dev:443
-DROP dead endpoint :: 152.234.245.97:8443
-DROP dead endpoint :: 91.211.27.217:58509
-DROP dead endpoint :: 87.242.94.42:443
-DROP dead endpoint :: 147.45.153.29:443
-DROP dead endpoint :: 31.76.116.145:7443
-DROP dead endpoint :: 195.63.138.212:15443
-DROP dead endpoint :: 43.103.2.53:443
-DROP dead endpoint :: 185.86.145.78:443
-DROP dead endpoint :: 217.60.182.96:443
-DROP dead endpoint :: cloudehouse24.ru:8443
-DROP dead endpoint :: ch5.h1cloud.net:25035
-DROP dead endpoint :: 200.96.106.2:9889
-DROP dead endpoint :: 94.183.164.10:443
-DROP dead endpoint :: 46.8.210.33:8446
-DROP dead endpoint :: 91.207.183.48:443
+DROP dead endpoint :: steel7.hadsvpn.com:443
+DROP dead endpoint :: 92.63.193.41:443
+DROP dead endpoint :: 89.37.192.226:443
+DROP dead endpoint :: 43.159.41.66:8443
+DROP dead endpoint :: 94.183.195.245:8453
 DROP dead endpoint :: 195.63.138.212:6443
-DROP dead endpoint :: 132.145.80.230:80
-DROP dead endpoint :: 103.88.243.142:11592
-DROP dead endpoint :: 109.107.171.227:8443
-DROP dead endpoint :: 31.177.111.107:443
-DROP dead endpoint :: 23.237.202.254:443
-DROP dead endpoint :: 43.255.157.222:443
-DROP dead endpoint :: r5.pythonmakemigreat.wiki:8443
-DROP dead endpoint :: cloud-de01.dynv6.net:443
-DROP dead endpoint :: 156.245.234.97:2096
-DROP dead endpoint :: 185.102.75.145:12242
-DROP dead endpoint :: 94.183.164.13:443
-DROP dead endpoint :: 201.8.80.216:443
-DROP dead endpoint :: 83.147.19.242:8448
-DROP dead endpoint :: 167.233.178.172:8443
-DROP dead endpoint :: 82.148.14.100:52006
-DROP dead endpoint :: 13.143.187.220:443
-DROP dead endpoint :: 147.45.221.225:443
-DROP dead endpoint :: 129.154.61.196:800
-DROP dead endpoint :: 136.148.213.129:443
-DROP dead endpoint :: 171.22.114.62:443
-DROP dead endpoint :: 94.139.250.226:443
-DROP dead endpoint :: 38.180.95.176:20086
-DROP dead endpoint :: 45.86.74.209:443
-DROP dead endpoint :: 37.233.80.144:2087
-DROP dead endpoint :: cloudehouse24.ru:8443
-DROP dead endpoint :: 48.103.120.22:443
-DROP dead endpoint :: 31.59.148.132:443
-DROP dead endpoint :: 132.243.67.210:25035
-DROP dead endpoint :: 136.148.213.129:443
-DROP dead endpoint :: 31.177.111.107:443
-DROP dead endpoint :: 188.225.36.108:443
-DROP dead endpoint :: 85.14.243.91:8443
-DROP dead endpoint :: 84.32.154.74:443
-DROP dead endpoint :: zynerio.com:3443
-DROP dead endpoint :: 116.202.184.184:27181
-DROP dead endpoint :: 203.57.82.106:443
-DROP dead endpoint :: 48.102.201.70:37443
-DROP dead endpoint :: 88.216.214.159:443
-DROP dead endpoint :: 13.141.51.100:25700
-DROP dead endpoint :: 177.202.78.111:444
-DROP dead endpoint :: 94.228.117.93:443
-DROP dead endpoint :: 31.59.150.180:443
-DROP dead endpoint :: 109.107.189.69:8443
-DROP dead endpoint :: 136.148.221.153:25191
-DROP dead endpoint :: 89.125.175.54:8443
-DROP dead endpoint :: 77.73.20.131:2099
-DROP dead endpoint :: depotchannel.lucheeebezlimitnoekino.stream:443
-DROP dead endpoint :: 78.159.245.147:445
-DROP dead endpoint :: 217.60.94.115:443
-DROP dead endpoint :: 185.239.0.207:8880
-DROP dead endpoint :: 213.171.26.51:23444
-DROP dead endpoint :: 212.113.116.78:443
+DROP dead endpoint :: 128.254.186.38:13337
+DROP dead endpoint :: 194.34.132.138:443
+DROP dead endpoint :: 84.38.189.122:443
 DROP dead endpoint :: fr.safepass.click:443
 DROP dead endpoint :: kz.keepsecurevpn.com:443
 DROP dead endpoint :: tr.safepass.click:443
@@ -1172,24 +1011,17 @@ DROP dead endpoint :: lol-rou-0001.api.neuralrelay.stream:443
 DROP dead endpoint :: 167.253.153.147:443
 DROP dead endpoint :: 72.56.34.155:9443
 DROP dead endpoint :: 218.152.227.25:12000
-DROP dead endpoint :: 168.113.252.102:9831
+DROP dead endpoint :: ee-b1.prosetupvideo.shop:443
 DROP dead endpoint :: ee.prosetupvideo.shop:443
 DROP dead endpoint :: ee.prosetupvideo.shop:443
 DROP dead endpoint :: ee.prosetupvideo.shop:443
-DROP dead endpoint :: 45.132.179.35:9871
-DROP dead endpoint :: 168.113.252.93:9892
-DROP dead endpoint :: djj.zjlo.top:23169
-DROP dead endpoint :: djj.zjlo.top:23169
-DROP dead endpoint :: 45.132.177.8:9882
-DROP dead endpoint :: 45.132.178.222:9892
-DROP dead endpoint :: 45.132.179.135:9889
-DROP dead endpoint :: 45.132.179.96:9889
-DROP dead endpoint :: b3cd32g.es9.h1clayd.click:443
-DROP dead endpoint :: 45.132.178.177:9872
+DROP dead endpoint :: ee.prosetupvideo.shop:443
+DROP dead endpoint :: ee.prosetupvideo.shop:443
+DROP dead endpoint :: ee.prosetupvideo.shop:443
+DROP dead endpoint :: ee.pythonmakemigreat.wiki:443
 DROP dead endpoint :: xinnusvpn.duckdns.org:8443
-DROP dead endpoint :: 5d0319t.nl7.h1clayd.click:443
-DROP dead endpoint :: 5d0319t.nl7.h1clayd.click:443
-DROP dead endpoint :: 5d0319t.nl7.h1clayd.click:443
+DROP dead endpoint :: cf.3666888.xyz:443
+DROP dead endpoint :: 18.193.69.87:443
 DROP dead endpoint :: yoy-api.bachidze.com:443
 DROP dead endpoint :: 185.126.93.225:443
 DROP dead endpoint :: 78.159.250.214:443
@@ -1363,6 +1195,103 @@ DROP dead endpoint :: du-rov.secureservice.top:8443
 DROP dead endpoint :: milo.rubinaz.xyz:8080
 DROP dead endpoint :: 152.32.254.68:5010
 DROP dead endpoint :: 152.32.254.68:5010
+DROP dead endpoint :: 158.160.235.223:993
+DROP dead endpoint :: 51.250.90.34:443
+DROP dead endpoint :: 51.250.39.162:443
+DROP dead endpoint :: 217.16.30.235:443
+DROP dead endpoint :: 51.250.27.109:2053
+DROP dead endpoint :: 158.160.12.31:443
+DROP dead endpoint :: 217.16.16.72:443
+DROP dead endpoint :: 51.250.24.230:443
+DROP dead endpoint :: 109.120.191.233:7443
+DROP dead endpoint :: 158.160.235.223:993
+DROP dead endpoint :: 109.120.191.233:80
+DROP dead endpoint :: 109.69.218.165:443
+DROP dead endpoint :: 109.120.191.233:8080
+DROP dead endpoint :: 109.120.191.233:8080
+DROP dead endpoint :: 109.69.218.167:443
+DROP dead endpoint :: 158.160.101.240:443
+DROP dead endpoint :: 51.250.67.51:443
+DROP dead endpoint :: 84.201.159.228:443
+DROP dead endpoint :: 158.160.101.240:443
+DROP dead endpoint :: 51.250.9.177:443
+DROP dead endpoint :: 109.69.218.166:443
+DROP dead endpoint :: 111.88.146.74:25462
+DROP dead endpoint :: 5.183.253.171:443
+DROP dead endpoint :: 109.69.218.165:443
+DROP dead endpoint :: 51.250.0.177:5555
+DROP dead endpoint :: 178.104.118.247:2087
+DROP dead endpoint :: 217.16.23.28:443
+DROP dead endpoint :: srv80.towersflowerss.com:443
+DROP dead endpoint :: freetg.strettenvpn.com:443
+DROP dead endpoint :: srv120.towersflowerss.com:65000
+DROP dead endpoint :: 212.41.28.109:4443
+DROP dead endpoint :: eep.musicperec.ru:443
+DROP dead endpoint :: 212.46.33.7:443
+DROP dead endpoint :: 185.100.157.171:443
+DROP dead endpoint :: 82.38.65.91:10086
+DROP dead endpoint :: 109.69.218.166:443
+DROP dead endpoint :: 130.12.242.182:443
+DROP dead endpoint :: 5.188.156.138:4443
+DROP dead endpoint :: 185.100.157.60:443
+DROP dead endpoint :: 109.69.218.164:443
+DROP dead endpoint :: 130.12.242.122:443
+DROP dead endpoint :: 185.16.36.164:443
+DROP dead endpoint :: 3.123.40.223:7500
+DROP dead endpoint :: 72.56.34.155:9443
+DROP dead endpoint :: 8.210.175.100:443
+DROP dead endpoint :: 87.228.124.196:4443
+DROP dead endpoint :: 109.69.218.166:443
+DROP dead endpoint :: ru7.frostmotiveseed.net:4443
+DROP dead endpoint :: 130.12.242.182:443
+DROP dead endpoint :: 109.69.218.165:443
+DROP dead endpoint :: 109.69.218.166:443
+DROP dead endpoint :: 109.69.218.164:443
+DROP dead endpoint :: 45.146.89.35:443
+DROP dead endpoint :: 109.69.218.167:443
+DROP dead endpoint :: 185.100.157.173:443
+DROP dead endpoint :: 8.218.199.24:443
+DROP dead endpoint :: 8.217.78.216:443
+DROP dead endpoint :: ru8.frostmotiveseed.net:4443
+DROP dead endpoint :: ru2.frostmotiveseed.net:4443
+DROP dead endpoint :: lol-nld-0001.api.neuralrelay.stream:443
+DROP dead endpoint :: ru3.frostmotiveseed.net:4443
+DROP dead endpoint :: 89.125.37.138:7443
+DROP dead endpoint :: 5.188.77.163:443
+DROP dead endpoint :: 158.160.102.236:443
+DROP dead endpoint :: 51.250.9.177:443
+DROP dead endpoint :: 141.98.7.174:1443
+DROP dead endpoint :: 51.250.83.190:5555
+DROP dead endpoint :: lol-sgp-0001.api.neuralrelay.stream:443
+DROP dead endpoint :: srv174.towersflowerss.com:65000
+DROP dead endpoint :: 104.224.157.40:443
+DROP dead endpoint :: 38.147.187.14:443
+DROP dead endpoint :: ch-gt-01.com:8443
+DROP dead endpoint :: flp.musicperec.ru:443
+DROP dead endpoint :: swp.musicperec.ru:443
+DROP dead endpoint :: fi.appav.online:2083
+DROP dead endpoint :: fi.appav.online:2083
+DROP dead endpoint :: ru.appav.net:2083
+DROP dead endpoint :: brp.perecmus.ru:443
+DROP dead endpoint :: srv162.towersflowerss.com:443
+DROP dead endpoint :: srv2.towersflowerss.com:443
+DROP dead endpoint :: srv189.towersflowerss.com:65000
+DROP dead endpoint :: new-de.vcfco.ir:7500
+DROP dead endpoint :: srv192.towersflowerss.com:64534
+DROP dead endpoint :: srv190.towersflowerss.com:443
+DROP dead endpoint :: test.dry-moose.test-cdn-kkk.com:443
+DROP dead endpoint :: fr2.appav.net:2083
+DROP dead endpoint :: plp.musicperec.ru:443
+DROP dead endpoint :: srv152.towersflowerss.com:64534
+DROP dead endpoint :: frp.musicperec.ru:443
+DROP dead endpoint :: srv168.towersflowerss.com:443
+DROP dead endpoint :: kz.appav.online:2083
+DROP dead endpoint :: usp.musicperec.ru:443
+DROP dead endpoint :: hk.chinablog.xyz:8080
+DROP dead endpoint :: 185.41.161.215:21
+DROP dead endpoint :: 185.41.161.215:23
+DROP dead endpoint :: 185.41.161.215:777
+DROP dead endpoint :: 185.41.161.215:888
 DROP dead endpoint :: 85.136.80.77:443
 DROP dead endpoint :: ru.fatvenv.space:8443
 DROP dead endpoint :: 85.136.81.101:8443
@@ -1548,576 +1477,178 @@ DROP dead endpoint :: lol-rou-0001.api.neuralrelay.stream:443
 DROP dead endpoint :: 167.253.153.147:443
 DROP dead endpoint :: 72.56.34.155:9443
 DROP dead endpoint :: 218.152.227.25:12000
-DROP dead endpoint :: 80.66.79.203:443
-DROP dead endpoint :: 45.91.55.14:443
-DROP dead endpoint :: f309e0t.fi4.h1clayd.click:443
-DROP dead endpoint :: 66.90.91.131:443
-DROP dead endpoint :: 45.91.55.14:443
-DROP dead endpoint :: mepladu.speedtec.ru:443
-DROP dead endpoint :: s1.mymediafamily.com:443
-DROP dead endpoint :: 195.209.213.70:443
-DROP dead endpoint :: 31.129.42.83:443
-DROP dead endpoint :: 138.124.106.186:443
+DROP dead endpoint :: c9a07.tornadonext.com:443
+DROP dead endpoint :: ee.prosetupvideo.shop:443
+DROP dead endpoint :: 94.183.195.245:8454
+DROP dead endpoint :: de-04.avroraservice.online:8443
+DROP dead endpoint :: 128.254.186.82:13337
+DROP dead endpoint :: 2.26.27.146:443
+DROP dead endpoint :: 2.29.62.181:443
 DROP dead endpoint :: 62.109.9.14:587
-DROP dead endpoint :: 82.152.141.167:443
-DROP dead endpoint :: 45.91.55.14:443
-DROP dead endpoint :: 153.56.231.124:443
-DROP dead endpoint :: 2.27.40.12:443
-DROP dead endpoint :: 193.233.199.94:443
-DROP dead endpoint :: 37.233.80.144:2095
-DROP dead endpoint :: 84.32.51.135:443
-DROP dead endpoint :: 167.233.178.172:8443
-DROP dead endpoint :: 177.3.217.3:443
-DROP dead endpoint :: 149.33.27.162:443
-DROP dead endpoint :: 94.228.166.160:8443
-DROP dead endpoint :: cedar.filnex.baby:443
-DROP dead endpoint :: 89.125.175.24:8443
-DROP dead endpoint :: 127.0.0.1:443
-DROP dead endpoint :: 201.8.64.226:443
-DROP dead endpoint :: 185.86.145.173:443
-DROP dead endpoint :: 103.106.229.37:21001
-DROP dead endpoint :: 185.86.145.173:443
-DROP dead endpoint :: vks2.grafna.shop:443
-DROP dead endpoint :: 0.0.0.0:9872
-DROP dead endpoint :: 0.0.0.0:1
-DROP dead endpoint :: 77.73.20.134:2099
-DROP dead endpoint :: 86.53.207.113:443
-DROP dead endpoint :: nl-s-2-b1.pythonmakemigreat.wiki:61374
-DROP dead endpoint :: 195.63.138.212:9444
-DROP dead endpoint :: 83.141.79.238:8443
-DROP dead endpoint :: 185.246.155.91:10403
-DROP dead endpoint :: ch5.h1cloud.net:25035
-DROP dead endpoint :: 152.234.245.97:8443
-DROP dead endpoint :: 185.86.145.78:443
-DROP dead endpoint :: 188.225.78.178:443
-DROP dead endpoint :: 77.73.20.134:2100
-DROP dead endpoint :: 189.24.115.57:443
-DROP dead endpoint :: 48.102.167.110:61374
-DROP dead endpoint :: 51.170.191.10:63286
-DROP dead endpoint :: 156.245.234.97:2096
-DROP dead endpoint :: 38.207.178.113:20086
-DROP dead endpoint :: 109.107.189.69:8443
-DROP dead endpoint :: k6t8wxun3s.schoolbag.top:443
-DROP dead endpoint :: pol5.angelsleep9.com:443
-DROP dead endpoint :: 16.192.175.172:2053
-DROP dead endpoint :: 38.180.95.95:20086
-DROP dead endpoint :: 168.113.132.167:52006
-DROP dead endpoint :: 31.56.27.113:443
-DROP dead endpoint :: 77.73.20.131:2099
-DROP dead endpoint :: 82.27.77.74:443
-DROP dead endpoint :: 38.180.95.96:20086
-DROP dead endpoint :: 64.118.130.152:443
-DROP dead endpoint :: 185.242.247.177:8443
-DROP dead endpoint :: 38.244.198.105:20086
-DROP dead endpoint :: 83.171.241.155:25191
-DROP dead endpoint :: 172.233.56.100:443
-DROP dead endpoint :: 194.87.131.9:443
-DROP dead endpoint :: 129.101.99.221:443
-DROP dead endpoint :: 2.26.52.121:61374
-DROP dead endpoint :: 188.225.35.3:443
-DROP dead endpoint :: 31.57.185.176:443
-DROP dead endpoint :: 94.184.22.9:4343
-DROP dead endpoint :: app.streamru17.net:443
-DROP dead endpoint :: 94.26.35.240:25035
-DROP dead endpoint :: 91.108.247.47:15443
-DROP dead endpoint :: 38.207.178.137:20086
-DROP dead endpoint :: 94.26.35.241:25035
-DROP dead endpoint :: 77.232.40.206:443
-DROP dead endpoint :: cabinet.filnex.baby:443
-DROP dead endpoint :: 116.202.179.200:2096
-DROP dead endpoint :: 31.77.158.21:443
-DROP dead endpoint :: msk.substituteme.space:8843
-DROP dead endpoint :: 143.246.41.238:443
-DROP dead endpoint :: 37.18.15.192:2056
-DROP dead endpoint :: 80.96.108.29:8443
-DROP dead endpoint :: app.streamru17.net:443
-DROP dead endpoint :: 37.233.80.144:8443
-DROP dead endpoint :: 91.107.128.98:2082
-DROP dead endpoint :: 50.7.95.230:443
-DROP dead endpoint :: 195.209.221.235:443
-DROP dead endpoint :: 103.143.81.24:20086
-DROP dead endpoint :: cloudehouse24.ru:8443
-DROP dead endpoint :: 94.130.191.176:2087
-DROP dead endpoint :: 159.13.55.48:20000
-DROP dead endpoint :: 151.241.128.46:443
-DROP dead endpoint :: 2.27.40.12:443
-DROP dead endpoint :: 152.32.254.68:5010
-DROP dead endpoint :: 48.102.205.89:22444
 DROP dead endpoint :: 50.7.28.213:443
-DROP dead endpoint :: 48.102.229.114:443
-DROP dead endpoint :: 83.229.127.243:20086
-DROP dead endpoint :: 185.86.145.173:443
-DROP dead endpoint :: sg.fasti.win:443
-DROP dead endpoint :: 79.182.70.199:443
-DROP dead endpoint :: 177.202.64.13:61374
-DROP dead endpoint :: 77.73.20.131:8446
-DROP dead endpoint :: 144.31.1.172:443
-DROP dead endpoint :: 77.73.20.134:2099
-DROP dead endpoint :: 38.180.149.71:20086
-DROP dead endpoint :: 31.56.222.141:8080
-DROP dead endpoint :: archive.filnex.baby:443
-DROP dead endpoint :: 65.109.248.20:2087
-DROP dead endpoint :: 5.161.131.202:2083
-DROP dead endpoint :: 188.68.216.33:443
-DROP dead endpoint :: 87.242.95.170:443
-DROP dead endpoint :: 87.228.32.97:443
-DROP dead endpoint :: 85.193.90.187:443
-DROP dead endpoint :: 37.49.225.52:443
-DROP dead endpoint :: 185.86.145.78:443
-DROP dead endpoint :: 116.202.179.200:2053
-DROP dead endpoint :: 116.202.179.200:8443
-DROP dead endpoint :: 38.180.95.2:20086
-DROP dead endpoint :: 144.31.249.184:443
-DROP dead endpoint :: cloudehouse24.ru:8443
-DROP dead endpoint :: 136.234.9.24:443
-DROP dead endpoint :: 31.59.157.14:2087
-DROP dead endpoint :: 91.211.27.231:42848
-DROP dead endpoint :: ai.smrtai.top:443
-DROP dead endpoint :: 31.76.116.145:7443
-DROP dead endpoint :: 201.58.139.254:25191
-DROP dead endpoint :: 88.216.214.159:443
-DROP dead endpoint :: 31.76.3.37:443
-DROP dead endpoint :: 116.202.179.200:8443
-DROP dead endpoint :: 94.183.164.48:443
-DROP dead endpoint :: 185.86.145.78:443
-DROP dead endpoint :: 31.77.28.173:443
-DROP dead endpoint :: 147.45.221.225:443
-DROP dead endpoint :: 1.160.3.170:19482
-DROP dead endpoint :: fl7.angelsleep9.com:443
-DROP dead endpoint :: 168.113.132.167:52006
-DROP dead endpoint :: 148.113.5.22:443
-DROP dead endpoint :: 188.225.36.219:443
-DROP dead endpoint :: dns.linllc.site:443
-DROP dead endpoint :: 43.110.39.161:443
-DROP dead endpoint :: 91.185.83.4:8444
-DROP dead endpoint :: 31.76.3.51:443
-DROP dead endpoint :: 83.141.79.238:8443
-DROP dead endpoint :: 80.243.228.4:2085
-DROP dead endpoint :: 193.122.106.29:20000
-DROP dead endpoint :: srv-17e124.21freedom.net:11592
-DROP dead endpoint :: 49.12.209.163:8080
-DROP dead endpoint :: 212.102.227.131:15443
-DROP dead endpoint :: 206.245.152.137:37443
-DROP dead endpoint :: 167.233.189.229:8443
-DROP dead endpoint :: 80.243.228.13:2085
-DROP dead endpoint :: 94.130.191.176:2096
-DROP dead endpoint :: 135.136.183.53:443
-DROP dead endpoint :: 45.136.15.212:20086
-DROP dead endpoint :: 31.77.142.19:443
-DROP dead endpoint :: 161.120.223.62:8443
-DROP dead endpoint :: 201.58.139.66:443
-DROP dead endpoint :: 84.32.154.74:443
-DROP dead endpoint :: 201.58.142.38:443
-DROP dead endpoint :: 195.63.138.212:8443
+DROP dead endpoint :: 176.108.240.65:9892
+DROP dead endpoint :: 178.218.198.55:443
+DROP dead endpoint :: go-obsh-auto-drun.keno.su:443
+DROP dead endpoint :: 90e13.lecomain.com:443
+DROP dead endpoint :: 129.159.156.109:50160
+DROP dead endpoint :: dab03.lumariqis.com:443
+DROP dead endpoint :: 213.165.53.128:8443
+DROP dead endpoint :: 187.54.12.146:10455
+DROP dead endpoint :: 185.255.115.96:443
+DROP dead endpoint :: 144.31.225.51:443
+DROP dead endpoint :: 144.34.238.191:43812
+DROP dead endpoint :: 2.26.204.46:31001
+DROP dead endpoint :: bgsg2.hikigo.com:443
+DROP dead endpoint :: 51.68.221.125:443
+DROP dead endpoint :: 191.44.48.239:443
+DROP dead endpoint :: 176.108.244.162:443
 DROP dead endpoint :: 213.176.92.168:10444
-DROP dead endpoint :: 48.103.120.22:443
-DROP dead endpoint :: 146.19.254.171:8443
-DROP dead endpoint :: 2.56.127.202:17101
-DROP dead endpoint :: 144.124.246.61:8442
-DROP dead endpoint :: zfapi.zalolink.com:43149
-DROP dead endpoint :: 48.102.130.17:443
-DROP dead endpoint :: 196.245.217.70:443
-DROP dead endpoint :: 48.102.174.164:37443
-DROP dead endpoint :: 185.246.155.91:10103
-DROP dead endpoint :: 182.16.69.178:443
-DROP dead endpoint :: 195.63.138.212:16443
-DROP dead endpoint :: 185.244.182.162:443
-DROP dead endpoint :: 188.225.36.219:443
-DROP dead endpoint :: 78ec29x.fi2.h1clayd.click:443
+DROP dead endpoint :: 2.26.101.102:443
+DROP dead endpoint :: 195.63.138.212:15443
+DROP dead endpoint :: zorvik.klyck.online:443
+DROP dead endpoint :: 45.194.66.30:443
+DROP dead endpoint :: 89.37.192.226:443
+DROP dead endpoint :: 195.63.138.212:9444
+DROP dead endpoint :: go-obsh-auto-drun.keno.su:443
+DROP dead endpoint :: 132.243.67.190:443
+DROP dead endpoint :: leviko-hk5202.shopingggg.ir:31001
+DROP dead endpoint :: 91.134.39.129:443
+DROP dead endpoint :: 87.121.105.208:443
+DROP dead endpoint :: 176.108.245.131:9880
+DROP dead endpoint :: ee.prosetupvideo.shop:443
+DROP dead endpoint :: 167.235.206.94:9443
+DROP dead endpoint :: 0.0.0.0:9872
+DROP dead endpoint :: cloudehouse24.ru:8443
+DROP dead endpoint :: 48.103.144.118:8443
+DROP dead endpoint :: 0.0.0.0:1
+DROP dead endpoint :: 167.235.206.94:2053
+DROP dead endpoint :: 147.45.63.72:443
+DROP dead endpoint :: ee.prosetupvideo.shop:443
+DROP dead endpoint :: 18.193.69.87:443
+DROP dead endpoint :: 45.132.177.8:9882
+DROP dead endpoint :: 82.202.142.29:9881
+DROP dead endpoint :: 179.254.169.116:8443
+DROP dead endpoint :: 81.163.22.238:443
+DROP dead endpoint :: uk-tube-01.stre4m.net:13337
+DROP dead endpoint :: 128.254.186.57:13337
 DROP dead endpoint :: 195.63.138.212:10444
-DROP dead endpoint :: 48.102.172.114:443
-DROP dead endpoint :: vks3.grafna.shop:443
-DROP dead endpoint :: 31.56.27.113:443
-DROP dead endpoint :: 152.234.248.107:8443
-DROP dead endpoint :: 138.124.80.29:443
-DROP dead endpoint :: 91.107.188.129:2083
-DROP dead endpoint :: 38.180.150.151:20086
-DROP dead endpoint :: 85.189.89.170:20086
-DROP dead endpoint :: 80.249.112.87:2095
-DROP dead endpoint :: 77.73.20.131:8444
-DROP dead endpoint :: music.3apes.online:443
-DROP dead endpoint :: 168.113.252.11:443
-DROP dead endpoint :: 78.159.245.147:445
-DROP dead endpoint :: 187.52.44.79:443
-DROP dead endpoint :: 193.160.208.240:443
-DROP dead endpoint :: 201.58.139.254:25191
-DROP dead endpoint :: 48.102.173.125:444
-DROP dead endpoint :: 193.160.208.240:443
-DROP dead endpoint :: 45.144.136.202:20086
-DROP dead endpoint :: 37.202.244.120:8888
-DROP dead endpoint :: ch5.h1cloud.net:25035
-DROP dead endpoint :: 167.233.189.229:2096
-DROP dead endpoint :: 87.228.101.3:443
-DROP dead endpoint :: 85.14.243.91:8443
-DROP dead endpoint :: 213.178.155.234:8443
-DROP dead endpoint :: 212.102.227.131:12443
-DROP dead endpoint :: 188.225.36.219:443
+DROP dead endpoint :: cloudehouse24.ru:8443
+DROP dead endpoint :: 48.102.229.114:443
+DROP dead endpoint :: 185.71.216.177:2092
+DROP dead endpoint :: cloudehouse24.ru:8443
 DROP dead endpoint :: 167.233.178.172:2053
-DROP dead endpoint :: 93.190.9.142:3090
-DROP dead endpoint :: 78.159.245.147:445
-DROP dead endpoint :: 179.254.191.251:4444
-DROP dead endpoint :: 77.73.20.131:8444
-DROP dead endpoint :: 161.33.20.255:8880
-DROP dead endpoint :: 77.73.20.131:2100
-DROP dead endpoint :: 201.24.50.81:443
-DROP dead endpoint :: 116.202.184.184:27181
+DROP dead endpoint :: cloudehouse24.ru:8443
+DROP dead endpoint :: ee.prosetupvideo.shop:443
+DROP dead endpoint :: uk-tube-01.stre4m.net:13337
+DROP dead endpoint :: b9dd0.lumariqis.com:443
+DROP dead endpoint :: uk-tube-01.stre4m.net:13337
+DROP dead endpoint :: 116.202.179.200:8443
+DROP dead endpoint :: 128.254.186.80:13337
+DROP dead endpoint :: 48.102.214.211:443
+DROP dead endpoint :: 84.32.154.74:443
+DROP dead endpoint :: 201.4.100.25:5443
+DROP dead endpoint :: 94.183.195.245:8452
+DROP dead endpoint :: ee.prosetupvideo.shop:443
+DROP dead endpoint :: 144.124.246.61:8442
+DROP dead endpoint :: 91.107.186.215:443
+DROP dead endpoint :: xinnusvpn.duckdns.org:8443
+DROP dead endpoint :: 127.0.0.1:80
+DROP dead endpoint :: 195.63.138.212:16443
+DROP dead endpoint :: 45.132.178.108:443
+DROP dead endpoint :: 88.119.176.54:443
+DROP dead endpoint :: 84.54.47.216:443
+DROP dead endpoint :: 87.242.103.68:443
+DROP dead endpoint :: 45.132.179.90:443
+DROP dead endpoint :: 138.124.80.29:443
+DROP dead endpoint :: 45.88.177.79:8443
+DROP dead endpoint :: 164.5.224.215:61374
+DROP dead endpoint :: 45.132.179.172:9894
+DROP dead endpoint :: 176.108.245.21:9881
+DROP dead endpoint :: 193.163.203.170:443
+DROP dead endpoint :: deca1.ggdrops.cc:443
+DROP dead endpoint :: pl-b1.golangwikito.cfd:443
+DROP dead endpoint :: 168.113.252.93:9892
+DROP dead endpoint :: depotchannel.lucheeebezlimitnoekino.stream:443
+DROP dead endpoint :: 13.143.187.220:443
+DROP dead endpoint :: go-obsh-auto-drun.keno.su:443
+DROP dead endpoint :: jp.777678.xyz:43812
+DROP dead endpoint :: b3cd32g.es9.h1clayd.click:443
+DROP dead endpoint :: uk-tube-01.stre4m.net:13337
+DROP dead endpoint :: 178.218.198.55:443
+DROP dead endpoint :: 153.52.87.6:8443
+DROP dead endpoint :: plnext-01.avroraservice.online:8443
+DROP dead endpoint :: 72.56.245.146:8881
+DROP dead endpoint :: 45.194.66.30:443
+DROP dead endpoint :: 185.200.199.122:443
+DROP dead endpoint :: vpn-hk-004.fastervpn.world:443
+DROP dead endpoint :: 43.159.41.66:8443
+DROP dead endpoint :: b3cd32g.es9.h1clayd.click:443
+DROP dead endpoint :: uk-tube-01.stre4m.net:13337
+DROP dead endpoint :: 212.127.91.79:443
+DROP dead endpoint :: mepladu.klyck.online:443
+DROP dead endpoint :: 176.108.245.230:9871
+DROP dead endpoint :: 48.102.207.168:443
+DROP dead endpoint :: 128.254.186.190:13337
+DROP dead endpoint :: 45.132.179.172:9872
+DROP dead endpoint :: 37.123.193.151:4942
+DROP dead endpoint :: 45.91.8.180:443
+DROP dead endpoint :: cloud-de01.dynv6.net:443
+DROP dead endpoint :: 18.193.69.87:443
+DROP dead endpoint :: 82.152.141.167:443
+DROP dead endpoint :: 144.31.131.73:443
+DROP dead endpoint :: 89.22.234.77:443
+DROP dead endpoint :: 132.243.66.159:443
+DROP dead endpoint :: ee-b1.prosetupvideo.shop:443
+DROP dead endpoint :: cloudehouse24.ru:8443
+DROP dead endpoint :: 132.243.67.190:443
+DROP dead endpoint :: 176.108.240.65:9889
+DROP dead endpoint :: referred-exposure-perhaps-greetings.trycloudflare.com:443
+DROP dead endpoint :: 195.209.208.242:443
+DROP dead endpoint :: 82.148.241.246:8443
+DROP dead endpoint :: 5.196.245.125:443
+DROP dead endpoint :: 128.254.186.163:13337
+DROP dead endpoint :: 45.150.195.19:443
+DROP dead endpoint :: 193.124.66.172:443
+DROP dead endpoint :: 132.243.66.153:443
+DROP dead endpoint :: 167.233.178.172:2087
+DROP dead endpoint :: 50.7.95.230:443
+DROP dead endpoint :: 95.216.183.196:2087
+DROP dead endpoint :: 109.71.247.170:443
+DROP dead endpoint :: 88.218.170.118:443
+DROP dead endpoint :: 128.254.186.213:13337
+DROP dead endpoint :: 178.218.198.55:443
+DROP dead endpoint :: hssvideo.fantoff.online:443
+DROP dead endpoint :: 201.34.129.176:28038
+DROP dead endpoint :: 45.132.176.63:9881
+DROP dead endpoint :: 91.192.158.104:443
+DROP dead endpoint :: de-04.avroraservice.online:8443
+DROP dead endpoint :: 186.246.13.65:443
+DROP dead endpoint :: uk-tube-01.stre4m.net:13337
+DROP dead endpoint :: 82.40.37.115:443
+DROP dead endpoint :: 45.10.43.219:8443
+DROP dead endpoint :: 94.130.191.176:2087
+DROP dead endpoint :: cloudehouse24.ru:8443
+DROP dead endpoint :: 8.217.1.203:8443
+DROP dead endpoint :: 144.31.0.153:443
+DROP dead endpoint :: 156.226.168.221:35193
+DROP dead endpoint :: 94.183.195.245:8455
+DROP dead endpoint :: 195.63.138.212:8443
+DROP dead endpoint :: 127.0.0.1:80
+DROP dead endpoint :: 132.243.67.190:443
+DROP dead endpoint :: 82.202.138.238:443
+DROP dead endpoint :: 153.52.155.235:443
 DROP dead endpoint :: cloudehouse24.ru:8443
 DROP dead endpoint :: 0.0.0.0:1
-DROP dead endpoint :: 2.26.93.106:443
-DROP dead endpoint :: 45.192.193.54:35600
-DROP dead endpoint :: 185.86.145.78:443
-DROP dead endpoint :: 103.88.243.142:11592
-DROP dead endpoint :: 189.24.101.243:443
-DROP dead endpoint :: 65.109.212.44:2095
-DROP dead endpoint :: germanyafterpool.fun:443
-DROP dead endpoint :: 2.29.217.176:8080
-DROP dead endpoint :: 95.216.183.196:2087
-DROP dead endpoint :: 94.130.191.176:2096
-DROP dead endpoint :: de7.angelsleep9.com:443
-DROP dead endpoint :: 2.56.127.202:17101
-DROP dead endpoint :: nl-s-2-b1.pythonmakemigreat.wiki:443
-DROP dead endpoint :: 2.27.40.12:443
-DROP dead endpoint :: 185.86.145.78:443
-DROP dead endpoint :: 94.183.164.11:443
-DROP dead endpoint :: 193.160.208.240:443
-DROP dead endpoint :: 193.233.208.179:777
-DROP dead endpoint :: 2.26.93.106:443
-DROP dead endpoint :: static-se.snobmenu.xyz:36443
-DROP dead endpoint :: 150.230.229.100:20000
-DROP dead endpoint :: 46.243.233.194:443
-DROP dead endpoint :: cloudehouse24.ru:8443
-DROP dead endpoint :: srv-17e124.21freedom.net:11592
-DROP dead endpoint :: 31.184.244.97:64921
-DROP dead endpoint :: 185.86.145.173:443
-DROP dead endpoint :: 38.180.149.224:20086
-DROP dead endpoint :: 31.76.230.58:8846
-DROP dead endpoint :: app.streamru17.net:443
-DROP dead endpoint :: 89.125.175.204:8443
-DROP dead endpoint :: 188.225.78.178:443
-DROP dead endpoint :: 82.40.63.149:8443
-DROP dead endpoint :: 91.211.27.231:42848
-DROP dead endpoint :: 31.76.31.75:4443
-DROP dead endpoint :: 94.139.250.226:443
-DROP dead endpoint :: cloudehouse24.ru:8443
-DROP dead endpoint :: 91.108.247.47:15443
-DROP dead endpoint :: 136.234.25.220:12443
-DROP dead endpoint :: 91.211.27.217:58509
-DROP dead endpoint :: 45.88.177.79:8443
-DROP dead endpoint :: 201.10.91.216:25035
-DROP dead endpoint :: 65.109.253.200:2087
-DROP dead endpoint :: 138.124.80.29:443
-DROP dead endpoint :: 103.88.243.142:11592
-DROP dead endpoint :: 45.136.14.140:20086
-DROP dead endpoint :: chcdn.fius.dev:443
-DROP dead endpoint :: 152.234.245.97:8443
-DROP dead endpoint :: 91.211.27.217:58509
-DROP dead endpoint :: 87.242.94.42:443
-DROP dead endpoint :: 147.45.153.29:443
-DROP dead endpoint :: 31.76.116.145:7443
-DROP dead endpoint :: 195.63.138.212:15443
-DROP dead endpoint :: 43.103.2.53:443
-DROP dead endpoint :: 185.86.145.78:443
-DROP dead endpoint :: 217.60.182.96:443
-DROP dead endpoint :: cloudehouse24.ru:8443
-DROP dead endpoint :: ch5.h1cloud.net:25035
-DROP dead endpoint :: 200.96.106.2:9889
-DROP dead endpoint :: 94.183.164.10:443
-DROP dead endpoint :: 46.8.210.33:8446
-DROP dead endpoint :: 91.207.183.48:443
+DROP dead endpoint :: steel7.hadsvpn.com:443
+DROP dead endpoint :: 92.63.193.41:443
+DROP dead endpoint :: 89.37.192.226:443
+DROP dead endpoint :: 43.159.41.66:8443
+DROP dead endpoint :: 94.183.195.245:8453
 DROP dead endpoint :: 195.63.138.212:6443
-DROP dead endpoint :: 132.145.80.230:80
-DROP dead endpoint :: 103.88.243.142:11592
-DROP dead endpoint :: 109.107.171.227:8443
-DROP dead endpoint :: 31.177.111.107:443
-DROP dead endpoint :: 23.237.202.254:443
-DROP dead endpoint :: 43.255.157.222:443
-DROP dead endpoint :: r5.pythonmakemigreat.wiki:8443
-DROP dead endpoint :: cloud-de01.dynv6.net:443
-DROP dead endpoint :: 156.245.234.97:2096
-DROP dead endpoint :: 185.102.75.145:12242
-DROP dead endpoint :: 94.183.164.13:443
-DROP dead endpoint :: 201.8.80.216:443
-DROP dead endpoint :: 83.147.19.242:8448
-DROP dead endpoint :: 167.233.178.172:8443
-DROP dead endpoint :: 82.148.14.100:52006
-DROP dead endpoint :: 13.143.187.220:443
-DROP dead endpoint :: 147.45.221.225:443
-DROP dead endpoint :: 129.154.61.196:800
-DROP dead endpoint :: 136.148.213.129:443
-DROP dead endpoint :: 171.22.114.62:443
-DROP dead endpoint :: 94.139.250.226:443
-DROP dead endpoint :: 38.180.95.176:20086
-DROP dead endpoint :: 45.86.74.209:443
-DROP dead endpoint :: 37.233.80.144:2087
-DROP dead endpoint :: cloudehouse24.ru:8443
-DROP dead endpoint :: 48.103.120.22:443
-DROP dead endpoint :: 31.59.148.132:443
-DROP dead endpoint :: 132.243.67.210:25035
-DROP dead endpoint :: 136.148.213.129:443
-DROP dead endpoint :: 31.177.111.107:443
-DROP dead endpoint :: 188.225.36.108:443
-DROP dead endpoint :: 85.14.243.91:8443
-DROP dead endpoint :: 84.32.154.74:443
-DROP dead endpoint :: zynerio.com:3443
-DROP dead endpoint :: 116.202.184.184:27181
-DROP dead endpoint :: 203.57.82.106:443
-DROP dead endpoint :: 48.102.201.70:37443
-DROP dead endpoint :: 88.216.214.159:443
-DROP dead endpoint :: 13.141.51.100:25700
-DROP dead endpoint :: 177.202.78.111:444
-DROP dead endpoint :: 94.228.117.93:443
-DROP dead endpoint :: 31.59.150.180:443
-DROP dead endpoint :: 109.107.189.69:8443
-DROP dead endpoint :: 136.148.221.153:25191
-DROP dead endpoint :: 89.125.175.54:8443
-DROP dead endpoint :: 77.73.20.131:2099
-DROP dead endpoint :: depotchannel.lucheeebezlimitnoekino.stream:443
-DROP dead endpoint :: 78.159.245.147:445
-DROP dead endpoint :: 217.60.94.115:443
-DROP dead endpoint :: 185.239.0.207:8880
-DROP dead endpoint :: 213.171.26.51:23444
-DROP dead endpoint :: 212.113.116.78:443
-DROP dead endpoint :: 84.252.149.198:4436
-DROP dead endpoint :: 176.114.122.24:4436
-DROP dead endpoint :: 217.16.21.98:27472
-DROP dead endpoint :: 79.174.95.135:5443
-DROP dead endpoint :: 79.174.95.135:5447
-DROP dead endpoint :: 185.73.193.68:4355
-DROP dead endpoint :: 95.163.211.240:8444
-DROP dead endpoint :: 79.174.92.31:3443
-DROP dead endpoint :: 95.163.61.73:4359
-DROP dead endpoint :: 95.163.211.237:7433
-DROP dead endpoint :: 91.219.227.200:8083
-DROP dead endpoint :: 91.219.227.189:7443
-DROP dead endpoint :: 95.163.215.196:443
-DROP dead endpoint :: 79.174.95.135:5447
-DROP dead endpoint :: 95.163.211.240:8080
-DROP dead endpoint :: 79.174.92.31:3449
-DROP dead endpoint :: 79.174.92.31:3443
-DROP dead endpoint :: 91.219.227.200:80
-DROP dead endpoint :: 212.192.156.10:4356
-DROP dead endpoint :: 155.212.204.70:4356
-DROP dead endpoint :: 91.219.227.200:8083
-DROP dead endpoint :: 213.184.155.142:4357
-DROP dead endpoint :: 79.174.95.135:5443
-DROP dead endpoint :: 79.174.95.135:5443
-DROP dead endpoint :: 79.174.95.135:5443
-DROP dead endpoint :: 91.219.227.200:8444
-DROP dead endpoint :: 79.174.95.135:5443
-DROP dead endpoint :: 95.163.211.237:8081
-DROP dead endpoint :: 213.24.76.23:4424
-DROP dead endpoint :: 91.219.227.189:8444
-DROP dead endpoint :: 185.179.144.43:4356
-DROP dead endpoint :: 79.174.95.135:5443
-DROP dead endpoint :: 95.163.215.196:443
-DROP dead endpoint :: 79.174.95.135:5443
-DROP dead endpoint :: 95.163.211.237:8083
-DROP dead endpoint :: 79.174.95.135:5447
-DROP dead endpoint :: 95.163.211.237:8181
-DROP dead endpoint :: 91.219.227.189:7443
-DROP dead endpoint :: 79.174.95.135:5443
-DROP dead endpoint :: 95.163.211.240:80
-DROP dead endpoint :: 5.188.140.166:443
-DROP dead endpoint :: 213.59.254.7:4357
-DROP dead endpoint :: 95.163.211.237:8444
-DROP dead endpoint :: 155.212.204.150:4357
-DROP dead endpoint :: 95.163.211.237:8444
-DROP dead endpoint :: 91.219.227.189:8181
-DROP dead endpoint :: 95.163.61.31:4356
-DROP dead endpoint :: 79.174.95.135:5443
-DROP dead endpoint :: 79.174.95.135:5447
-DROP dead endpoint :: 79.174.95.135:5447
-DROP dead endpoint :: 185.169.155.116:4357
-DROP dead endpoint :: 79.174.95.135:5443
-DROP dead endpoint :: 95.163.211.237:7443
-DROP dead endpoint :: 95.163.211.240:8181
-DROP dead endpoint :: 91.219.227.189:80
-DROP dead endpoint :: 91.219.227.189:8083
-DROP dead endpoint :: 155.212.204.74:4436
-DROP dead endpoint :: 89.208.231.81:443
-DROP dead endpoint :: 95.163.211.237:8181
-DROP dead endpoint :: 79.174.95.135:5443
-DROP dead endpoint :: 79.174.95.135:5447
-DROP dead endpoint :: 79.174.95.135:5443
-DROP dead endpoint :: 213.184.155.47:4357
-DROP dead endpoint :: 185.180.200.2:4359
-DROP dead endpoint :: 217.12.104.100:4355
-DROP dead endpoint :: 93.186.225.194:4436
-DROP dead endpoint :: 79.174.92.31:3449
-DROP dead endpoint :: 95.163.211.240:80
-DROP dead endpoint :: 87.240.137.164:4357
-DROP dead endpoint :: 79.174.95.135:5447
-DROP dead endpoint :: 79.174.95.135:5443
-DROP dead endpoint :: 79.174.95.135:5443
-DROP dead endpoint :: 95.173.136.70:4357
-DROP dead endpoint :: 95.163.211.240:8444
-DROP dead endpoint :: 95.163.211.237:8181
-DROP dead endpoint :: 79.174.95.135:5443
-DROP dead endpoint :: 79.174.95.135:5443
-DROP dead endpoint :: 79.174.95.135:5443
-DROP dead endpoint :: 185.6.47.14:4355
-DROP dead endpoint :: 155.212.204.90:4359
-DROP dead endpoint :: 79.174.95.135:5443
-DROP dead endpoint :: 85.198.79.99:4424
-DROP dead endpoint :: 155.212.204.194:4424
-DROP dead endpoint :: 185.138.253.1:4359
-DROP dead endpoint :: 89.208.231.52:443
-DROP dead endpoint :: 212.192.156.40:4436
-DROP dead endpoint :: 155.212.204.140:4356
-DROP dead endpoint :: 91.219.227.200:8083
-DROP dead endpoint :: 155.212.204.5:4355
-DROP dead endpoint :: 95.163.211.240:8081
-DROP dead endpoint :: 79.174.95.135:5446
-DROP dead endpoint :: 79.174.95.135:5447
-DROP dead endpoint :: 79.174.95.135:5447
-DROP dead endpoint :: 79.174.95.135:5443
-DROP dead endpoint :: 91.221.164.120:4356
-DROP dead endpoint :: 91.219.227.189:80
-DROP dead endpoint :: 95.163.211.240:8444
-DROP dead endpoint :: 95.163.211.237:8444
-DROP dead endpoint :: 79.174.92.31:3443
-DROP dead endpoint :: 79.174.92.31:3449
-DROP dead endpoint :: 176.114.124.24:4356
-DROP dead endpoint :: 79.174.95.135:5447
-DROP dead endpoint :: 176.114.122.2:4359
-DROP dead endpoint :: 79.174.95.135:5447
-DROP dead endpoint :: 95.163.211.237:8083
-DROP dead endpoint :: 95.163.211.237:7443
-DROP dead endpoint :: 95.163.211.237:8181
-DROP dead endpoint :: 95.163.211.237:8081
-DROP dead endpoint :: 87.250.251.10:4424
-DROP dead endpoint :: 91.219.227.200:80
-DROP dead endpoint :: 84.252.149.51:4355
-DROP dead endpoint :: 185.31.113.54:4355
-DROP dead endpoint :: 95.163.211.237:8181
-DROP dead endpoint :: 87.250.250.16:4359
-DROP dead endpoint :: 79.174.95.135:5447
-DROP dead endpoint :: 213.180.199.9:4424
-DROP dead endpoint :: 79.174.92.31:3443
-DROP dead endpoint :: 79.174.95.135:5443
-DROP dead endpoint :: 95.163.211.237:8444
-DROP dead endpoint :: 79.174.95.135:5447
-DROP dead endpoint :: 91.219.227.189:80
-DROP dead endpoint :: 79.174.92.31:3449
-DROP dead endpoint :: 178.248.239.157:4357
-DROP dead endpoint :: 95.163.211.237:8444
-DROP dead endpoint :: 79.174.95.135:5447
-DROP dead endpoint :: 79.174.95.135:5447
-DROP dead endpoint :: 84.42.111.139:4356
-DROP dead endpoint :: 79.174.92.31:3449
-DROP dead endpoint :: 95.163.211.240:8081
-DROP dead endpoint :: 95.163.211.237:8181
-DROP dead endpoint :: 79.174.95.135:5443
-DROP dead endpoint :: 95.163.211.237:8444
-DROP dead endpoint :: 213.24.64.181:4436
-DROP dead endpoint :: 194.0.219.107:4436
-DROP dead endpoint :: 95.163.211.237:8444
-DROP dead endpoint :: 77.88.55.88:4424
-DROP dead endpoint :: 95.163.211.237:8083
-DROP dead endpoint :: 185.138.255.1:4424
-DROP dead endpoint :: 91.219.227.200:80
-DROP dead endpoint :: 79.174.95.135:5443
-DROP dead endpoint :: 95.163.211.237:8083
-DROP dead endpoint :: 79.174.95.135:5443
-DROP dead endpoint :: 79.174.95.135:5443
-DROP dead endpoint :: 95.173.128.89:4355
-DROP dead endpoint :: 95.163.211.237:7433
-DROP dead endpoint :: 79.174.95.135:5443
-DROP dead endpoint :: 87.240.132.78:4424
-DROP dead endpoint :: 87.250.250.22:4436
-DROP dead endpoint :: 95.163.211.237:8181
-DROP dead endpoint :: 79.174.95.135:5443
-DROP dead endpoint :: 79.174.95.135:5447
-DROP dead endpoint :: 79.174.95.135:5447
-DROP dead endpoint :: 95.163.211.237:8083
-DROP dead endpoint :: 77.88.44.55:4356
-DROP dead endpoint :: 79.174.92.31:3449
-DROP dead endpoint :: 79.174.95.135:5447
-DROP dead endpoint :: 185.73.195.98:4424
-DROP dead endpoint :: 91.219.227.189:8444
-DROP dead endpoint :: 176.114.124.6:4424
-DROP dead endpoint :: 95.163.211.237:8081
-DROP dead endpoint :: 91.219.227.189:8081
-DROP dead endpoint :: 91.219.227.189:8083
-DROP dead endpoint :: 95.163.211.240:8181
-DROP dead endpoint :: 79.174.95.135:5443
-DROP dead endpoint :: 91.219.227.200:8080
-DROP dead endpoint :: 95.163.211.240:7443
-DROP dead endpoint :: 185.138.253.1:4436
-DROP dead endpoint :: 155.212.204.133:4436
-DROP dead endpoint :: 95.163.211.237:7433
-DROP dead endpoint :: 185.169.155.100:4356
-DROP dead endpoint :: 79.174.92.31:3443
-DROP dead endpoint :: 79.174.95.135:5447
-DROP dead endpoint :: 95.163.211.237:8081
-DROP dead endpoint :: 79.174.95.135:5447
-DROP dead endpoint :: 185.73.194.82:4436
-DROP dead endpoint :: 79.174.95.135:5447
-DROP dead endpoint :: 79.174.92.31:3449
-DROP dead endpoint :: 79.174.95.135:5447
-DROP dead endpoint :: 95.163.211.237:8083
-DROP dead endpoint :: 95.163.211.240:8083
-DROP dead endpoint :: 95.163.211.237:8083
-DROP dead endpoint :: 95.163.211.240:8081
-DROP dead endpoint :: 213.184.155.142:4356
-DROP dead endpoint :: 79.174.95.135:5443
-DROP dead endpoint :: 91.219.227.189:8444
-DROP dead endpoint :: 79.174.95.135:5443
-DROP dead endpoint :: 79.174.95.135:5447
-DROP dead endpoint :: 79.174.95.135:5443
-DROP dead endpoint :: 79.174.92.31:3443
-DROP dead endpoint :: 87.250.250.50:4355
-DROP dead endpoint :: 95.163.211.240:8083
-DROP dead endpoint :: 185.138.255.1:4355
-DROP dead endpoint :: 79.174.95.135:5443
-DROP dead endpoint :: 91.219.227.189:8083
-DROP dead endpoint :: 91.219.227.189:7433
-DROP dead endpoint :: 79.174.95.135:5447
-DROP dead endpoint :: 5.255.255.77:4357
-DROP dead endpoint :: 87.240.132.67:4356
-DROP dead endpoint :: 95.163.211.240:8181
-DROP dead endpoint :: 185.62.202.8:4357
-DROP dead endpoint :: 79.174.95.135:5447
-DROP dead endpoint :: 95.163.61.74:4355
-DROP dead endpoint :: 178.130.128.27:4359
-DROP dead endpoint :: 89.208.231.81:443
-DROP dead endpoint :: 87.240.129.133:4359
-DROP dead endpoint :: 79.174.95.135:5443
-DROP dead endpoint :: 85.198.78.11:4359
-DROP dead endpoint :: 5.61.23.39:4436
-DROP dead endpoint :: 95.163.211.237:8081
-DROP dead endpoint :: 79.174.92.31:3443
-DROP dead endpoint :: 79.174.95.135:5443
-DROP dead endpoint :: 79.174.95.135:5443
-DROP dead endpoint :: 95.163.211.237:8444
-DROP dead endpoint :: 217.12.98.129:4359
-DROP dead endpoint :: 79.174.95.135:5443
-DROP dead endpoint :: 79.174.95.135:5443
-DROP dead endpoint :: 87.240.132.72:4355
-DROP dead endpoint :: 83.222.28.15:4355
-DROP dead endpoint :: 91.219.227.189:8444
-DROP dead endpoint :: 79.174.95.135:5447
-DROP dead endpoint :: 91.219.227.200:8444
-DROP dead endpoint :: 85.119.149.3:4424
-DROP dead endpoint :: 79.174.95.135:5447
-DROP dead endpoint :: 79.174.95.135:5443
-DROP dead endpoint :: 185.73.194.82:4357
-DROP dead endpoint :: 79.174.95.135:5443
-DROP dead endpoint :: 79.174.95.135:5447
-DROP dead endpoint :: 91.219.227.200:7443
-DROP dead endpoint :: 79.174.95.135:5447
-DROP dead endpoint :: 95.173.128.90:4359
-DROP dead endpoint :: 95.163.211.237:7443
-DROP dead endpoint :: 79.174.95.135:5443
-DROP dead endpoint :: 79.174.95.135:5443
-DROP dead endpoint :: 178.130.128.26:4424
-DROP dead endpoint :: 79.174.95.135:5443
-DROP dead endpoint :: 213.59.253.7:4424
-DROP dead endpoint :: 95.163.211.237:7443
-DROP dead endpoint :: 91.219.227.189:8083
-DROP dead endpoint :: 79.174.95.135:5447
-DROP dead endpoint :: 95.163.211.237:8081
-DROP dead endpoint :: 91.219.227.200:7443
-DROP dead endpoint :: 79.174.95.135:5447
-DROP dead endpoint :: 79.174.95.135:5443
-DROP dead endpoint :: 79.174.95.135:5447
+DROP dead endpoint :: 128.254.186.38:13337
+DROP dead endpoint :: 194.34.132.138:443
+DROP dead endpoint :: 84.38.189.122:443
+DROP dead endpoint :: 185.41.161.215:21
+DROP dead endpoint :: 185.41.161.215:23
+DROP dead endpoint :: 185.41.161.215:777
+DROP dead endpoint :: 185.41.161.215:888
