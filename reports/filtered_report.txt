@@ -31,37 +31,38 @@ DROP duplicate :: vless://4311aa80-7260-45e7-93bb-417a52324a0f@nl.fatvenv.space:
 DROP duplicate :: vless://4311aa80-7260-45e7-93bb-417a52324a0f@usa.fatvenv.space:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=usa.fatvenv.space&fp=chrome&pbk=b5wyXcCQs36TMrKnnqUBQwo9B01OmJpg8uFVq2bBxyc&sid=907424b5a0a3c2a1&packetEncoding=xudp##🇺🇸
 DROP duplicate :: vless://4311aa80-7260-45e7-93bb-417a52324a0f@dem.fatvenv.space:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=dem.fatvenv.space&fp=chrome&pbk=b5wyXcCQs36TMrKnnqUBQwo9B01OmJpg8uFVq2bBxyc&sid=907424b5a0a3c2a1&packetEncoding=xudp##🇩🇪
 DROP unsupported/blocked :: https://pozor.bond/sub/hocyo2cp32gb
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@185.215.132.9:19999#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206TlRpSEJnNjRmc1k4dThEYkdydHlwRDlnUEdTTDM4NnA@46.17.42.129:18443#Notorgames_0
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpBZGF3ZmZGTUh5bWxhc1JiMFZPUDNIRmY3c1RHNXNKeA==@152.53.1.57:8388#Notorgames_0
-DROP unsupported/blocked :: ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6UndJNkttOVZPcVFqdlN4Y0NmYzhQUXFGUEM3MlBNc3RNVkhib0tMb0pQaz0@92.5.189.6:59924#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@82.110.60.9:19999#Notorgames_0
-DROP unsupported/blocked :: ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6cURxN3FrcHNzZFpVMU12Uk94b0lieVh6RlBsVzA0cUNiQW1CTWY3ckFMbz0@129.146.75.79:50356#Notorgames_0
-DROP unsupported/blocked :: ss://MjAyMi1ibGFrZTMtYWVzLTEyOC1nY206M0VDYU52aERta0pzVmFQeDV2NFVOdz09@54.226.63.204:12103#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206TXlTZWNyZXRQYXNzMTIz@43.161.217.165:80#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206TXlTZWNyZXRQYXNzMTIz@43.161.217.165:8388#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206TlRpSEJnNjRmc1k4dThEYkdydHlwRDlnUEdTTDM4NnA=@46.17.42.129:18443#Notorgames_0
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpYVkRjNzl5Q2pES1R4RWZLV21ONUdR@185.125.100.214:1080#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206NW1LalhBR3JsaUlBbFl3V0RlRnprQ0VNSWdRZEZRTGU@48.103.218.77:18443#Notorgames_0
-DROP unsupported/blocked :: ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6ZndJYnp3Z1BiR3MwcUdneUJtRng1dWVtSGIzSENPNjBtTnhVU1l5ZnNGTT0@92.5.98.240:59924#Notorgames_0
-DROP unsupported/blocked :: ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6aG5OUThZekk1NEdrVFh3ZFZnVThlNzhGZHk0V2NuMFpzcExIK3lIT0xJRT0@129.151.87.6:61312#Notorgames_0
-DROP unsupported/blocked :: ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6dkJONEoxNWkrbTJJWGhzVzNndEpFMzcvdURySG9UKy9RL2J4WkdNNUlrND0@161.118.253.154:56927#Notorgames_0
-DROP unsupported/blocked :: ss://MjAyMi1ibGFrZTMtYWVzLTI1Ni1nY206NU9obnhaUTAwV0hLN3FreDlqQ1NIQkxOTXhzODUyOGdzNnRyOHlzUzdmMD06UTFCR2VqTmllV2R5ZW5OQmFrMUtVRE5EUWxSQlpqZGxSazE2TTBabGRuUT0=@lte.most:50443#Notorgames_0
-DROP unsupported/blocked :: ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6RVAvMGtJamsxOGM0M3Rma3FlSnFkVlFtOGxHQXJ0ZVlraGh3Z0JKM3E3MD0@161.153.38.61:50356#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND1AMTg1LjIxNS4xMzIuOToxOTk5OQ==#Notorgames_0
-DROP unsupported/blocked :: ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6dEZsSStHQ05uQmNLVUUwR3VvSE9haHZoNmcwSHpkVThZSk55UkRnR1dUVT0@129.146.116.143:50356#Notorgames_0
-DROP unsupported/blocked :: ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6WWFVeHFuMUQ1bG5WbXdKTzFVdmRVaDBzZDc5aUhSeVZRWFF5SUFGVTI4ND0@129.221.246.25:56927#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@185.215.132.18:19999#Notorgames_0
-DROP unsupported/blocked :: ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6ZXVJQVVoUGRTbk1tOHdXVzh5QTh1MkszQWxJTG9QbU80cUM5RDdXbWJCWT0@92.5.7.111:59924#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@185.215.132.9:19999#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND1AMTg1LjIxNS4xMzIuMTg6MTk5OTk=#Notorgames_0
-DROP unsupported/blocked :: ss://MjAyMi1ibGFrZTMtYWVzLTEyOC1nY206N04rd3A0OGxsK0lhdE5VeXlFeWEvZz09@54.226.63.204:12217#Notorgames_0
-DROP unsupported/blocked :: ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6bWxySWhlU25HOGp5M1luVUpLS2JlSnhuZEg4TCtYdmkwUUZGQnU3UG5QVT0@129.221.234.229:56927#Notorgames_0
-DROP unsupported/blocked :: ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@47.254.167.157:443#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@185.215.132.18:19999#Notorgames_0
-DROP unsupported/blocked :: ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6N214TFZtMC9xcjZGcTFQN0lYQnZDSjlQVXpkTmt1VUlRa2lCV256OEVwQT0@141.148.243.126:45819#Notorgames_0
-DROP unsupported/blocked :: ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6TDM1Wm9RamppaERtVkkzWWNESzBVTWdjanBveGRNdFZEU3RWMk5INzR4dz0@129.151.82.249:61312#Notorgames_0
-DROP unsupported/blocked :: ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6WkY1elZWak52dGNUa0VXaUsxc05BekNWWkIrSGd1OWhIemVPZGpCb0tNUT0@147.224.251.204:50356#Notorgames_0
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNToxYzU3NjU0MzA4ZGY2ZDliOTNiMmJmNzQ5ZGQ5ZjIxZWQ3MzU1YWFiOGZkN2ZmYmI@finland.astroapps.io:443?plugin=v2ray-plugin%3Bmode%3Dwebsocket%3Bhost%3Dfinland.astroapps.io%3Bpat
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpjOTE3Yjk2ZTA4NGVhNjdhMGYyMTAzMWYxMjg0ZjllZTllMWQ4MzczMjFjZTYzNjI@denmark.astroapps.io:443?plugin=v2ray-plugin%3Bmode%3Dwebsocket%3Bhost%3Ddenmark.astroapps.io%3Bpat
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpjOTE3Yjk2ZTA4NGVhNjdhMGYyMTAzMWYxMjg0ZjllZTllMWQ4MzczMjFjZTYzNjI=@denmark.astroapps.io:443?plugin=v2ray-plugin%3Bmode%3Dwebsocket%3Bhost%3Ddenmark.astroapps.io%3Bpa
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206ekROVmVkUkZQUWV4Rzl2@51.222.141.125:445#Notorgames_0
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTowMzRiNWQ5NDA0Yjc5YTJkZjYyZmNiNzdhNDljZjc0ODMwNjc2NTQ0OGQ4YjVlOTM@italy.astroapps.io:443?plugin=v2ray-plugin%3Bmode%3Dwebsocket%3Bhost%3Ditaly.astroapps.io%3Bpath%3D
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206a0RXdlhZWm9UQmNHa0M0@51.79.49.116:8882#Notorgames_0
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpmODI1NmZkZjYwN2E4MDE1YTAyYjQ2ZGYxNTYzYzJmMzVlYmFmZjBkNTZmMjkyM2E=@hongkong.astroapps.io:443?plugin=v2ray-plugin%3Bmode%3Dwebsocket%3Bhost%3Dhongkong.astroapps.io%3B
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo4MDZhMjkxZDZmYTk4NDg5MDI1ODAyYWUxMjg1ZGY2MzgxMWVkNDk5MDExZGNmMzU=@india.astroapps.io:443?plugin=v2ray-plugin%3Bmode%3Dwebsocket%3Bhost%3Dindia.astroapps.io%3Bpath%3
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo1YWNmNzg5ZGQ3YzJiZjQwYTY3MGEzNDI4MDBlZmY1NzAwM2MyYjE2NGMzYzhmNTM=@bulgaria.astroapps.io:443?plugin=v2ray-plugin%3Bmode%3Dwebsocket%3Bhost%3Dbulgaria.astroapps.io%3B
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTowMzRiNWQ5NDA0Yjc5YTJkZjYyZmNiNzdhNDljZjc0ODMwNjc2NTQ0OGQ4YjVlOTM@italy.astroapps.io:443?plugin=v2ray-plugin%3Bmode%3Dwebsocket%3Bhost%3Ditaly.astroapps.io%3Bpath%3D
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTphOTM3OTM4YjRmYmZmYmRjMzI1N2Q4M2U5ZDY4Y2IyYmFmM2NiNjU0MDBkOWNhM2Y@australia.astroapps.io:443?plugin=v2ray-plugin%3Bmode%3Dwebsocket%3Bhost%3Daustralia.astroapps.io%3
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo1YWNmNzg5ZGQ3YzJiZjQwYTY3MGEzNDI4MDBlZmY1NzAwM2MyYjE2NGMzYzhmNTM@bulgaria.astroapps.io:443?plugin=v2ray-plugin%3Bmode%3Dwebsocket%3Bhost%3Dbulgaria.astroapps.io%3Bp
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpjNDBkNjBkMWM4NDdlNjMwOTgwNThjNzUyNDY4MGYzNDljOTA0MmY5MzJkOGU3OWM@belgium.astroapps.io:443?plugin=v2ray-plugin%3Bmode%3Dwebsocket%3Bhost%3Dbelgium.astroapps.io%3Bpat
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206cEtFVzhKUEJ5VFZUTHRN@15.204.247.244:4444#Notorgames_0
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNToxMDQyNDNkOGE0MTBmNGU1NDAxM2I3ZmRiNTdjNGI2ODhkOTI5YzdiNWI4OWU4NmI=@estonia.astroapps.io:443?plugin=v2ray-plugin%3Bmode%3Dwebsocket%3Bhost%3Destonia.astroapps.io%3Bpa
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo4MDZhMjkxZDZmYTk4NDg5MDI1ODAyYWUxMjg1ZGY2MzgxMWVkNDk5MDExZGNmMzU@india.astroapps.io:443?plugin=v2ray-plugin%3Bmode%3Dwebsocket%3Bhost%3Dindia.astroapps.io%3Bpath%3D
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpmODI1NmZkZjYwN2E4MDE1YTAyYjQ2ZGYxNTYzYzJmMzVlYmFmZjBkNTZmMjkyM2E=@hongkong.astroapps.io:443?plugin=v2ray-plugin%3Bmode%3Dwebsocket%3Bhost%3Dhongkong.astroapps.io%3B
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpjOTE3Yjk2ZTA4NGVhNjdhMGYyMTAzMWYxMjg0ZjllZTllMWQ4MzczMjFjZTYzNjI=@denmark.astroapps.io:443?plugin=v2ray-plugin%3Bmode%3Dwebsocket%3Bhost%3Ddenmark.astroapps.io%3Bpa
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNToxMDQyNDNkOGE0MTBmNGU1NDAxM2I3ZmRiNTdjNGI2ODhkOTI5YzdiNWI4OWU4NmI=@estonia.astroapps.io:443?plugin=v2ray-plugin%3Bmode%3Dwebsocket%3Bhost%3Destonia.astroapps.io%3Bpa
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpjNDBkNjBkMWM4NDdlNjMwOTgwNThjNzUyNDY4MGYzNDljOTA0MmY5MzJkOGU3OWM=@belgium.astroapps.io:443?plugin=v2ray-plugin%3Bmode%3Dwebsocket%3Bhost%3Dbelgium.astroapps.io%3Bpa
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNToxYzU3NjU0MzA4ZGY2ZDliOTNiMmJmNzQ5ZGQ5ZjIxZWQ3MzU1YWFiOGZkN2ZmYmI=@finland.astroapps.io:443?plugin=v2ray-plugin%3Bmode%3Dwebsocket%3Bhost%3Dfinland.astroapps.io%3Bpa
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpmODI1NmZkZjYwN2E4MDE1YTAyYjQ2ZGYxNTYzYzJmMzVlYmFmZjBkNTZmMjkyM2E@hongkong.astroapps.io:443?plugin=v2ray-plugin%3Bmode%3Dwebsocket%3Bhost%3Dhongkong.astroapps.io%3Bp
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNToxMDQyNDNkOGE0MTBmNGU1NDAxM2I3ZmRiNTdjNGI2ODhkOTI5YzdiNWI4OWU4NmI@estonia.astroapps.io:443?plugin=v2ray-plugin%3Bmode%3Dwebsocket%3Bhost%3Destonia.astroapps.io%3Bpat
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTowMzRiNWQ5NDA0Yjc5YTJkZjYyZmNiNzdhNDljZjc0ODMwNjc2NTQ0OGQ4YjVlOTM=@italy.astroapps.io:443?plugin=v2ray-plugin%3Bmode%3Dwebsocket%3Bhost%3Ditaly.astroapps.io%3Bpath%3
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpjNDBkNjBkMWM4NDdlNjMwOTgwNThjNzUyNDY4MGYzNDljOTA0MmY5MzJkOGU3OWM=@belgium.astroapps.io:443?plugin=v2ray-plugin%3Bmode%3Dwebsocket%3Bhost%3Dbelgium.astroapps.io%3Bpa
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNToxYzU3NjU0MzA4ZGY2ZDliOTNiMmJmNzQ5ZGQ5ZjIxZWQ3MzU1YWFiOGZkN2ZmYmI=@finland.astroapps.io:443?plugin=v2ray-plugin%3Bmode%3Dwebsocket%3Bhost%3Dfinland.astroapps.io%3Bpa
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTphOTM3OTM4YjRmYmZmYmRjMzI1N2Q4M2U5ZDY4Y2IyYmFmM2NiNjU0MDBkOWNhM2Y=@australia.astroapps.io:443?plugin=v2ray-plugin%3Bmode%3Dwebsocket%3Bhost%3Daustralia.astroapps.io%
+DROP unsupported/blocked :: ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0=@8.209.80.17:443#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.45:19999?#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1jZmI6SmRtUks5Z01FcUZnczhuUA@5.188.181.201:9003?#Notorgames_0
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.212:8080?#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.63:19999?#Notorgames_0
 DROP unsupported/blocked :: #profile-title:🍏 CID VPN 🍏
 DROP unsupported/blocked :: #profile-update-interval:1
 DROP unsupported/blocked :: #support-url:https://t.me/CID_VPN_HELP_bot
@@ -69,13 +70,9 @@ DROP unsupported/blocked :: #profile-web-page-url:https://t.me/CID_VPN
 DROP unsupported/blocked :: #subscription-userinfo: upload=0; download=0; total=0; expire=0
 DROP unsupported/blocked :: # profile-title: 🏴 ЧЕРНЫЕ СПИСКИ 🏴 BLACK LISTS | Полная • Full | VLESS
 DROP unsupported/blocked :: # profile-update-interval: 1
-DROP unsupported/blocked :: # Date/Time: 2026-11-28 / 18:28 (Moscow)
-DROP unsupported/blocked :: # Количество: 249
+DROP unsupported/blocked :: # Date/Time: 2026-11-29 / 03:51 (Moscow)
+DROP unsupported/blocked :: # Количество: 292
 DROP unsupported/blocked :: # For more info and VPN-configs - visit: www.github.com/igareck/vpn-configs-for-russia
-DROP unsupported/blocked :: #profile-title: WL RUS (selected)
-DROP unsupported/blocked :: #profile-update-interval: 24
-DROP unsupported/blocked :: #announce: Сервера из подписки должны использоваться ТОЛЬКО при белых списках!
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp1c09qQVFYbXlScWNZOGFSQUZGZ2hueVJS@83.166.250.6:51287#106.%20%F0%9F%87%B7%F0%9F%87%BA%20SS%20%7C%20CIDR%3A%20VK%20%7C%20TG%3A%20%40wlrustg
 DROP unsupported/blocked :: #announce: Обновлено: 2026-10-18 14:05:51
 DROP unsupported/blocked :: #profile-web-page-url: https://github.com/terik21/HiddifySubs-VlessKeys
 DROP unsupported/blocked :: #profile-title: WhiteKeys
@@ -83,14 +80,18 @@ DROP unsupported/blocked :: #support-url: https://t.me/freekesha21
 DROP unsupported/blocked :: #profile-update-interval: 1
 DROP unsupported/blocked :: # profile-title: 🏳️ БЕЛЫЕ СПИСКИ 🏳️ WHITE LISTS | CIDR | Только VK, Yandex, CDNvideo, Beeline
 DROP unsupported/blocked :: # profile-update-interval: 1
-DROP unsupported/blocked :: # Date/Time: 2026-11-28 / 19:21 (Moscow)
-DROP unsupported/blocked :: # Количество: 0
+DROP unsupported/blocked :: # Date/Time: 2026-11-29 / 03:42 (Moscow)
+DROP unsupported/blocked :: # Количество: 4
 DROP unsupported/blocked :: # For more info and VPN-configs - visit: www.github.com/igareck/vpn-configs-for-russia
 DROP unsupported/blocked :: # profile-title: 🏳️ БЕЛЫЕ СПИСКИ 🏳️ WHITE LISTS | CIDR | Mobile-150-(1)
 DROP unsupported/blocked :: # profile-update-interval: 1
-DROP unsupported/blocked :: # Date/Time: 2026-11-28 / 19:21 (Moscow)
-DROP unsupported/blocked :: # Количество: 23
+DROP unsupported/blocked :: # Date/Time: 2026-11-29 / 03:42 (Moscow)
+DROP unsupported/blocked :: # Количество: 57
 DROP unsupported/blocked :: # For more info and VPN-configs - visit: www.github.com/igareck/vpn-configs-for-russia
+DROP duplicate :: vless://06faca2b-ccae-45c1-9b3a-5e927dc08efb@212.233.94.48:80?encryption=none&flow=xtls-rprx-vision&security=tls&sni=nl.ezhiknet.work&type=tcp&headerType=none&fp=chrome##🇮🇩
+DROP duplicate :: vless://06faca2b-ccae-45c1-9b3a-5e927dc08efb@212.233.94.48:80?encryption=none&flow=xtls-rprx-vision&security=tls&sni=nl.ezhiknet.work&type=tcp&headerType=none&fp=edge##🇮🇩
+DROP duplicate :: vless://06faca2b-ccae-45c1-9b3a-5e927dc08efb@212.233.94.48:80?encryption=none&flow=xtls-rprx-vision&security=tls&sni=nl.ezhiknet.work&type=tcp&headerType=none&fp=ios##🇮🇩
+DROP duplicate :: vless://06faca2b-ccae-45c1-9b3a-5e927dc08efb@212.233.94.48:80?encryption=none&flow=xtls-rprx-vision&security=tls&sni=nl.ezhiknet.work&type=tcp&headerType=none&fp=safari##🇮🇩
 DROP unsupported/blocked :: #profile-update-interval: 1
 DROP unsupported/blocked :: #profile-title: 👻GhostVPN
 DROP unsupported/blocked :: #support-url: https://t.me/GhostVpn_Support_Bot
@@ -98,16 +99,45 @@ DROP unsupported/blocked :: #profile-web-page-url: https://t.me/GhostVpn_net
 DROP unsupported/blocked :: #announce: base64:8J+RuyBHaG9zdFZQTiAtINCR0YvRgdGC0YDRi9C5INC4INCd0LDQtNGR0LbQvdGL0Lkg0JLQn9CdCuKciO+4jyDQotC10LvQtdCz0YDQsNC8OiBAR2hvc3RWcG5fbmV0
 DROP unsupported/blocked :: # profile-title: 🏳️ БЕЛЫЕ СПИСКИ 🏳️ WHITE LISTS | CIDR | Полная • Full
 DROP unsupported/blocked :: # profile-update-interval: 1
-DROP unsupported/blocked :: # Date/Time: 2026-11-28 / 19:21 (Moscow)
-DROP unsupported/blocked :: # Количество: 23
+DROP unsupported/blocked :: # Date/Time: 2026-11-29 / 03:42 (Moscow)
+DROP unsupported/blocked :: # Количество: 57
 DROP unsupported/blocked :: # For more info and VPN-configs - visit: www.github.com/igareck/vpn-configs-for-russia
-DROP duplicate :: vless://f8d52ece-fad4-478d-875d-df6eed3befa7@r7.pythonmakemigreat.wiki:8443?type=xhttp&security=reality&sni=cdn.study.golangwikito.cfd&pbk=QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI&sid=40a4b9403abe554c&spx=%2F&path=%2F&mode=packet-up&fp=android##.𖥔
-DROP duplicate :: vless://f8d52ece-fad4-478d-875d-df6eed3befa7@r7.pythonmakemigreat.wiki:8443?type=xhttp&security=reality&sni=cdn.study.golangwikito.cfd&pbk=QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI&sid=40a4b9403abe554c&spx=%2F&path=%2F&mode=packet-up&fp=chrome##.𖥔
-DROP duplicate :: vless://f8d52ece-fad4-478d-875d-df6eed3befa7@r7.pythonmakemigreat.wiki:8443?type=xhttp&security=reality&sni=cdn.study.golangwikito.cfd&pbk=QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI&sid=40a4b9403abe554c&spx=%2F&path=%2F&mode=packet-up&fp=edge##.𖥔
-DROP duplicate :: vless://f8d52ece-fad4-478d-875d-df6eed3befa7@r7.pythonmakemigreat.wiki:8443?type=xhttp&security=reality&sni=cdn.study.golangwikito.cfd&pbk=QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI&sid=40a4b9403abe554c&spx=%2F&path=%2F&mode=packet-up&fp=firefox##.𖥔
-DROP duplicate :: vless://f8d52ece-fad4-478d-875d-df6eed3befa7@r7.pythonmakemigreat.wiki:8443?type=xhttp&security=reality&sni=cdn.study.golangwikito.cfd&pbk=QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI&sid=40a4b9403abe554c&spx=%2F&path=%2F&mode=packet-up&fp=safari##.𖥔
+DROP duplicate :: vless://ee77291e-68c9-4eb8-8da0-53fe8350077d@5.42.105.223:443?flow=xtls-rprx-vision&security=reality&sni=ruyt.dataroute.biz&pbk=NV0U3k2c-y_5KsAQUrtoFk2F1f-D1DoO42PFzNUIwng&encryption=none&type=tcp&fp=android##.𖥔
+DROP duplicate :: vless://ee77291e-68c9-4eb8-8da0-53fe8350077d@5.42.105.223:443?flow=xtls-rprx-vision&security=reality&sni=ruyt.dataroute.biz&pbk=NV0U3k2c-y_5KsAQUrtoFk2F1f-D1DoO42PFzNUIwng&encryption=none&type=tcp&fp=firefox##.𖥔
+DROP duplicate :: vless://ee77291e-68c9-4eb8-8da0-53fe8350077d@5.42.105.223:443?flow=xtls-rprx-vision&security=reality&sni=ruyt.dataroute.biz&pbk=NV0U3k2c-y_5KsAQUrtoFk2F1f-D1DoO42PFzNUIwng&encryption=none&type=tcp&fp=qq##.𖥔
+DROP duplicate :: vless://ee77291e-68c9-4eb8-8da0-53fe8350077d@5.42.105.223:443?flow=xtls-rprx-vision&security=reality&sni=ruyt.dataroute.biz&pbk=NV0U3k2c-y_5KsAQUrtoFk2F1f-D1DoO42PFzNUIwng&encryption=none&type=tcp&fp=safari##.𖥔
+DROP duplicate :: vless://e2b2b2bb-1f26-0003-9a7d-ca6bbcdcd4d2@168.113.252.189:443?type=tcp&security=reality&flow=xtls-rprx-vision&pbk=txmBYPHsg2BXg1J9-HokrNNO_sZh_Zl3N_cU46Ck5gs&sid=0d44312db16a14db&sni=stream.comp-mir.party&fp=chrome##🇨🇿
+DROP duplicate :: vless://e2b2b2bb-1f26-0003-9a7d-ca6bbcdcd4d2@168.113.252.189:443?type=tcp&security=reality&flow=xtls-rprx-vision&pbk=txmBYPHsg2BXg1J9-HokrNNO_sZh_Zl3N_cU46Ck5gs&sid=0d44312db16a14db&sni=stream.comp-mir.party&fp=firefox##🇨🇿
+DROP duplicate :: vless://e2b2b2bb-1f26-0003-9a7d-ca6bbcdcd4d2@168.113.252.189:443?type=tcp&security=reality&flow=xtls-rprx-vision&pbk=txmBYPHsg2BXg1J9-HokrNNO_sZh_Zl3N_cU46Ck5gs&sid=0d44312db16a14db&sni=stream.comp-mir.party&fp=ios##🇨🇿
+DROP duplicate :: vless://e2b2b2bb-1f26-0003-9a7d-ca6bbcdcd4d2@168.113.252.189:443?type=tcp&security=reality&flow=xtls-rprx-vision&pbk=txmBYPHsg2BXg1J9-HokrNNO_sZh_Zl3N_cU46Ck5gs&sid=0d44312db16a14db&sni=stream.comp-mir.party&fp=safari##🇨🇿
+DROP duplicate :: vless://e2b2b2bb-1f26-45ab-9a7d-ca6bbcdcd4d2@168.113.255.225:2443?security=reality&sni=ru-cdn.cdn-ozon.icu&pbk=3J5mYA5NziIVJi77fRsx9dZPYWzLkvaIz-cCdZQvhn8&sid=ab90218fde328913&type=grpc&serviceName=grpc-service&fp=chrome##🇫🇮
+DROP duplicate :: vless://e2b2b2bb-1f26-45ab-9a7d-ca6bbcdcd4d2@168.113.255.225:2443?security=reality&sni=ru-cdn.cdn-ozon.icu&pbk=3J5mYA5NziIVJi77fRsx9dZPYWzLkvaIz-cCdZQvhn8&sid=ab90218fde328913&type=grpc&serviceName=grpc-service&fp=edge##🇫🇮
+DROP duplicate :: vless://e2b2b2bb-1f26-45ab-9a7d-ca6bbcdcd4d2@168.113.255.225:2443?security=reality&sni=ru-cdn.cdn-ozon.icu&pbk=3J5mYA5NziIVJi77fRsx9dZPYWzLkvaIz-cCdZQvhn8&sid=ab90218fde328913&type=grpc&serviceName=grpc-service&fp=firefox##🇫🇮
+DROP duplicate :: vless://e2b2b2bb-1f26-45ab-9a7d-ca6bbcdcd4d2@168.113.255.225:2443?security=reality&sni=ru-cdn.cdn-ozon.icu&pbk=3J5mYA5NziIVJi77fRsx9dZPYWzLkvaIz-cCdZQvhn8&sid=ab90218fde328913&type=grpc&serviceName=grpc-service&fp=qq##🇫🇮
+DROP duplicate :: vless://e2b2b2bb-1f26-45ab-9a7d-ca6bbcdcd4d2@168.113.255.225:2443?security=reality&sni=ru-cdn.cdn-ozon.icu&pbk=3J5mYA5NziIVJi77fRsx9dZPYWzLkvaIz-cCdZQvhn8&sid=ab90218fde328913&type=grpc&serviceName=grpc-service&fp=safari##🇫🇮
+DROP duplicate :: vless://e2b2b2bb-1f26-45ab-9a7d-ca6bbcdcd4d2@168.113.255.225:2443?security=reality&sni=ru-cdn.cdn-ozon.icu&pbk=3J5mYA5NziIVJi77fRsx9dZPYWzLkvaIz-cCdZQvhn8&sid=ab90218fde328913&type=grpc&serviceName=grpc-service&mode=multi&fp=chrome##🇫🇮
+DROP duplicate :: vless://e2b2b2bb-1f26-45ab-9a7d-ca6bbcdcd4d2@168.113.255.225:2443?security=reality&sni=ru-cdn.cdn-ozon.icu&pbk=3J5mYA5NziIVJi77fRsx9dZPYWzLkvaIz-cCdZQvhn8&sid=ab90218fde328913&type=grpc&serviceName=grpc-service&mode=multi&fp=firefox##🇫🇮
+DROP duplicate :: vless://e2b2b2bb-1f26-45ab-9a7d-ca6bbcdcd4d2@168.113.255.225:2443?security=reality&sni=ru-cdn.cdn-ozon.icu&pbk=3J5mYA5NziIVJi77fRsx9dZPYWzLkvaIz-cCdZQvhn8&sid=ab90218fde328913&type=grpc&serviceName=grpc-service&mode=multi&fp=qq##🇫🇮
+DROP duplicate :: vless://e2b2b2bb-1f26-45ab-9a7d-ca6bbcdcd4d2@168.113.255.225:2443?security=reality&sni=ru-cdn.cdn-ozon.icu&pbk=3J5mYA5NziIVJi77fRsx9dZPYWzLkvaIz-cCdZQvhn8&sid=ab90218fde328913&type=grpc&serviceName=grpc-service&mode=multi&fp=safari##🇫🇮
+DROP duplicate :: vless://e2b2b2bb-1f26-45ab-9a7d-ca6bbcdcd4d2@176.108.242.8:443?flow=xtls-rprx-vision&security=reality&sni=stream.comp-mir.party&pbk=txmBYPHsg2BXg1J9-HokrNNO_sZh_Zl3N_cU46Ck5gs&sid=0d44312db16a14db&fp=edge##🇩🇪
+DROP duplicate :: vless://e2b2b2bb-1f26-45ab-9a7d-ca6bbcdcd4d2@176.108.242.8:443?flow=xtls-rprx-vision&security=reality&sni=stream.comp-mir.party&pbk=txmBYPHsg2BXg1J9-HokrNNO_sZh_Zl3N_cU46Ck5gs&sid=0d44312db16a14db&fp=firefox##🇩🇪
+DROP duplicate :: vless://e2b2b2bb-1f26-45ab-9a7d-ca6bbcdcd4d2@176.108.242.8:443?flow=xtls-rprx-vision&security=reality&sni=stream.comp-mir.party&pbk=txmBYPHsg2BXg1J9-HokrNNO_sZh_Zl3N_cU46Ck5gs&sid=0d44312db16a14db&fp=safari##🇩🇪
+DROP duplicate :: vless://645710cd-317d-420b-bb07-db6620cc65d0@95.129.234.108:8443?type=grpc&security=tls&sni=wren-hollow.cdn.cachefleet.com&serviceName=33a1183f3aeea20c&fp=edge##🇩🇪
+DROP duplicate :: vless://645710cd-317d-420b-bb07-db6620cc65d0@95.129.234.108:8443?type=grpc&security=tls&sni=wren-hollow.cdn.cachefleet.com&serviceName=33a1183f3aeea20c&fp=ios##🇩🇪
+DROP duplicate :: vless://645710cd-317d-420b-bb07-db6620cc65d0@95.129.234.108:8443?type=grpc&security=tls&sni=wren-hollow.cdn.cachefleet.com&serviceName=33a1183f3aeea20c&fp=qq##🇩🇪
+DROP duplicate :: vless://645710cd-317d-420b-bb07-db6620cc65d0@95.129.234.108:8443?type=grpc&security=tls&sni=wren-hollow.cdn.cachefleet.com&serviceName=33a1183f3aeea20c&fp=safari##🇩🇪
+DROP duplicate :: vless://e2b2b2bb-1f26-45ab-9a7d-ca6bbcdcd4d2@176.108.242.8:443?flow=xtls-rprx-vision&security=reality&sni=stream.comp-mir.party&pbk=txmBYPHsg2BXg1J9-HokrNNO_sZh_Zl3N_cU46Ck5gs&sid=0d44312db16a14db&fp=ios##🇩🇪
+DROP duplicate :: vless://06faca2b-ccae-45c1-9b3a-5e927dc08efb@212.233.94.48:80?encryption=none&flow=xtls-rprx-vision&security=tls&sni=nl.ezhiknet.work&type=tcp&headerType=none&fp=chrome##🇮🇩
+DROP duplicate :: vless://06faca2b-ccae-45c1-9b3a-5e927dc08efb@212.233.94.48:80?encryption=none&flow=xtls-rprx-vision&security=tls&sni=nl.ezhiknet.work&type=tcp&headerType=none&fp=edge##🇮🇩
+DROP duplicate :: vless://06faca2b-ccae-45c1-9b3a-5e927dc08efb@212.233.94.48:80?encryption=none&flow=xtls-rprx-vision&security=tls&sni=nl.ezhiknet.work&type=tcp&headerType=none&fp=ios##🇮🇩
+DROP duplicate :: vless://06faca2b-ccae-45c1-9b3a-5e927dc08efb@212.233.94.48:80?encryption=none&flow=xtls-rprx-vision&security=tls&sni=nl.ezhiknet.work&type=tcp&headerType=none&fp=safari##🇮🇩
+DROP duplicate :: vless://ecf6424f-b280-46c9-8522-08c814b3fb69@160.5.217.204:80?type=ws##🇳🇱
+DROP duplicate :: vless://Fluffy_VPN-IrUwcGXw@195.209.218.113:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=absolute-disaster.org&pbk=vXErM6MX4mVr214wRWwRcS52KgfxcY6ont639bH8HSE&fp=chrome##🇳🇱
+DROP duplicate :: vless://Fluffy_VPN-IrUwcGXw@195.209.218.113:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=absolute-disaster.org&pbk=vXErM6MX4mVr214wRWwRcS52KgfxcY6ont639bH8HSE&fp=edge##🇳🇱
+DROP duplicate :: vless://Fluffy_VPN-IrUwcGXw@195.209.218.113:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=absolute-disaster.org&pbk=vXErM6MX4mVr214wRWwRcS52KgfxcY6ont639bH8HSE&fp=firefox##🇳🇱
+DROP duplicate :: vless://Fluffy_VPN-IrUwcGXw@195.209.218.113:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=absolute-disaster.org&pbk=vXErM6MX4mVr214wRWwRcS52KgfxcY6ont639bH8HSE&fp=ios##🇳🇱
+DROP duplicate :: vless://Fluffy_VPN-IrUwcGXw@195.209.218.113:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=absolute-disaster.org&pbk=vXErM6MX4mVr214wRWwRcS52KgfxcY6ont639bH8HSE&fp=safari##🇳🇱
 DROP duplicate :: vless://f4b08bf1-d9bd-4755-aa88-ba922282c608@185.178.208.140:443?encryption=none&host=locationfree.icu&path=%2Fuseraction%2Fcollect%2F33de51ecdc75%2F&security=tls&sni=help.cs-on.ru&type=ws&fp=chrome##🇺🇸
-DROP duplicate :: vless://f4b08bf1-d9bd-4755-aa88-ba922282c608@185.178.208.140:443?encryption=none&host=locationfree.icu&path=%2Fuseraction%2Fcollect%2F33de51ecdc75%2F&security=tls&sni=help.cs-on.ru&type=ws&fp=qq##🇺🇸
 DROP duplicate :: vless://f4b08bf1-d9bd-4755-aa88-ba922282c608@pyskyzoc.edgecdn.pro:443/?type=ws&encryption=none&flow=&host=locationfree.icu&path=%2Fuseraction%2Fcollect%2F33de51ecdc75%2F&security=tls&sni=help.cs-on.ru&alpn=http%2F1.1&fp=android##🇺🇸
 DROP duplicate :: vless://f4b08bf1-d9bd-4755-aa88-ba922282c608@pyskyzoc.edgecdn.pro:443/?type=ws&encryption=none&flow=&host=locationfree.icu&path=%2Fuseraction%2Fcollect%2F33de51ecdc75%2F&security=tls&sni=help.cs-on.ru&alpn=http%2F1.1&fp=edge##🇺🇸
 DROP duplicate :: vless://f4b08bf1-d9bd-4755-aa88-ba922282c608@pyskyzoc.edgecdn.pro:443/?type=ws&encryption=none&flow=&host=locationfree.icu&path=%2Fuseraction%2Fcollect%2F33de51ecdc75%2F&security=tls&sni=help.cs-on.ru&alpn=http%2F1.1&fp=firefox##🇺🇸
@@ -117,7 +147,12 @@ DROP duplicate :: vless://f4b08bf1-d9bd-4755-aa88-ba922282c608@185.178.208.140:4
 DROP duplicate :: vless://f4b08bf1-d9bd-4755-aa88-ba922282c608@185.178.208.140:443?encryption=none&host=locationfree.icu&path=%2Fuseraction%2Fcollect%2F33de51ecdc75%2F&security=tls&sni=help.cs-on.ru&type=ws&fp=edge##🇺🇸
 DROP duplicate :: vless://f4b08bf1-d9bd-4755-aa88-ba922282c608@185.178.208.140:443?encryption=none&host=locationfree.icu&path=%2Fuseraction%2Fcollect%2F33de51ecdc75%2F&security=tls&sni=help.cs-on.ru&type=ws&fp=firefox##🇺🇸
 DROP duplicate :: vless://f4b08bf1-d9bd-4755-aa88-ba922282c608@185.178.208.140:443?encryption=none&host=locationfree.icu&path=%2Fuseraction%2Fcollect%2F33de51ecdc75%2F&security=tls&sni=help.cs-on.ru&type=ws&fp=ios##🇺🇸
-DROP duplicate :: vless://ecf6424f-b280-46c9-8522-08c814b3fb69@160.5.217.204:80?type=ws##🌐
+DROP duplicate :: vless://f4b08bf1-d9bd-4755-aa88-ba922282c608@185.178.208.140:443?encryption=none&host=locationfree.icu&path=%2Fuseraction%2Fcollect%2F33de51ecdc75%2F&security=tls&sni=help.cs-on.ru&type=ws&fp=qq##🇺🇸
+DROP duplicate :: vless://f4b08bf1-d9bd-4755-aa88-ba922282c608@185.178.208.140:443?encryption=none&host=locationfree.icu&path=%2Fuseraction%2Fcollect%2F33de51ecdc75%2F&security=tls&sni=help.cs-on.ru&type=ws&fp=safari##🇺🇸
+DROP duplicate :: hysteria2://8d2c3bee-d3eb-499e-9db3-287d01571d86@185.41.161.215:21?sni=fin3.zazadayy.online##🇫🇮
+DROP duplicate :: hysteria2://8d2c3bee-d3eb-499e-9db3-287d01571d86@185.41.161.215:23?sni=fin5.zazadayy.online##🇫🇮
+DROP duplicate :: hysteria2://8d2c3bee-d3eb-499e-9db3-287d01571d86@185.41.161.215:777?sni=fin1.zazadayy.online##🇫🇮
+DROP duplicate :: hysteria2://8d2c3bee-d3eb-499e-9db3-287d01571d86@185.41.161.215:888?sni=fin4.zazadayy.online##🇫🇮
 DROP unsupported/blocked :: https://pozor.bond/sub/hocyo2cp32gb
 DROP unsupported/blocked :: https://pozor.bond/sub/hocyo2cp32gb
 DROP unsupported/blocked :: #profile-title:🍏 CID VPN 🍏
@@ -125,43 +160,40 @@ DROP unsupported/blocked :: #profile-update-interval:1
 DROP unsupported/blocked :: #support-url:https://t.me/CID_VPN_HELP_bot
 DROP unsupported/blocked :: #profile-web-page-url:https://t.me/CID_VPN
 DROP unsupported/blocked :: #subscription-userinfo: upload=0; download=0; total=0; expire=0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@185.215.132.9:19999#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206TlRpSEJnNjRmc1k4dThEYkdydHlwRDlnUEdTTDM4NnA@46.17.42.129:18443#Notorgames_0
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpBZGF3ZmZGTUh5bWxhc1JiMFZPUDNIRmY3c1RHNXNKeA==@152.53.1.57:8388#Notorgames_0
-DROP unsupported/blocked :: ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6UndJNkttOVZPcVFqdlN4Y0NmYzhQUXFGUEM3MlBNc3RNVkhib0tMb0pQaz0@92.5.189.6:59924#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@82.110.60.9:19999#Notorgames_0
-DROP unsupported/blocked :: ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6cURxN3FrcHNzZFpVMU12Uk94b0lieVh6RlBsVzA0cUNiQW1CTWY3ckFMbz0@129.146.75.79:50356#Notorgames_0
-DROP unsupported/blocked :: ss://MjAyMi1ibGFrZTMtYWVzLTEyOC1nY206M0VDYU52aERta0pzVmFQeDV2NFVOdz09@54.226.63.204:12103#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206TXlTZWNyZXRQYXNzMTIz@43.161.217.165:80#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206TXlTZWNyZXRQYXNzMTIz@43.161.217.165:8388#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206TlRpSEJnNjRmc1k4dThEYkdydHlwRDlnUEdTTDM4NnA=@46.17.42.129:18443#Notorgames_0
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpYVkRjNzl5Q2pES1R4RWZLV21ONUdR@185.125.100.214:1080#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206NW1LalhBR3JsaUlBbFl3V0RlRnprQ0VNSWdRZEZRTGU@48.103.218.77:18443#Notorgames_0
-DROP unsupported/blocked :: ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6ZndJYnp3Z1BiR3MwcUdneUJtRng1dWVtSGIzSENPNjBtTnhVU1l5ZnNGTT0@92.5.98.240:59924#Notorgames_0
-DROP unsupported/blocked :: ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6aG5OUThZekk1NEdrVFh3ZFZnVThlNzhGZHk0V2NuMFpzcExIK3lIT0xJRT0@129.151.87.6:61312#Notorgames_0
-DROP unsupported/blocked :: ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6dkJONEoxNWkrbTJJWGhzVzNndEpFMzcvdURySG9UKy9RL2J4WkdNNUlrND0@161.118.253.154:56927#Notorgames_0
-DROP unsupported/blocked :: ss://MjAyMi1ibGFrZTMtYWVzLTI1Ni1nY206NU9obnhaUTAwV0hLN3FreDlqQ1NIQkxOTXhzODUyOGdzNnRyOHlzUzdmMD06UTFCR2VqTmllV2R5ZW5OQmFrMUtVRE5EUWxSQlpqZGxSazE2TTBabGRuUT0=@lte.most:50443#Notorgames_0
-DROP unsupported/blocked :: ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6RVAvMGtJamsxOGM0M3Rma3FlSnFkVlFtOGxHQXJ0ZVlraGh3Z0JKM3E3MD0@161.153.38.61:50356#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND1AMTg1LjIxNS4xMzIuOToxOTk5OQ==#Notorgames_0
-DROP unsupported/blocked :: ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6dEZsSStHQ05uQmNLVUUwR3VvSE9haHZoNmcwSHpkVThZSk55UkRnR1dUVT0@129.146.116.143:50356#Notorgames_0
-DROP unsupported/blocked :: ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6WWFVeHFuMUQ1bG5WbXdKTzFVdmRVaDBzZDc5aUhSeVZRWFF5SUFGVTI4ND0@129.221.246.25:56927#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@185.215.132.18:19999#Notorgames_0
-DROP unsupported/blocked :: ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6ZXVJQVVoUGRTbk1tOHdXVzh5QTh1MkszQWxJTG9QbU80cUM5RDdXbWJCWT0@92.5.7.111:59924#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@185.215.132.9:19999#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND1AMTg1LjIxNS4xMzIuMTg6MTk5OTk=#Notorgames_0
-DROP unsupported/blocked :: ss://MjAyMi1ibGFrZTMtYWVzLTEyOC1nY206N04rd3A0OGxsK0lhdE5VeXlFeWEvZz09@54.226.63.204:12217#Notorgames_0
-DROP unsupported/blocked :: ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6bWxySWhlU25HOGp5M1luVUpLS2JlSnhuZEg4TCtYdmkwUUZGQnU3UG5QVT0@129.221.234.229:56927#Notorgames_0
-DROP unsupported/blocked :: ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@47.254.167.157:443#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@185.215.132.18:19999#Notorgames_0
-DROP unsupported/blocked :: ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6N214TFZtMC9xcjZGcTFQN0lYQnZDSjlQVXpkTmt1VUlRa2lCV256OEVwQT0@141.148.243.126:45819#Notorgames_0
-DROP unsupported/blocked :: ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6TDM1Wm9RamppaERtVkkzWWNESzBVTWdjanBveGRNdFZEU3RWMk5INzR4dz0@129.151.82.249:61312#Notorgames_0
-DROP unsupported/blocked :: ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6WkY1elZWak52dGNUa0VXaUsxc05BekNWWkIrSGd1OWhIemVPZGpCb0tNUT0@147.224.251.204:50356#Notorgames_0
-DROP unsupported/blocked :: #profile-title: WL RUS (selected)
-DROP unsupported/blocked :: #profile-update-interval: 24
-DROP unsupported/blocked :: #announce: Сервера из подписки должны использоваться ТОЛЬКО при белых списках!
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp1c09qQVFYbXlScWNZOGFSQUZGZ2hueVJS@83.166.250.6:51287#106.%20%F0%9F%87%B7%F0%9F%87%BA%20SS%20%7C%20CIDR%3A%20VK%20%7C%20TG%3A%20%40wlrustg
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNToxYzU3NjU0MzA4ZGY2ZDliOTNiMmJmNzQ5ZGQ5ZjIxZWQ3MzU1YWFiOGZkN2ZmYmI@finland.astroapps.io:443?plugin=v2ray-plugin%3Bmode%3Dwebsocket%3Bhost%3Dfinland.astroapps.io%3Bpat
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpjOTE3Yjk2ZTA4NGVhNjdhMGYyMTAzMWYxMjg0ZjllZTllMWQ4MzczMjFjZTYzNjI@denmark.astroapps.io:443?plugin=v2ray-plugin%3Bmode%3Dwebsocket%3Bhost%3Ddenmark.astroapps.io%3Bpat
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpjOTE3Yjk2ZTA4NGVhNjdhMGYyMTAzMWYxMjg0ZjllZTllMWQ4MzczMjFjZTYzNjI=@denmark.astroapps.io:443?plugin=v2ray-plugin%3Bmode%3Dwebsocket%3Bhost%3Ddenmark.astroapps.io%3Bpa
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206ekROVmVkUkZQUWV4Rzl2@51.222.141.125:445#Notorgames_0
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTowMzRiNWQ5NDA0Yjc5YTJkZjYyZmNiNzdhNDljZjc0ODMwNjc2NTQ0OGQ4YjVlOTM@italy.astroapps.io:443?plugin=v2ray-plugin%3Bmode%3Dwebsocket%3Bhost%3Ditaly.astroapps.io%3Bpath%3D
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206a0RXdlhZWm9UQmNHa0M0@51.79.49.116:8882#Notorgames_0
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpmODI1NmZkZjYwN2E4MDE1YTAyYjQ2ZGYxNTYzYzJmMzVlYmFmZjBkNTZmMjkyM2E=@hongkong.astroapps.io:443?plugin=v2ray-plugin%3Bmode%3Dwebsocket%3Bhost%3Dhongkong.astroapps.io%3B
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo4MDZhMjkxZDZmYTk4NDg5MDI1ODAyYWUxMjg1ZGY2MzgxMWVkNDk5MDExZGNmMzU=@india.astroapps.io:443?plugin=v2ray-plugin%3Bmode%3Dwebsocket%3Bhost%3Dindia.astroapps.io%3Bpath%3
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo1YWNmNzg5ZGQ3YzJiZjQwYTY3MGEzNDI4MDBlZmY1NzAwM2MyYjE2NGMzYzhmNTM=@bulgaria.astroapps.io:443?plugin=v2ray-plugin%3Bmode%3Dwebsocket%3Bhost%3Dbulgaria.astroapps.io%3B
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTowMzRiNWQ5NDA0Yjc5YTJkZjYyZmNiNzdhNDljZjc0ODMwNjc2NTQ0OGQ4YjVlOTM@italy.astroapps.io:443?plugin=v2ray-plugin%3Bmode%3Dwebsocket%3Bhost%3Ditaly.astroapps.io%3Bpath%3D
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTphOTM3OTM4YjRmYmZmYmRjMzI1N2Q4M2U5ZDY4Y2IyYmFmM2NiNjU0MDBkOWNhM2Y@australia.astroapps.io:443?plugin=v2ray-plugin%3Bmode%3Dwebsocket%3Bhost%3Daustralia.astroapps.io%3
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo1YWNmNzg5ZGQ3YzJiZjQwYTY3MGEzNDI4MDBlZmY1NzAwM2MyYjE2NGMzYzhmNTM@bulgaria.astroapps.io:443?plugin=v2ray-plugin%3Bmode%3Dwebsocket%3Bhost%3Dbulgaria.astroapps.io%3Bp
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpjNDBkNjBkMWM4NDdlNjMwOTgwNThjNzUyNDY4MGYzNDljOTA0MmY5MzJkOGU3OWM@belgium.astroapps.io:443?plugin=v2ray-plugin%3Bmode%3Dwebsocket%3Bhost%3Dbelgium.astroapps.io%3Bpat
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206cEtFVzhKUEJ5VFZUTHRN@15.204.247.244:4444#Notorgames_0
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNToxMDQyNDNkOGE0MTBmNGU1NDAxM2I3ZmRiNTdjNGI2ODhkOTI5YzdiNWI4OWU4NmI=@estonia.astroapps.io:443?plugin=v2ray-plugin%3Bmode%3Dwebsocket%3Bhost%3Destonia.astroapps.io%3Bpa
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo4MDZhMjkxZDZmYTk4NDg5MDI1ODAyYWUxMjg1ZGY2MzgxMWVkNDk5MDExZGNmMzU@india.astroapps.io:443?plugin=v2ray-plugin%3Bmode%3Dwebsocket%3Bhost%3Dindia.astroapps.io%3Bpath%3D
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpmODI1NmZkZjYwN2E4MDE1YTAyYjQ2ZGYxNTYzYzJmMzVlYmFmZjBkNTZmMjkyM2E=@hongkong.astroapps.io:443?plugin=v2ray-plugin%3Bmode%3Dwebsocket%3Bhost%3Dhongkong.astroapps.io%3B
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpjOTE3Yjk2ZTA4NGVhNjdhMGYyMTAzMWYxMjg0ZjllZTllMWQ4MzczMjFjZTYzNjI=@denmark.astroapps.io:443?plugin=v2ray-plugin%3Bmode%3Dwebsocket%3Bhost%3Ddenmark.astroapps.io%3Bpa
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNToxMDQyNDNkOGE0MTBmNGU1NDAxM2I3ZmRiNTdjNGI2ODhkOTI5YzdiNWI4OWU4NmI=@estonia.astroapps.io:443?plugin=v2ray-plugin%3Bmode%3Dwebsocket%3Bhost%3Destonia.astroapps.io%3Bpa
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpjNDBkNjBkMWM4NDdlNjMwOTgwNThjNzUyNDY4MGYzNDljOTA0MmY5MzJkOGU3OWM=@belgium.astroapps.io:443?plugin=v2ray-plugin%3Bmode%3Dwebsocket%3Bhost%3Dbelgium.astroapps.io%3Bpa
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNToxYzU3NjU0MzA4ZGY2ZDliOTNiMmJmNzQ5ZGQ5ZjIxZWQ3MzU1YWFiOGZkN2ZmYmI=@finland.astroapps.io:443?plugin=v2ray-plugin%3Bmode%3Dwebsocket%3Bhost%3Dfinland.astroapps.io%3Bpa
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpmODI1NmZkZjYwN2E4MDE1YTAyYjQ2ZGYxNTYzYzJmMzVlYmFmZjBkNTZmMjkyM2E@hongkong.astroapps.io:443?plugin=v2ray-plugin%3Bmode%3Dwebsocket%3Bhost%3Dhongkong.astroapps.io%3Bp
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNToxMDQyNDNkOGE0MTBmNGU1NDAxM2I3ZmRiNTdjNGI2ODhkOTI5YzdiNWI4OWU4NmI@estonia.astroapps.io:443?plugin=v2ray-plugin%3Bmode%3Dwebsocket%3Bhost%3Destonia.astroapps.io%3Bpat
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTowMzRiNWQ5NDA0Yjc5YTJkZjYyZmNiNzdhNDljZjc0ODMwNjc2NTQ0OGQ4YjVlOTM=@italy.astroapps.io:443?plugin=v2ray-plugin%3Bmode%3Dwebsocket%3Bhost%3Ditaly.astroapps.io%3Bpath%3
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpjNDBkNjBkMWM4NDdlNjMwOTgwNThjNzUyNDY4MGYzNDljOTA0MmY5MzJkOGU3OWM=@belgium.astroapps.io:443?plugin=v2ray-plugin%3Bmode%3Dwebsocket%3Bhost%3Dbelgium.astroapps.io%3Bpa
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNToxYzU3NjU0MzA4ZGY2ZDliOTNiMmJmNzQ5ZGQ5ZjIxZWQ3MzU1YWFiOGZkN2ZmYmI=@finland.astroapps.io:443?plugin=v2ray-plugin%3Bmode%3Dwebsocket%3Bhost%3Dfinland.astroapps.io%3Bpa
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTphOTM3OTM4YjRmYmZmYmRjMzI1N2Q4M2U5ZDY4Y2IyYmFmM2NiNjU0MDBkOWNhM2Y=@australia.astroapps.io:443?plugin=v2ray-plugin%3Bmode%3Dwebsocket%3Bhost%3Daustralia.astroapps.io%
+DROP unsupported/blocked :: ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0=@8.209.80.17:443#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.45:19999?#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1jZmI6SmRtUks5Z01FcUZnczhuUA@5.188.181.201:9003?#Notorgames_0
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.212:8080?#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.63:19999?#Notorgames_0
 DROP unsupported/blocked :: # profile-title: 🏳️ БЕЛЫЕ СПИСКИ 🏳️ WHITE LISTS | CIDR | Mobile-150-(1)
 DROP unsupported/blocked :: # profile-update-interval: 1
-DROP unsupported/blocked :: # Date/Time: 2026-11-28 / 19:21 (Moscow)
-DROP unsupported/blocked :: # Количество: 23
+DROP unsupported/blocked :: # Date/Time: 2026-11-29 / 03:42 (Moscow)
+DROP unsupported/blocked :: # Количество: 57
 DROP unsupported/blocked :: # For more info and VPN-configs - visit: www.github.com/igareck/vpn-configs-for-russia
