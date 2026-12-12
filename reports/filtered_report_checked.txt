@@ -25,266 +25,258 @@ DROP duplicate :: vless://4311aa80-7260-45e7-93bb-417a52324a0f@nl.fatvenv.space:
 DROP duplicate :: vless://4311aa80-7260-45e7-93bb-417a52324a0f@usa.fatvenv.space:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=usa.fatvenv.space&fp=chrome&pbk=b5wyXcCQs36TMrKnnqUBQwo9B01OmJpg8uFVq2bBxyc&sid=907424b5a0a3c2a1&packetEncoding=xudp##🇺🇸
 DROP duplicate :: vless://4311aa80-7260-45e7-93bb-417a52324a0f@dem.fatvenv.space:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=dem.fatvenv.space&fp=chrome&pbk=b5wyXcCQs36TMrKnnqUBQwo9B01OmJpg8uFVq2bBxyc&sid=907424b5a0a3c2a1&packetEncoding=xudp##🇩🇪
 DROP unsupported/blocked :: https://pozor.bond/sub/hocyo2cp32gb
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@185.215.132.18:19999#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@47.74.17.125:5555#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.99:19999#Notorgames_0
-DROP unsupported/blocked :: ss://2022-blake3-aes-256-gcm:sUR6Ny8Y6PSvHhl%2FDUxconwxg6VZyFdsdfaVCvEatJo%3D%3A7bTEhHgpErKiRjE1ega%2BH6pcpJsNLFB0CjQseujAHrA%3D@129.150.59.74:14384#Notorgames_0
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.184:8080#Notorgames_0
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@82.38.31.162:443#Notorgames_0
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpYZDRHOXhuN0FnVDg4bXNDWUM5TVpmYXZNVXFkM2RXRk5BdnN3aTZLZmFEOVljZXhwdE1iUG40Y1NFQ0VNekRndkFNb21BV0pIeXdlcUplcjk5c3NNVllHSDZUSzhrNGM=@216.172.144.199:40643#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WTZSOXBBdHZ4eHptR0M=@213.202.208.199:5000#Notorgames_0
-DROP unsupported/blocked :: ss://cmM0LW1kNToxNGZGUHJiZXpFM0hEWnpzTU9yNg==@107.155.57.11:8080#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.36:19999#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@38.109.228.110:19999#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.14.94:5555#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.17.189:5555#Notorgames_0
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@82.38.31.156:8080#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.211.128.146:5555#Notorgames_0
-DROP unsupported/blocked :: ss://cmM0LW1kNToxNGZGUHJiZXpFM0hEWnpzTU9yNg==@146.70.20.147:8080#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@47.74.24.29:5555#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.211.174.191:5555#Notorgames_0
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.206:8080#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@38.121.43.231:19999#Notorgames_0
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@82.38.31.62:8080#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@172.111.38.72:19999#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.9.41:5555#Notorgames_0
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@82.38.31.48:8080#Notorgames_0
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.195:8080#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.4.146:5555#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@47.74.40.243:5555#Notorgames_0
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@82.38.31.61:8080#Notorgames_0
-DROP unsupported/blocked :: ss://cmM0LW1kNToxNGZGUHJiZXpFM0hEWnpzTU9yNg==@98.98.79.198:8080#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@38.114.120.221:19999#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@67.220.73.178:19999#Notorgames_0
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.211:8080#Notorgames_0
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpTV0JKMmVPQ3JMSmtBQUE=@136.176.66.193:443#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1jZmI6QndjQVVaazhoVUZBa0RHTg==@5.188.181.201:9031#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@38.22.17.129:19999#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@47.74.18.249:5555#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.7.48:5555#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@193.151.160.9:19999#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@38.107.226.140:19999#Notorgames_0
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpTV0JKMmVPQ3JMSmtBQUE=@leviko-de8881.shopingggg.ir:443#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@38.22.17.219:19999#Notorgames_0
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpRQ1hEeHVEbFRUTUQ3anRnSFVqSW9q@193.29.139.168:8080#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@23.166.88.189:19999#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@47.91.29.60:5555#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@leviko-ch4663.shopingggg.ir:19999#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@38.91.107.188:19999#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206RGRKcWpHQVE4UVp6Z1NPbjRyVS9LRzN6c05tK1NWckRFM3dNV3hWbEh0OD0=@47.242.116.137:10612#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206a0RXdlhZWm9UQmNHa0M0@15.204.233.41:8882#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@leviko-it0888.shopingggg.ir:19999#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@172.99.189.142:19999#Notorgames_0
+DROP unsupported/blocked :: ss://2022-blake3-chacha20-poly1305:0F8GhH%2FjD27Oi%2BfaV0xw4cNcv7VVSaXr5ZWdUxEePhE%3D@34.245.102.218:443#Notorgames_0
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpOY0FYYzBVWkk2eVFKRTFwOFFtT3Y4@57.129.113.16:8388#Notorgames_0
+DROP unsupported/blocked :: ss://2022-blake3-chacha20-poly1305:Cg2Dw4OhdBZhqbeO9ZTA3g%2FGk%2FAvsrYZGhAJeGnQIx4%3D@18.130.13.61:443#Notorgames_0
+DROP unsupported/blocked :: ss://2022-blake3-chacha20-poly1305:%2BSwuws7mvR4pbA6jXQMD2jNPg0A9xX%2FOzu%2BaHYTMdvg%3D@13.38.77.84:443#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206a0RXdlhZWm9UQmNHa0M0@51.222.136.236:8882#Notorgames_0
+DROP unsupported/blocked :: ss://2022-blake3-chacha20-poly1305:0F8GhH%2FjD27Oi%2BfaV0xw4cNcv7VVSaXr5ZWdUxEePhE%3D@34.241.13.130:443#Notorgames_0
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp3b0hzTkQ4Z1Jub25va3lydzlHME5qZk92bWQ1SVdwc0VaWldLZkhZMmpN@38.207.142.92:3443#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@185.230.230.18:19999#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.7.248:5555#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@38.22.17.139:19999#Notorgames_0
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpEWlJ5NFEzUUgwalVHZktGbDJqRENa@138.197.89.234:28960#Notorgames_0
 DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206cEtFVzhKUEJ5VFZUTHRN@15.204.247.206:4444#Notorgames_0
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.204:8080#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@47.74.9.21:5555#Notorgames_0
-DROP unsupported/blocked :: ss://2022-blake3-chacha20-poly1305:8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y%3D@47.254.149.88:443#Notorgames_0
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.212:8080#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.72:19999#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1jZmI6cDl6NUJWQURIMllGczNNTg==@5.188.181.201:9040#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.54:19999#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.209.253.213:5555#Notorgames_0
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpXU3lMNFhUd05zZHY=@108.181.121.178:443#Notorgames_0
-DROP duplicate :: trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@208.69.78.19:443?security=tls&sni=www.yourultimateprofessionalcareerhub.com&fp=&type=tcp##Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@47.91.16.50:5555#Notorgames_0
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.191:8080#Notorgames_0
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.201:8080#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.3.160:5555#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.63:19999#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.209.236.164:5555#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1jZmI6VHlOa0dtcDloczZlR3BESw==@91.201.65.122:9092#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@149.88.106.74:19999#Notorgames_0
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo2eXpjR3hMYWx4MFQ=@108.181.88.2:443#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1jZmI6NFIzaFVmWjJGSGhEbU5jUA==@213.183.63.60:9061#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206UmV4bkJnVTdFVjVBRHhH@172.105.39.124:7002#Notorgames_0
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.185:8080#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1jZmI6R2VyZWdldFI4Y3ZRSHpZcg==@5.188.181.201:9030#Notorgames_0
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.179:8080#Notorgames_0
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.200:8080#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.3.83:5555#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.211.132.94:5555#Notorgames_0
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.181:8080#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@149.88.106.73:19999#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.36:19999#Notorgames_0
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@178.83.185.156:8080#Notorgames_0
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.206:8080#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M=@173.244.56.6:443#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1jZmI6VWtYUnNYdlI2YnVETUcyWQ==@5.188.181.201:9001#Notorgames_0
-DROP unsupported/blocked :: ss://cmM0LW1kNToxNGZGUHJiZXpFM0hEWnpzTU9yNg==@138.197.141.58:8080#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.209.245.25:5555#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.17.86:6666#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.45:19999#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.27:19999#Notorgames_0
-DROP unsupported/blocked :: ss://2022-blake3-chacha20-poly1305:8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y%3D@47.245.173.25:443#Notorgames_0
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpUeVdJeTZwYWlGVVg=@38.99.82.34:443#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@38.91.107.57:19999#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.6.223:5555#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@38.121.43.18:19999#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.0.168:5555#Notorgames_0
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.220:8080#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.16.98:5555#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.9.190:5555#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1jZmI6UGVIU0htNVNxRWpCdUVYRQ==@91.201.65.122:9065#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@149.88.107.74:19999#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.209.236.2:5555#Notorgames_0
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.193:8080#Notorgames_0
-DROP unsupported/blocked :: ss://cmM0LW1kNToxNGZGUHJiZXpFM0hEWnpzTU9yNg==@23.251.121.242:8080#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@149.40.57.133:19999#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.8.176:5555#Notorgames_0
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.194:8080#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.209.197.190:5555#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206UmV4bkJnVTdFVjVBRHhH@172.105.39.124:7002#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@151.241.19.29:19999#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1jZmI6VmNGdXlYdk5EMnlRV1NGWQ==@213.183.63.60:9054#Notorgames_0
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.190:8080#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@172.111.36.123:19999#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.45:19999#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@47.245.40.193:5555#Notorgames_0
-DROP unsupported/blocked :: ss://cmM0LW1kNToxNGZGUHJiZXpFM0hEWnpzTU9yNg==@107.155.57.51:8080#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1jZmI6MktVYUUyYThOV1R2dUNaMw==@213.183.63.60:9066#Notorgames_0
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@82.38.31.35:8080#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.9.154:5555#Notorgames_0
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpBZGF3ZmZGTUh5bWxhc1JiMFZPUDNIRmY3c1RHNXNKeA==@152.53.1.57:8388#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206Y2RCSURWNDJEQ3duZklO@51.79.64.198:8119#Notorgames_0
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.205:8080#Notorgames_0
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@82.38.31.46:8080#Notorgames_0
-DROP unsupported/blocked :: ss://cmM0LW1kNToxNGZGUHJiZXpFM0hEWnpzTU9yNg==@169.150.210.233:8080#Notorgames_0
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.192:8080#Notorgames_0
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@193.29.139.235:443#Notorgames_0
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.198:8080#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1jZmI6U241QjdqVHFyNzZhQ0pUOA==@91.201.65.122:9097#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206aXR6dnBuQDMyMQ==@40.160.86.43:8388#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1jZmI6Y3A4cFJTVUF5TGhUZlZXSA==@213.183.63.60:9064#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@82.110.60.9:19999#Notorgames_0
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.213:8080#Notorgames_0
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.200:8080#Notorgames_0
-DROP duplicate :: trojan://f0eb8c92ce8946aaba856569cff1a16b@216.106.186.33:443?security=tls&sni=resources.findlocaljobnetworkandbuildcommunityconnections.com&fp=&type=tcp##Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@47.245.42.226:5555#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206UmV4bkJnVTdFVjVBRHhH@213.202.208.199:7001#Notorgames_0
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.210:8080#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.209.222.150:5555#Notorgames_0
 DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@47.245.54.15:5555#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.211.131.30:5555#Notorgames_0
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.215:8080#Notorgames_0
-DROP duplicate :: trojan://dba20dcb635e430fa4d3bfc303a149d2@216.106.186.32:443?security=tls&sni=blog.findlocaljobnetworkandbuildcommunityconnections.com&fp=&type=tcp##Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@47.74.49.154:5555#Notorgames_0
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.182:8080#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.9.142:5555#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.18:19999#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206aXR6dnBuQDMyMQ==@135.148.42.13:8388#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@47.245.42.226:5555#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@38.121.43.231:19999#Notorgames_0
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTplRGZON1NPRFFjZUlPbUlBYnRKSnRL@198.98.53.130:443#Notorgames_0
+DROP unsupported/blocked :: ss://2022-blake3-chacha20-poly1305:8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y%3D@47.254.149.88:443#Notorgames_0
+DROP unsupported/blocked :: ss://cmM0LW1kNToxNGZGUHJiZXpFM0hEWnpzTU9yNg==@79.110.54.250:8080#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@151.241.19.29:19999#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@23.166.88.127:19999#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@185.164.175.81:19999#Notorgames_0
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.203:8080#Notorgames_0
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpBZGF3ZmZGTUh5bWxhc1JiMFZPUDNIRmY3c1RHNXNKeA==@152.53.1.57:8388#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@38.143.66.146:19999#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.209.249.190:5555#Notorgames_0
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.220:8080#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.209.221.90:5555#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@216.106.178.169:19999#Notorgames_0
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.213:8080#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.17.19:5555#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.14.94:5555#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1jZmI6MTIzNCFAIyQ=@49.254.204.133:1774#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@47.91.18.202:5555#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M=@173.244.56.6:443#Notorgames_0
+DROP unsupported/blocked :: ss://cmM0LW1kNToxNGZGUHJiZXpFM0hEWnpzTU9yNg==@23.251.121.242:8080#Notorgames_0
+DROP unsupported/blocked :: ss://2022-blake3-aes-256-gcm:sUR6Ny8Y6PSvHhl%2FDUxconwxg6VZyFdsdfaVCvEatJo%3D%3A7bTEhHgpErKiRjE1ega%2BH6pcpJsNLFB0CjQseujAHrA%3D@129.150.59.74:14384#Notorgames_0
+DROP unsupported/blocked :: ss://cmM0LW1kNToxNGZGUHJiZXpFM0hEWnpzTU9yNg==@98.98.79.198:8080#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1jZmI6MktVYUUyYThOV1R2dUNaMw==@213.183.63.60:9066#Notorgames_0
+DROP unsupported/blocked :: ss://cmM0LW1kNToxNGZGUHJiZXpFM0hEWnpzTU9yNg==@146.70.61.18:8080#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206aXR6dnBuQDMyMQ==@40.160.86.43:8388#Notorgames_0
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@82.38.31.35:8080#Notorgames_0
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.190:8080#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.18.167:5555#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M=@141.98.101.181:443#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1jZmI6VWtYUnNYdlI2YnVETUcyWQ==@5.188.181.201:9001#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.211.130.59:5555#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1jZmI6R0E5S3plRWd2ZnhOcmdtTQ==@5.188.181.201:9019#Notorgames_0
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.208:8080#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.209.253.213:5555#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.18.170:5555#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@47.74.27.11:5555#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.14.14:5555#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@193.151.163.18:19999#Notorgames_0
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpXU3lMNFhUd05zZHY=@108.181.121.178:443#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.6.223:5555#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@82.110.60.9:19999#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@167.17.64.175:19999#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1jZmI6VHlOa0dtcDloczZlR3BESw==@91.201.65.122:9092#Notorgames_0
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@193.29.139.198:8080#Notorgames_0
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo2ZGFMcVYzQWpVYjM=@108.181.124.226:443#Notorgames_0
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@82.38.31.156:8080#Notorgames_0
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@193.29.139.235:443#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@185.215.132.9:19999#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.45:19999#Notorgames_0
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.212:8080#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.16.98:5555#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.209.245.25:5555#Notorgames_0
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.207:8080#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206a0RXdlhZWm9UQmNHa0M0@15.204.246.108:8881#Notorgames_0
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.201:8080#Notorgames_0
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.218:8080#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@167.17.64.27:19999#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206aXR6dnBuQDMyMQ==@192.99.151.230:8388#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206Y2RCSURWNDJEQ3duZklO@51.79.64.198:8119#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.211.174.60:5555#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@38.91.107.57:19999#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1jZmI6SmRtUks5Z01FcUZnczhuUA==@5.188.181.201:9003#Notorgames_0
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpUMTk5TUNub2daQktpMFFKZGNTZ1Vub0wzVTl3bDd0MQ==@tr.subscriptionservice.ir:2089#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@47.245.40.193:5555#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@47.74.9.21:5555#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.72:19999#Notorgames_0
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo2eXpjR3hMYWx4MFQ=@108.181.88.2:443#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@47.74.40.243:5555#Notorgames_0
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@82.38.31.66:8080#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1jZmI6YUxwUXRmRVplNDQ1UXlIaw==@213.183.63.60:9098#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@149.88.107.74:19999#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.209.199.75:5555#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@79.137.99.183:19999#Notorgames_0
+DROP unsupported/blocked :: ss://cmM0LW1kNToxNGZGUHJiZXpFM0hEWnpzTU9yNg==@146.70.20.147:8080#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.209.236.2:5555#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.6.19:5555#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.99:19999#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@38.91.100.39:19999#Notorgames_0
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.186:8080#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@149.40.57.134:19999#Notorgames_0
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.184:8080#Notorgames_0
+DROP unsupported/blocked :: ss://2022-blake3-chacha20-poly1305:8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y%3D@47.245.173.25:443#Notorgames_0
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.193:8080#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.4.146:5555#Notorgames_0
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpYZDRHOXhuN0FnVDg4bXNDWUM5TVpmYXZNVXFkM2RXRk5BdnN3aTZLZmFEOVljZXhwdE1iUG40Y1NFQ0VNekRndkFNb21BV0pIeXdlcUplcjk5c3NNVllHSDZUSzhrNGM=@216.172.144.199:40643#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M=@141.98.101.182:443#Notorgames_0
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.216:8080#Notorgames_0
 DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@47.74.0.207:5555#Notorgames_0
 DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@185.176.204.18:19999#Notorgames_0
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.185:8080#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.54:19999#Notorgames_0
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.195:8080#Notorgames_0
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.216:8080#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.15.30:5555#Notorgames_0
-DROP unsupported/blocked :: ss://cmM0LW1kNToxNGZGUHJiZXpFM0hEWnpzTU9yNg==@79.110.54.250:8080#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@167.17.64.27:19999#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206Rm9PaUdsa0FBOXlQRUdQ@15.204.246.132:7307#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206M2VPRmVOc3NkZTdQWVlNdg==@84.247.155.196:80#Notorgames_0
-DROP unsupported/blocked :: ss://cmM0LW1kNToxNGZGUHJiZXpFM0hEWnpzTU9yNg==@146.70.61.18:8080#Notorgames_0
-DROP unsupported/blocked :: ss://cmM0LW1kNToxNGZGUHJiZXpFM0hEWnpzTU9yNg==@68.183.235.122:8080#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@167.17.64.175:19999#Notorgames_0
-DROP unsupported/blocked :: ss://cmM0LW1kNToxNGZGUHJiZXpFM0hEWnpzTU9yNg==@138.199.43.159:8080#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1jZmI6MTIzNCFAIyQ=@49.254.204.133:1774#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@198.244.201.129:19999#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.209.249.190:5555#Notorgames_0
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.181:8080#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@47.74.49.154:5555#Notorgames_0
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@82.38.31.46:8080#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206aXR6dnBuQDMyMQ==@192.99.151.230:8388#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.6.19:5555#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@185.176.206.9:19999#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WTZSOXBBdHZ4eHptR0M=@15.204.246.107:8888#Notorgames_0
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@193.29.139.147:8080#Notorgames_0
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@193.29.139.132:8080#Notorgames_0
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.207:8080#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.209.221.90:5555#Notorgames_0
-DROP unsupported/blocked :: ss://2022-blake3-aes-256-gcm:sUR6Ny8Y6PSvHhl%2FDUxconwxg6VZyFdsdfaVCvEatJo%3D%3A7bTEhHgpErKiRjE1ega%2BH6pcpJsNLFB0CjQseujAHrA%3D@129.150.59.74:14384#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@149.40.57.134:19999#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.81:19999#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.8.185:5555#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1jZmI6YTNHRll0MzZTbTgyVnlzOQ==@5.188.181.201:9000#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.18.167:5555#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.9.142:5555#Notorgames_0
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.208:8080#Notorgames_0
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.210:8080#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.45:19999#Notorgames_0
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.215:8080#Notorgames_0
-DROP unsupported/blocked :: ss://cmM0LW1kNToxNGZGUHJiZXpFM0hEWnpzTU9yNg==@98.98.142.161:8080#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@38.91.100.39:19999#Notorgames_0
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.218:8080#Notorgames_0
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.189:8080#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WTZSOXBBdHZ4eHptR0M=@51.222.155.113:5601#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.209.222.150:5555#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@47.74.24.29:5555#Notorgames_0
 DROP unsupported/blocked :: ss://cmM0LW1kNToxNGZGUHJiZXpFM0hEWnpzTU9yNg==@146.70.61.37:8080#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.211.174.60:5555#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.209.198.176:5555#Notorgames_0
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.220:8080#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.10.204:5555#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.90:19999#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.18.170:5555#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M=@141.98.101.181:443#Notorgames_0
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@82.38.31.157:8080#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.63:19999#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M=@141.98.101.179:443#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.9.42:5555#Notorgames_0
-DROP unsupported/blocked :: ss://cmM0LW1kNToxNGZGUHJiZXpFM0hEWnpzTU9yNg==@137.184.174.93:8080#Notorgames_0
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.180:8080#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@47.91.18.202:5555#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1jZmI6OWVlSjJmd25aQTVGeGd6OA==@213.183.63.60:9028#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.209.199.75:5555#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1jZmI6YUxwUXRmRVplNDQ1UXlIaw==@213.183.63.60:9098#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@138.199.55.243:19999#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@45.86.51.18:19999#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@185.164.175.81:19999#Notorgames_0
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@82.38.31.66:8080#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1jZmI6SmRtUks5Z01FcUZnczhuUA==@5.188.181.201:9003#Notorgames_0
-DROP duplicate :: trojan://f0eb8c92ce8946aaba856569cff1a16b@resources.findlocaljobnetworkandbuildcommunityconnections.com:443?security=tls&sni=resources.findlocaljobnetworkandbuildcommunityconnections.com&fp=&type=tcp##Notorgames_0
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo2ZGFMcVYzQWpVYjM=@108.181.124.226:443#Notorgames_0
-DROP unsupported/blocked :: ss://cmM0LW1kNToxNGZGUHJiZXpFM0hEWnpzTU9yNg==@98.98.207.163:8080#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.18:19999#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206Rm9PaUdsa0FBOXlQRUdQ@15.204.246.132:7307#Notorgames_0
-DROP unsupported/blocked :: ss://cmM0LW1kNToxNGZGUHJiZXpFM0hEWnpzTU9yNg==@128.1.186.73:8080#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.36:19999#Notorgames_0
 DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.209.221.183:5555#Notorgames_0
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpQbUNxSzk4V3FoU0M=@134.195.198.163:443#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@23.166.88.127:19999#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.90:19999#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@79.127.184.104:19999#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@23.162.152.22:19999#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@167.88.63.99:19999#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.14.14:5555#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.99:19999#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206cEtFVzhKUEJ5VFZUTHRN@15.204.247.244:443#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206RGdNeXdYS3FvakhYZXVYWThoT0phWUdQRmNqd2VDSUplRDVjZGcvY1VVWT0=@213.176.92.148:40647#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1jZmI6Qk5tQVhYeEFIWXBUUmR6dQ==@5.188.181.201:9020#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@47.74.27.11:5555#Notorgames_0
-DROP duplicate :: vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@76574ct.nl8.h1clayd.click:443?security=reality&sni=76574ct.nl8.h1clayd.click&fp=firefox&pbk=9zW5lTDbs9svY-lzlPp-pq0j2Sr6g031SY0E-3xSHDc&sid=2ca59bdc5121f921&type=tcp&packetEncoding=xudp&encryption=none##Notorgames_0
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTphZHVCOUhHeFFIakEyU0JNUmprSFg2@102.37.156.224:443#Notorgames_0
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.182:8080#Notorgames_0
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.186:8080#Notorgames_0
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.213:8080#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M=@141.98.101.182:443#Notorgames_0
-DROP duplicate :: trojan://qjQdBgnCuhLVLxYKyBrEWHYtWJYtBjpS@checkout.salu.lalibobi.online:443?security=tls&sni=checkout.salu.lalibobi.online&fp=&type=tcp##Notorgames_0
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpUMTk5TUNub2daQktpMFFKZGNTZ1Vub0wzVTl3bDd0MQ==@tr.subscriptionservice.ir:2089#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.211.130.59:5555#Notorgames_0
-DROP unsupported/blocked :: ss://2022-blake3-aes-256-gcm:sUR6Ny8Y6PSvHhl%2FDUxconwxg6VZyFdsdfaVCvEatJo%3D%3A7bTEhHgpErKiRjE1ega%2BH6pcpJsNLFB0CjQseujAHrA%3D@129.150.59.74:14384#Notorgames_0
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTplRGZON1NPRFFjZUlPbUlBYnRKSnRL@198.98.53.130:443#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.8.84:5555#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.90:19999#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@216.106.178.169:19999#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.5.89:5555#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.19.169:5555#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@185.215.132.9:19999#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.15.55:5555#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.17.19:5555#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@79.137.99.183:19999#Notorgames_0
-DROP unsupported/blocked :: ss://cmM0LW1kNToxNGZGUHJiZXpFM0hEWnpzTU9yNg==@79.110.53.169:8080#Notorgames_0
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@178.83.185.156:8080#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.54:19999#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@149.40.57.135:19999#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.9.217:5555#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@38.143.66.146:19999#Notorgames_0
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.200:8080#Notorgames_0
-DROP unsupported/blocked :: ss://cmM0LW1kNToxNGZGUHJiZXpFM0hEWnpzTU9yNg==@107.151.182.197:8080#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206bEdxczk1UWtGSG8yTlY=@15.204.246.111:5498#Notorgames_0
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.214:8080#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@38.121.43.225:19999#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@193.151.163.18:19999#Notorgames_0
 DROP unsupported/blocked :: ss://YWVzLTI1Ni1jZmI6RVhOM1MzZVFwakU3RUp1OA==@5.188.181.201:9027#Notorgames_0
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@193.29.139.198:8080#Notorgames_0
-DROP duplicate :: trojan://pR320Cwdj7mJ9HKc_UVz-VJyuecT4qdh@ee1.nngo.cc:443?security=tls&sni=ee1.nngo.cc&fp=firefox&type=tcp##Notorgames_0
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.203:8080#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206aXR6dnBuQDMyMQ==@135.148.42.13:8388#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@167.88.63.39:19999#Notorgames_0
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.212:8080#Notorgames_0
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.207:8080#Notorgames_0
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.219:8080#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@167.88.63.99:19999#Notorgames_0
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.185:8080#Notorgames_0
+DROP unsupported/blocked :: ss://cmM0LW1kNToxNGZGUHJiZXpFM0hEWnpzTU9yNg==@98.98.207.163:8080#Notorgames_0
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTphZHVCOUhHeFFIakEyU0JNUmprSFg2@102.37.156.224:443#Notorgames_0
+DROP unsupported/blocked :: ss://cmM0LW1kNToxNGZGUHJiZXpFM0hEWnpzTU9yNg==@98.98.142.161:8080#Notorgames_0
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.215:8080#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.9.41:5555#Notorgames_0
+DROP unsupported/blocked :: ss://cmM0LW1kNToxNGZGUHJiZXpFM0hEWnpzTU9yNg==@169.150.210.233:8080#Notorgames_0
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpQbUNxSzk4V3FoU0M=@134.195.198.163:443#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1jZmI6VmNGdXlYdk5EMnlRV1NGWQ==@213.183.63.60:9054#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.8.176:5555#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@47.74.17.125:5555#Notorgames_0
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@178.83.185.156:8080#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@23.162.152.22:19999#Notorgames_0
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@193.29.139.132:8080#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.8.84:5555#Notorgames_0
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@82.38.31.46:8080#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.15.55:5555#Notorgames_0
 DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@66.163.125.120:19999#Notorgames_0
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.183:8080#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.72:19999#Notorgames_0
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.212:8080#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206a0RXdlhZWm9UQmNHa0M0@15.204.246.108:8881#Notorgames_0
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.183:8080#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.63:19999#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.18:19999#Notorgames_0
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.204:8080#Notorgames_0
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.206:8080#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.81:19999#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.17.86:6666#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.211.128.146:5555#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1jZmI6R2VyZWdldFI4Y3ZRSHpZcg==@5.188.181.201:9030#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.9.217:5555#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@45.86.51.18:19999#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206M2VPRmVOc3NkZTdQWVlNdg==@84.247.155.196:80#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.3.83:5555#Notorgames_0
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.214:8080#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.17.189:5555#Notorgames_0
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@82.38.31.162:443#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206UmV4bkJnVTdFVjVBRHhH@172.105.39.124:7002#Notorgames_0
+DROP unsupported/blocked :: ss://cmM0LW1kNToxNGZGUHJiZXpFM0hEWnpzTU9yNg==@107.155.57.51:8080#Notorgames_0
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.200:8080#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.54:19999#Notorgames_0
 DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.5.230:5555#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1jZmI6R0E5S3plRWd2ZnhOcmdtTQ==@5.188.181.201:9019#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@38.121.43.18:19999#Notorgames_0
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.194:8080#Notorgames_0
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.179:8080#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WTZSOXBBdHZ4eHptR0M=@213.202.208.199:5000#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.211.131.30:5555#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.209.198.176:5555#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1jZmI6OWVlSjJmd25aQTVGeGd6OA==@213.183.63.60:9028#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@47.91.16.50:5555#Notorgames_0
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.206:8080#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206Rm9PaUdsa0FBOXlQRUdQ@15.204.246.132:7307#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.0.168:5555#Notorgames_0
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.189:8080#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.5.89:5555#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206UmV4bkJnVTdFVjVBRHhH@213.202.208.199:7001#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@167.88.63.39:19999#Notorgames_0
+DROP unsupported/blocked :: ss://cmM0LW1kNToxNGZGUHJiZXpFM0hEWnpzTU9yNg==@68.183.235.122:8080#Notorgames_0
+DROP unsupported/blocked :: ss://cmM0LW1kNToxNGZGUHJiZXpFM0hEWnpzTU9yNg==@107.155.57.11:8080#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@149.88.106.73:19999#Notorgames_0
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@82.38.31.61:8080#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@172.111.38.72:19999#Notorgames_0
+DROP unsupported/blocked :: ss://cmM0LW1kNToxNGZGUHJiZXpFM0hEWnpzTU9yNg==@137.184.174.93:8080#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@38.121.43.225:19999#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.211.174.191:5555#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1jZmI6cDl6NUJWQURIMllGczNNTg==@5.188.181.201:9040#Notorgames_0
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.183:8080#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.8.185:5555#Notorgames_0
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@82.38.31.157:8080#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.10.204:5555#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WTZSOXBBdHZ4eHptR0M=@51.222.155.113:5601#Notorgames_0
+DROP unsupported/blocked :: ss://cmM0LW1kNToxNGZGUHJiZXpFM0hEWnpzTU9yNg==@128.1.186.73:8080#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.90:19999#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@138.199.55.243:19999#Notorgames_0
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@82.38.31.62:8080#Notorgames_0
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.219:8080#Notorgames_0
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.195:8080#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.9.190:5555#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M=@141.98.101.179:443#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@185.215.132.18:19999#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1jZmI6Qk5tQVhYeEFIWXBUUmR6dQ==@5.188.181.201:9020#Notorgames_0
+DROP unsupported/blocked :: ss://cmM0LW1kNToxNGZGUHJiZXpFM0hEWnpzTU9yNg==@138.199.43.159:8080#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.211.132.94:5555#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WTZSOXBBdHZ4eHptR0M=@15.204.246.107:8888#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@149.40.57.133:19999#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206RGdNeXdYS3FvakhYZXVYWThoT0phWUdQRmNqd2VDSUplRDVjZGcvY1VVWT0=@213.176.92.148:40647#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.209.236.164:5555#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@38.109.228.110:19999#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.15.30:5555#Notorgames_0
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.191:8080#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.3.160:5555#Notorgames_0
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.192:8080#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.19.169:5555#Notorgames_0
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.204:8080#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1jZmI6U241QjdqVHFyNzZhQ0pUOA==@91.201.65.122:9097#Notorgames_0
+DROP unsupported/blocked :: ss://cmM0LW1kNToxNGZGUHJiZXpFM0hEWnpzTU9yNg==@79.110.53.169:8080#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@198.244.201.129:19999#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@149.40.57.135:19999#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@172.111.36.123:19999#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1jZmI6YTNHRll0MzZTbTgyVnlzOQ==@5.188.181.201:9000#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1jZmI6NFIzaFVmWjJGSGhEbU5jUA==@213.183.63.60:9061#Notorgames_0
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.180:8080#Notorgames_0
+DROP unsupported/blocked :: ss://cmM0LW1kNToxNGZGUHJiZXpFM0hEWnpzTU9yNg==@107.151.182.197:8080#Notorgames_0
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@193.29.139.147:8080#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.63:19999#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206cEtFVzhKUEJ5VFZUTHRN@15.204.247.244:443#Notorgames_0
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.198:8080#Notorgames_0
+DROP unsupported/blocked :: ss://cmM0LW1kNToxNGZGUHJiZXpFM0hEWnpzTU9yNg==@138.197.141.58:8080#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1jZmI6Y3A4cFJTVUF5TGhUZlZXSA==@213.183.63.60:9064#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.9.154:5555#Notorgames_0
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpUeVdJeTZwYWlGVVg=@38.99.82.34:443#Notorgames_0
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.205:8080#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1jZmI6UGVIU0htNVNxRWpCdUVYRQ==@91.201.65.122:9065#Notorgames_0
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@82.38.31.48:8080#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@185.176.206.9:19999#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.9.42:5555#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@149.88.106.74:19999#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.27:19999#Notorgames_0
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.181:8080#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206bEdxczk1UWtGSG8yTlY=@15.204.246.111:5498#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.209.197.190:5555#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@79.127.184.104:19999#Notorgames_0
 DROP unsupported/blocked :: #profile-title:🍏 CID VPN 🍏
 DROP unsupported/blocked :: #profile-update-interval:1
 DROP unsupported/blocked :: #support-url:https://t.me/CID_VPN_HELP_bot
@@ -292,15 +284,11 @@ DROP unsupported/blocked :: #profile-web-page-url:https://t.me/CID_VPN
 DROP unsupported/blocked :: #subscription-userinfo: upload=0; download=0; total=0; expire=0
 DROP unsupported/blocked :: # profile-title: 🏴 ЧЕРНЫЕ СПИСКИ 🏴 BLACK LISTS | Полная • Full | VLESS
 DROP unsupported/blocked :: # profile-update-interval: 1
-DROP unsupported/blocked :: # Date/Time: 2026-12-11 / 06:04 (Moscow)
-DROP unsupported/blocked :: # Количество: 3297
+DROP unsupported/blocked :: # Date/Time: 2026-12-12 / 06:55 (Moscow)
+DROP unsupported/blocked :: # Количество: 3178
 DROP unsupported/blocked :: # For more info and VPN-configs - visit: www.github.com/igareck/vpn-configs-for-russia
 DROP duplicate :: vless://b19c62cc-f2c2-4895-aee1-978a0f58f8c8@www.zoom.us:443?security=tls&type=ws&path=%2F&host=matrix.phonicsindia.mobi&sni=matrix.phonicsindia.mobi&fp=android##🇸🇬
 DROP duplicate :: vless://b19c62cc-f2c2-4895-aee1-978a0f58f8c8@www.zoom.us:443?security=tls&type=ws&path=%2F&host=matrix.phonicsindia.mobi&sni=matrix.phonicsindia.mobi&fp=chrome##🇸🇬
-DROP unsupported/blocked :: #profile-title: WL RUS (selected)
-DROP unsupported/blocked :: #profile-update-interval: 24
-DROP unsupported/blocked :: #announce: Сервера из подписки должны использоваться ТОЛЬКО при белых списках!
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp1c09qQVFYbXlScWNZOGFSQUZGZ2hueVJS@83.166.250.6:51287#106.%20%F0%9F%87%B7%F0%9F%87%BA%20SS%20%7C%20CIDR%3A%20VK%20%7C%20TG%3A%20%40wlrustg
 DROP unsupported/blocked :: #announce: Обновлено: 2026-10-18 14:05:51
 DROP unsupported/blocked :: #profile-web-page-url: https://github.com/terik21/HiddifySubs-VlessKeys
 DROP unsupported/blocked :: #profile-title: WhiteKeys
@@ -308,29 +296,35 @@ DROP unsupported/blocked :: #support-url: https://t.me/freekesha21
 DROP unsupported/blocked :: #profile-update-interval: 1
 DROP unsupported/blocked :: # profile-title: 🏳️ БЕЛЫЕ СПИСКИ 🏳️ WHITE LISTS | CIDR | Только VK, Yandex, CDNvideo, Beeline
 DROP unsupported/blocked :: # profile-update-interval: 1
-DROP unsupported/blocked :: # Date/Time: 2026-12-11 / 07:32 (Moscow)
-DROP unsupported/blocked :: # Количество: 15
+DROP unsupported/blocked :: # Date/Time: 2026-12-12 / 06:51 (Moscow)
+DROP unsupported/blocked :: # Количество: 21
 DROP unsupported/blocked :: # For more info and VPN-configs - visit: www.github.com/igareck/vpn-configs-for-russia
 DROP unsupported/blocked :: # profile-title: 🏳️ БЕЛЫЕ СПИСКИ 🏳️ WHITE LISTS | CIDR | Mobile-150-(1)
 DROP unsupported/blocked :: # profile-update-interval: 1
-DROP unsupported/blocked :: # Date/Time: 2026-12-11 / 07:32 (Moscow)
-DROP unsupported/blocked :: # Количество: 75
+DROP unsupported/blocked :: # Date/Time: 2026-12-12 / 06:51 (Moscow)
+DROP unsupported/blocked :: # Количество: 59
 DROP unsupported/blocked :: # For more info and VPN-configs - visit: www.github.com/igareck/vpn-configs-for-russia
+DROP duplicate :: vless://b4ff2055-e1df-42ac-be03-da1aa96bceb5@pl1.zipmarine.pro:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=tls&sni=pl1.zipmarine.pro&alpn=h2%2Chttp%2F1.1&fp=android##🇮🇱
+DROP duplicate :: vless://b4ff2055-e1df-42ac-be03-da1aa96bceb5@pl1.zipmarine.pro:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=tls&sni=pl1.zipmarine.pro&alpn=h2%2Chttp%2F1.1&fp=edge##🇮🇱
+DROP duplicate :: vless://b4ff2055-e1df-42ac-be03-da1aa96bceb5@pl1.zipmarine.pro:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=tls&sni=pl1.zipmarine.pro&alpn=h2%2Chttp%2F1.1&fp=firefox##🇮🇱
+DROP duplicate :: vless://b4ff2055-e1df-42ac-be03-da1aa96bceb5@pl1.zipmarine.pro:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=tls&sni=pl1.zipmarine.pro&alpn=h2%2Chttp%2F1.1&fp=ios##🇮🇱
 DROP duplicate :: vless://fe46a700-2331-4940-9b05-21c9d5ae87b1@vk1.sparxiecn.com:7447?flow=xtls-rprx-vision&pbk=6-REVWq51xr9OwJAE4VlW98QvZN9NCYe3BK5RKd7YBw&security=reality&sid=c643a34162d37587&sni=www.oracle.com&encryption=none&type=tcp&fp=chrome##🇯🇵
+DROP duplicate :: vless://fe46a700-2331-4940-9b05-21c9d5ae87b1@vk1.sparxiecn.com:7447?flow=xtls-rprx-vision&pbk=6-REVWq51xr9OwJAE4VlW98QvZN9NCYe3BK5RKd7YBw&security=reality&sid=c643a34162d37587&sni=www.oracle.com&encryption=none&type=tcp&fp=firefox##🇯🇵
 DROP duplicate :: vless://fe46a700-2331-4940-9b05-21c9d5ae87b1@89.208.196.130:7447?flow=xtls-rprx-vision&security=reality&sni=www.oracle.com&pbk=6-REVWq51xr9OwJAE4VlW98QvZN9NCYe3BK5RKd7YBw&sid=c643a34162d37587&fp=chrome##🇯🇵
 DROP duplicate :: vless://fe46a700-2331-4940-9b05-21c9d5ae87b1@89.208.196.130:7447?flow=xtls-rprx-vision&security=reality&sni=www.oracle.com&pbk=6-REVWq51xr9OwJAE4VlW98QvZN9NCYe3BK5RKd7YBw&sid=c643a34162d37587&fp=edge##🇯🇵
-DROP duplicate :: vless://fe46a700-2331-4940-9b05-21c9d5ae87b1@89.208.196.130:7447?flow=xtls-rprx-vision&security=reality&sni=www.oracle.com&pbk=6-REVWq51xr9OwJAE4VlW98QvZN9NCYe3BK5RKd7YBw&sid=c643a34162d37587&fp=firefox##🇯🇵
+DROP duplicate :: vless://fe46a700-2331-4940-9b05-21c9d5ae87b1@89.208.196.130:7447?flow=xtls-rprx-vision&security=reality&sni=www.oracle.com&pbk=6-REVWq51xr9OwJAE4VlW98QvZN9NCYe3BK5RKd7YBw&sid=c643a34162d37587&fp=qq##🇯🇵
 DROP duplicate :: vless://fe46a700-2331-4940-9b05-21c9d5ae87b1@89.208.196.130:7447?flow=xtls-rprx-vision&security=reality&sni=www.oracle.com&pbk=6-REVWq51xr9OwJAE4VlW98QvZN9NCYe3BK5RKd7YBw&sid=c643a34162d37587&fp=safari##🇯🇵
-DROP duplicate :: vless://fe46a700-2331-4940-9b05-21c9d5ae87b1@vk1.sparxiecn.com:7447?flow=xtls-rprx-vision&pbk=6-REVWq51xr9OwJAE4VlW98QvZN9NCYe3BK5RKd7YBw&security=reality&sid=c643a34162d37587&sni=www.oracle.com&encryption=none&type=tcp&fp=edge##🇯🇵
-DROP duplicate :: vless://fe46a700-2331-4940-9b05-21c9d5ae87b1@vk1.sparxiecn.com:7447?flow=xtls-rprx-vision&pbk=6-REVWq51xr9OwJAE4VlW98QvZN9NCYe3BK5RKd7YBw&security=reality&sid=c643a34162d37587&sni=www.oracle.com&encryption=none&type=tcp&fp=firefox##🇯🇵
-DROP duplicate :: vless://3e58f3a5-aac5-44a9-8187-ef13de47d5e7@cedar74.washing.help:443?type=ws&security=tls&encryption=none&sni=cedar74.washing.help&alpn=http%2F1.1&path=%2Fapi%2Fwash%2Fv74-gb&fp=firefox##🇬🇧
-DROP duplicate :: vless://3e58f3a5-aac5-44a9-8187-ef13de47d5e7@cedar74.washing.help:443?type=ws&security=tls&encryption=none&sni=cedar74.washing.help&alpn=http%2F1.1&path=%2Fapi%2Fwash%2Fv74-gb&fp=ios##🇬🇧
-DROP duplicate :: vless://3e58f3a5-aac5-44a9-8187-ef13de47d5e7@cedar74.washing.help:443?type=ws&security=tls&encryption=none&sni=cedar74.washing.help&alpn=http%2F1.1&path=%2Fapi%2Fwash%2Fv74-gb&fp=qq##🇬🇧
-DROP duplicate :: vless://3e58f3a5-aac5-44a9-8187-ef13de47d5e7@cedar74.washing.help:443?type=ws&security=tls&encryption=none&sni=cedar74.washing.help&alpn=http%2F1.1&path=%2Fapi%2Fwash%2Fv74-gb&fp=safari##🇬🇧
-DROP duplicate :: vless://3e58f3a5-aac5-44a9-8187-ef13de47d5e7@notes128.gazette.help:443?alpn=http%2F1.1&encryption=none&path=%2Fapi%2Fnotes%2Fv128-de&security=tls&sni=notes128.gazette.help&type=ws&fp=chrome##🇺🇸
-DROP duplicate :: vless://3e58f3a5-aac5-44a9-8187-ef13de47d5e7@notes128.gazette.help:443?alpn=http%2F1.1&encryption=none&path=%2Fapi%2Fnotes%2Fv128-de&security=tls&sni=notes128.gazette.help&type=ws&fp=firefox##🇺🇸
-DROP duplicate :: vless://3e58f3a5-aac5-44a9-8187-ef13de47d5e7@notes128.gazette.help:443?alpn=http%2F1.1&encryption=none&path=%2Fapi%2Fnotes%2Fv128-de&security=tls&sni=notes128.gazette.help&type=ws&fp=ios##🇺🇸
-DROP duplicate :: vless://3e58f3a5-aac5-44a9-8187-ef13de47d5e7@notes128.gazette.help:443?alpn=http%2F1.1&encryption=none&path=%2Fapi%2Fnotes%2Fv128-de&security=tls&sni=notes128.gazette.help&type=ws&fp=edge##🇺🇸
+DROP duplicate :: vless://fe46a700-2331-4940-9b05-21c9d5ae87b1@vk1.sparxiecn.com:7447?flow=xtls-rprx-vision&pbk=6-REVWq51xr9OwJAE4VlW98QvZN9NCYe3BK5RKd7YBw&security=reality&sid=c643a34162d37587&sni=www.oracle.com&encryption=none&type=tcp&fp=ios##🇯🇵
+DROP duplicate :: vless://fe46a700-2331-4940-9b05-21c9d5ae87b1@vk1.sparxiecn.com:7447?flow=xtls-rprx-vision&pbk=6-REVWq51xr9OwJAE4VlW98QvZN9NCYe3BK5RKd7YBw&security=reality&sid=c643a34162d37587&sni=www.oracle.com&encryption=none&type=tcp&fp=safari##🇯🇵
+DROP duplicate :: vless://d2bba20d-f308-41e4-b808-72ec76a8d7cb@sub-edge-17-1g.whitenw.net:10457?flow=xtls-rprx-vision&type=raw&security=reality&sni=ads.x5.ru&pbk=MAQju7q8wIeEznBQoDXP9l4SpuAkEs8CGDKaNNpKlHI&sid=4326&fp=chrome##🇳🇱
+DROP duplicate :: vless://d2bba20d-f308-41e4-b808-72ec76a8d7cb@sub-edge-17-1g.whitenw.net:10457?flow=xtls-rprx-vision&type=raw&security=reality&sni=ads.x5.ru&pbk=MAQju7q8wIeEznBQoDXP9l4SpuAkEs8CGDKaNNpKlHI&sid=4326&fp=android##🇳🇱
+DROP duplicate :: vless://d2bba20d-f308-41e4-b808-72ec76a8d7cb@sub-edge-17-1g.whitenw.net:10457?flow=xtls-rprx-vision&type=raw&security=reality&sni=ads.x5.ru&pbk=MAQju7q8wIeEznBQoDXP9l4SpuAkEs8CGDKaNNpKlHI&sid=4326&fp=qq##🇳🇱
+DROP duplicate :: vless://d2bba20d-f308-41e4-b808-72ec76a8d7cb@sub-edge-17-1g.whitenw.net:10457?flow=xtls-rprx-vision&type=raw&security=reality&sni=ads.x5.ru&pbk=MAQju7q8wIeEznBQoDXP9l4SpuAkEs8CGDKaNNpKlHI&sid=4326&fp=safari##🇳🇱
+DROP duplicate :: vless://fe46a700-2331-4940-9b05-21c9d5ae87b1@90.156.218.126:18563?flow=xtls-rprx-vision&pbk=aFbCyrLOre-V3ORpBjqenGfDt62Ng_i1sSq-DmZHVgc&security=reality&sid=89e0494514ec&sni=www.oracle.com&fp=ios##🇹🇷
+DROP duplicate :: vless://fe46a700-2331-4940-9b05-21c9d5ae87b1@90.156.218.126:18563?flow=xtls-rprx-vision&pbk=aFbCyrLOre-V3ORpBjqenGfDt62Ng_i1sSq-DmZHVgc&security=reality&sid=89e0494514ec&sni=www.oracle.com&fp=chrome##🇹🇷
+DROP duplicate :: vless://fe46a700-2331-4940-9b05-21c9d5ae87b1@90.156.218.126:18563?flow=xtls-rprx-vision&pbk=aFbCyrLOre-V3ORpBjqenGfDt62Ng_i1sSq-DmZHVgc&security=reality&sid=89e0494514ec&sni=www.oracle.com&fp=edge##🇹🇷
+DROP duplicate :: vless://fe46a700-2331-4940-9b05-21c9d5ae87b1@90.156.218.126:18563?flow=xtls-rprx-vision&pbk=aFbCyrLOre-V3ORpBjqenGfDt62Ng_i1sSq-DmZHVgc&security=reality&sid=89e0494514ec&sni=www.oracle.com&fp=safari##🇹🇷
+DROP duplicate :: hysteria2://fe46a700-2331-4940-9b05-21c9d5ae87b1@84.23.52.120:443?sni=nl.chick-chirik.com##🇪🇪
 DROP unsupported/blocked :: #profile-update-interval: 1
 DROP unsupported/blocked :: #profile-title: 👻GhostVPN
 DROP unsupported/blocked :: #support-url: https://t.me/GhostVpn_Support_Bot
@@ -338,81 +332,68 @@ DROP unsupported/blocked :: #profile-web-page-url: https://t.me/GhostVpn_net
 DROP unsupported/blocked :: #announce: base64:8J+RuyBHaG9zdFZQTiAtINCR0YvRgdGC0YDRi9C5INC4INCd0LDQtNGR0LbQvdGL0Lkg0JLQn9CdCuKciO+4jyDQotC10LvQtdCz0YDQsNC8OiBAR2hvc3RWcG5fbmV0
 DROP unsupported/blocked :: # profile-title: 🏳️ БЕЛЫЕ СПИСКИ 🏳️ WHITE LISTS | CIDR | Полная • Full
 DROP unsupported/blocked :: # profile-update-interval: 1
-DROP unsupported/blocked :: # Date/Time: 2026-12-11 / 07:32 (Moscow)
-DROP unsupported/blocked :: # Количество: 75
+DROP unsupported/blocked :: # Date/Time: 2026-12-12 / 06:51 (Moscow)
+DROP unsupported/blocked :: # Количество: 61
 DROP unsupported/blocked :: # For more info and VPN-configs - visit: www.github.com/igareck/vpn-configs-for-russia
-DROP duplicate :: vless://5ada8411-2f1f-433c-8798-fef78eaa7044@201.51.6.17:8444?encryption=none&flow=xtls-rprx-vision&pbk=8WEIPxMOEOQIUgY-s7UmDsfMtHfMfGkD3FwqcOV_TxQ&security=reality&sid=a8525d632e1208f4&sni=dl.google.com&spx=%2F&type=tcp&fp=edge##🇦🇲
-DROP duplicate :: vless://5ada8411-2f1f-433c-8798-fef78eaa7044@201.51.6.17:8444?encryption=none&flow=xtls-rprx-vision&pbk=8WEIPxMOEOQIUgY-s7UmDsfMtHfMfGkD3FwqcOV_TxQ&security=reality&sid=a8525d632e1208f4&sni=dl.google.com&spx=%2F&type=tcp&fp=firefox##🇦🇲
-DROP duplicate :: vless://5ada8411-2f1f-433c-8798-fef78eaa7044@201.51.6.17:8444?encryption=none&flow=xtls-rprx-vision&pbk=8WEIPxMOEOQIUgY-s7UmDsfMtHfMfGkD3FwqcOV_TxQ&security=reality&sid=a8525d632e1208f4&sni=dl.google.com&spx=%2F&type=tcp&fp=safari##🇦🇲
-DROP duplicate :: vless://8b068a65-22c3-47bc-9adf-177cb7b96b8d@217.199.252.36:8443?security=tls&sni=sub1.wemakecode.ru&type=xhttp&host=sub1.wemakecode.ru&path=%2Fapi%2Fv2%2Ffi-xhttp%2F&mode=auto&fp=firefox##🇫🇮
-DROP duplicate :: vless://7b51a629-d9e4-447f-a20f-38e032da121b@82.148.26.119:443?encryption=none&flow=xtls-rprx-vision&pbk=67OnFDPJ6WEl3PAGqJnAv0HrS9n-HhPLnCSWR89EshI&security=reality&sid=21777ff78dbcdaff&sni=top-fwz1.mail.ru&spx=%2F&type=tcp&fp=edge##🇫🇮
-DROP duplicate :: vless://7b51a629-d9e4-447f-a20f-38e032da121b@82.148.26.119:443?encryption=none&flow=xtls-rprx-vision&pbk=67OnFDPJ6WEl3PAGqJnAv0HrS9n-HhPLnCSWR89EshI&security=reality&sid=21777ff78dbcdaff&sni=top-fwz1.mail.ru&spx=%2F&type=tcp&fp=firefox##🇫🇮
-DROP duplicate :: vless://7b51a629-d9e4-447f-a20f-38e032da121b@82.148.26.119:443?encryption=none&flow=xtls-rprx-vision&pbk=67OnFDPJ6WEl3PAGqJnAv0HrS9n-HhPLnCSWR89EshI&security=reality&sid=21777ff78dbcdaff&sni=top-fwz1.mail.ru&spx=%2F&type=tcp&fp=qq##🇫🇮
-DROP duplicate :: vless://8b068a65-22c3-47bc-9adf-177cb7b96b8d@217.199.252.36:8443?security=tls&sni=sub1.wemakecode.ru&type=xhttp&host=sub1.wemakecode.ru&path=%2Fapi%2Fv2%2Ffi-xhttp%2F&mode=auto&fp=ios##🇫🇮
-DROP duplicate :: vless://8b068a65-22c3-47bc-9adf-177cb7b96b8d@217.199.252.36:8443?security=tls&sni=sub1.wemakecode.ru&type=xhttp&host=sub1.wemakecode.ru&path=%2Fapi%2Fv2%2Ffi-xhttp%2F&mode=auto&fp=qq##🇫🇮
-DROP duplicate :: vless://dfa197a9-e411-4a3c-aaa0-5ffcd90ac497@185.178.208.167:443?alpn=http%2F1.1&encryption=none&host=s677777.autokupol.ru&path=%2Fapi%2Fv2%2Fstream&security=tls&sni=inetdostup.com&type=ws&fp=android##🇩🇪
-DROP duplicate :: vless://dfa197a9-e411-4a3c-aaa0-5ffcd90ac497@185.178.208.167:443?alpn=http%2F1.1&encryption=none&host=s677777.autokupol.ru&path=%2Fapi%2Fv2%2Fstream&security=tls&sni=inetdostup.com&type=ws&fp=chrome##🇩🇪
-DROP duplicate :: vless://dfa197a9-e411-4a3c-aaa0-5ffcd90ac497@185.178.208.167:443?alpn=http%2F1.1&encryption=none&host=s677777.autokupol.ru&path=%2Fapi%2Fv2%2Fstream&security=tls&sni=inetdostup.com&type=ws&fp=firefox##🇩🇪
-DROP duplicate :: vless://dfa197a9-e411-4a3c-aaa0-5ffcd90ac497@185.178.208.167:443?alpn=http%2F1.1&encryption=none&host=s677777.autokupol.ru&path=%2Fapi%2Fv2%2Fstream&security=tls&sni=inetdostup.com&type=ws&fp=ios##🇩🇪
-DROP duplicate :: vless://dfa197a9-e411-4a3c-aaa0-5ffcd90ac497@185.178.208.167:443?alpn=http%2F1.1&encryption=none&host=s677777.autokupol.ru&path=%2Fapi%2Fv2%2Fstream&security=tls&sni=inetdostup.com&type=ws&fp=qq##🇩🇪
-DROP duplicate :: vless://dfa197a9-e411-4a3c-aaa0-5ffcd90ac497@185.178.208.167:443?alpn=http%2F1.1&encryption=none&host=s677777.autokupol.ru&path=%2Fapi%2Fv2%2Fstream&security=tls&sni=inetdostup.com&type=ws&fp=safari##🇩🇪
-DROP duplicate :: vless://fe46a700-2331-4940-9b05-21c9d5ae87b1@91.215.43.114:443?alpn=http%2F1.1&encryption=none&host=uplink.session.stream-stars.org&path=%2Fapi%2Fv4%2Fmedia%2Fstream%2F620b926127&security=tls&sni=uplink.session.stream-stars.org&type=ws&fp=android##🇩🇪
-DROP duplicate :: vless://fe46a700-2331-4940-9b05-21c9d5ae87b1@91.215.43.114:443?alpn=http%2F1.1&encryption=none&host=uplink.session.stream-stars.org&path=%2Fapi%2Fv4%2Fmedia%2Fstream%2F620b926127&security=tls&sni=uplink.session.stream-stars.org&type=ws&fp=chrome##🇩🇪
-DROP duplicate :: vless://fe46a700-2331-4940-9b05-21c9d5ae87b1@91.215.43.114:443?alpn=http%2F1.1&encryption=none&host=uplink.session.stream-stars.org&path=%2Fapi%2Fv4%2Fmedia%2Fstream%2F620b926127&security=tls&sni=uplink.session.stream-stars.org&type=ws&fp=firefox##🇩🇪
-DROP duplicate :: vless://fe46a700-2331-4940-9b05-21c9d5ae87b1@91.215.43.114:443?alpn=http%2F1.1&encryption=none&host=uplink.session.stream-stars.org&path=%2Fapi%2Fv4%2Fmedia%2Fstream%2F620b926127&security=tls&sni=uplink.session.stream-stars.org&type=ws&fp=qq##🇩🇪
-DROP duplicate :: vless://fe46a700-2331-4940-9b05-21c9d5ae87b1@91.215.43.114:443?alpn=http%2F1.1&encryption=none&host=uplink.session.stream-stars.org&path=%2Fapi%2Fv4%2Fmedia%2Fstream%2F620b926127&security=tls&sni=uplink.session.stream-stars.org&type=ws&fp=safari##🇩🇪
+DROP duplicate :: vless://62a02135-74a0-4f5c-b15b-2c521061fd9a@81.177.165.135:7443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=timeweb.com&pbk=-S6O4C1XJeA-ooqklOHT2WHiEPLckenId_JQNMs1-Us&fp=firefox##🇫🇮
+DROP duplicate :: vless://62a02135-74a0-4f5c-b15b-2c521061fd9a@81.177.165.135:7443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=timeweb.com&pbk=-S6O4C1XJeA-ooqklOHT2WHiEPLckenId_JQNMs1-Us&fp=android##🇫🇮
+DROP duplicate :: vless://62a02135-74a0-4f5c-b15b-2c521061fd9a@81.177.165.135:7443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=timeweb.com&pbk=-S6O4C1XJeA-ooqklOHT2WHiEPLckenId_JQNMs1-Us&fp=chrome##🇫🇮
+DROP duplicate :: vless://62a02135-74a0-4f5c-b15b-2c521061fd9a@81.177.165.135:7443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=timeweb.com&pbk=-S6O4C1XJeA-ooqklOHT2WHiEPLckenId_JQNMs1-Us&fp=safari##🇫🇮
+DROP duplicate :: vless://b4ff2055-e1df-42ac-be03-da1aa96bceb5@pl1.zipmarine.pro:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=tls&sni=pl1.zipmarine.pro&alpn=h2%2Chttp%2F1.1&fp=android##🇮🇱
+DROP duplicate :: vless://b4ff2055-e1df-42ac-be03-da1aa96bceb5@pl1.zipmarine.pro:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=tls&sni=pl1.zipmarine.pro&alpn=h2%2Chttp%2F1.1&fp=edge##🇮🇱
+DROP duplicate :: vless://b4ff2055-e1df-42ac-be03-da1aa96bceb5@pl1.zipmarine.pro:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=tls&sni=pl1.zipmarine.pro&alpn=h2%2Chttp%2F1.1&fp=firefox##🇮🇱
+DROP duplicate :: vless://b4ff2055-e1df-42ac-be03-da1aa96bceb5@pl1.zipmarine.pro:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=tls&sni=pl1.zipmarine.pro&alpn=h2%2Chttp%2F1.1&fp=ios##🇮🇱
 DROP duplicate :: vless://fe46a700-2331-4940-9b05-21c9d5ae87b1@vk1.sparxiecn.com:7447?flow=xtls-rprx-vision&pbk=6-REVWq51xr9OwJAE4VlW98QvZN9NCYe3BK5RKd7YBw&security=reality&sid=c643a34162d37587&sni=www.oracle.com&encryption=none&type=tcp&fp=chrome##🇯🇵
+DROP duplicate :: vless://fe46a700-2331-4940-9b05-21c9d5ae87b1@vk1.sparxiecn.com:7447?flow=xtls-rprx-vision&pbk=6-REVWq51xr9OwJAE4VlW98QvZN9NCYe3BK5RKd7YBw&security=reality&sid=c643a34162d37587&sni=www.oracle.com&encryption=none&type=tcp&fp=firefox##🇯🇵
 DROP duplicate :: vless://fe46a700-2331-4940-9b05-21c9d5ae87b1@89.208.196.130:7447?flow=xtls-rprx-vision&security=reality&sni=www.oracle.com&pbk=6-REVWq51xr9OwJAE4VlW98QvZN9NCYe3BK5RKd7YBw&sid=c643a34162d37587&fp=chrome##🇯🇵
 DROP duplicate :: vless://fe46a700-2331-4940-9b05-21c9d5ae87b1@89.208.196.130:7447?flow=xtls-rprx-vision&security=reality&sni=www.oracle.com&pbk=6-REVWq51xr9OwJAE4VlW98QvZN9NCYe3BK5RKd7YBw&sid=c643a34162d37587&fp=edge##🇯🇵
-DROP duplicate :: vless://fe46a700-2331-4940-9b05-21c9d5ae87b1@89.208.196.130:7447?flow=xtls-rprx-vision&security=reality&sni=www.oracle.com&pbk=6-REVWq51xr9OwJAE4VlW98QvZN9NCYe3BK5RKd7YBw&sid=c643a34162d37587&fp=firefox##🇯🇵
+DROP duplicate :: vless://fe46a700-2331-4940-9b05-21c9d5ae87b1@89.208.196.130:7447?flow=xtls-rprx-vision&security=reality&sni=www.oracle.com&pbk=6-REVWq51xr9OwJAE4VlW98QvZN9NCYe3BK5RKd7YBw&sid=c643a34162d37587&fp=qq##🇯🇵
 DROP duplicate :: vless://fe46a700-2331-4940-9b05-21c9d5ae87b1@89.208.196.130:7447?flow=xtls-rprx-vision&security=reality&sni=www.oracle.com&pbk=6-REVWq51xr9OwJAE4VlW98QvZN9NCYe3BK5RKd7YBw&sid=c643a34162d37587&fp=safari##🇯🇵
-DROP duplicate :: vless://fe46a700-2331-4940-9b05-21c9d5ae87b1@vk1.sparxiecn.com:7447?flow=xtls-rprx-vision&pbk=6-REVWq51xr9OwJAE4VlW98QvZN9NCYe3BK5RKd7YBw&security=reality&sid=c643a34162d37587&sni=www.oracle.com&encryption=none&type=tcp&fp=edge##🇯🇵
-DROP duplicate :: vless://fe46a700-2331-4940-9b05-21c9d5ae87b1@vk1.sparxiecn.com:7447?flow=xtls-rprx-vision&pbk=6-REVWq51xr9OwJAE4VlW98QvZN9NCYe3BK5RKd7YBw&security=reality&sid=c643a34162d37587&sni=www.oracle.com&encryption=none&type=tcp&fp=firefox##🇯🇵
-DROP duplicate :: vless://09fd41fb-a793-43b3-b0d5-9a015a073d21@178.249.68.52:8444?encryption=none&flow=xtls-rprx-vision&pbk=DrOBPqkaXJm_dfm1Pv0EMMu-LXUxxyFCYPfE8bTvQw4&security=reality&sid=8beb6f9c94e28abf&sni=st.ozone.ru&spx=%2F&type=tcp&fp=android##🇵🇱
-DROP duplicate :: vless://09fd41fb-a793-43b3-b0d5-9a015a073d21@178.249.68.52:8444?encryption=none&flow=xtls-rprx-vision&pbk=DrOBPqkaXJm_dfm1Pv0EMMu-LXUxxyFCYPfE8bTvQw4&security=reality&sid=8beb6f9c94e28abf&sni=st.ozone.ru&spx=%2F&type=tcp&fp=firefox##🇵🇱
-DROP duplicate :: vless://09fd41fb-a793-43b3-b0d5-9a015a073d21@178.249.68.52:8444?encryption=none&flow=xtls-rprx-vision&pbk=DrOBPqkaXJm_dfm1Pv0EMMu-LXUxxyFCYPfE8bTvQw4&security=reality&sid=8beb6f9c94e28abf&sni=st.ozone.ru&spx=%2F&type=tcp&fp=ios##🇵🇱
-DROP duplicate :: vless://e5100f88-397d-438e-9416-6aff457ff754@178.249.68.52:443?security=reality&sni=yastatic.net&pbk=Qxhs6B9fOSABXxrp16A5FFQho3-VrscDtA83pNO9byQ&sid=7a15054a60f3ab25&type=xhttp&path=%2Fvpm&mode=packet-up&fp=firefox##🇳🇱
-DROP duplicate :: vless://e5100f88-397d-438e-9416-6aff457ff754@178.249.68.52:443?security=reality&sni=yastatic.net&pbk=Qxhs6B9fOSABXxrp16A5FFQho3-VrscDtA83pNO9byQ&sid=7a15054a60f3ab25&type=xhttp&path=%2Fvpm&mode=packet-up&fp=ios##🇳🇱
-DROP duplicate :: vless://e5100f88-397d-438e-9416-6aff457ff754@178.249.68.52:443?security=reality&sni=yastatic.net&pbk=Qxhs6B9fOSABXxrp16A5FFQho3-VrscDtA83pNO9byQ&sid=7a15054a60f3ab25&type=xhttp&path=%2Fvpm&mode=packet-up&fp=android##🇳🇱
+DROP duplicate :: vless://fe46a700-2331-4940-9b05-21c9d5ae87b1@vk1.sparxiecn.com:7447?flow=xtls-rprx-vision&pbk=6-REVWq51xr9OwJAE4VlW98QvZN9NCYe3BK5RKd7YBw&security=reality&sid=c643a34162d37587&sni=www.oracle.com&encryption=none&type=tcp&fp=ios##🇯🇵
+DROP duplicate :: vless://fe46a700-2331-4940-9b05-21c9d5ae87b1@vk1.sparxiecn.com:7447?flow=xtls-rprx-vision&pbk=6-REVWq51xr9OwJAE4VlW98QvZN9NCYe3BK5RKd7YBw&security=reality&sid=c643a34162d37587&sni=www.oracle.com&encryption=none&type=tcp&fp=safari##🇯🇵
+DROP duplicate :: vless://f74514f6-6e00-4952-8e31-b6a619f1900f@178.170.177.238:443?type=xhttp&security=tls&sni=mama542.baklajann.ru&alpn=h3%2Ch2%2Chttp%2F1.1&path=%2F&host=mama542.baklajann.ru&mode=auto&fp=edge##🇵🇱
+DROP duplicate :: vless://f74514f6-6e00-4952-8e31-b6a619f1900f@178.170.177.238:443?type=xhttp&security=tls&sni=mama542.baklajann.ru&alpn=h3%2Ch2%2Chttp%2F1.1&path=%2F&host=mama542.baklajann.ru&mode=auto&fp=firefox##🇵🇱
+DROP duplicate :: vless://f74514f6-6e00-4952-8e31-b6a619f1900f@178.170.177.238:443?type=xhttp&security=tls&sni=mama542.baklajann.ru&alpn=h3%2Ch2%2Chttp%2F1.1&path=%2F&host=mama542.baklajann.ru&mode=auto&fp=qq##🇵🇱
+DROP duplicate :: vless://f74514f6-6e00-4952-8e31-b6a619f1900f@178.170.177.238:443?type=xhttp&security=tls&sni=mama542.baklajann.ru&alpn=h3%2Ch2%2Chttp%2F1.1&path=%2F&host=mama542.baklajann.ru&mode=auto&fp=safari##🇵🇱
+DROP duplicate :: vless://f74514f6-6e00-4952-8e31-b6a619f1900f@178.170.177.61:443?type=xhttp&security=tls&encryption=none&sni=51.baklajann.ru&alpn=h3%2Ch2%2Chttp%2F1.1&path=%2F&host=51.baklajann.ru&mode=auto&extra=%7B%22mode%22%3A&fp=edge##🇵🇱
+DROP duplicate :: vless://f74514f6-6e00-4952-8e31-b6a619f1900f@178.170.177.61:443?type=xhttp&security=tls&encryption=none&sni=51.baklajann.ru&alpn=h3%2Ch2%2Chttp%2F1.1&path=%2F&host=51.baklajann.ru&mode=auto&extra=%7B%22mode%22%3A&fp=ios##🇵🇱
+DROP duplicate :: vless://f74514f6-6e00-4952-8e31-b6a619f1900f@178.170.177.61:443?type=xhttp&security=tls&encryption=none&sni=51.baklajann.ru&alpn=h3%2Ch2%2Chttp%2F1.1&path=%2F&host=51.baklajann.ru&mode=auto&extra=%7B%22mode%22%3A&fp=qq##🇵🇱
+DROP duplicate :: vless://f74514f6-6e00-4952-8e31-b6a619f1900f@178.170.177.61:443?type=xhttp&security=tls&encryption=none&sni=51.baklajann.ru&alpn=h3%2Ch2%2Chttp%2F1.1&path=%2F&host=51.baklajann.ru&mode=auto&extra=%7B%22mode%22%3A&fp=chrome##🇵🇱
+DROP duplicate :: vless://8ace3c13-a135-4857-bf6a-433a41e8aa28@hub.victoriamet.net:443?encryption=none&type=ws&security=tls&sni=hub.victoriamet.net&alpn=http%2F1.1&path=%2Fgateway%2Fv1%2Fws%2Fc37b17e00136d3316b8adfe838f130ac&fp=chrome##🇳🇱
+DROP duplicate :: vless://8ace3c13-a135-4857-bf6a-433a41e8aa28@hub.victoriamet.net:443?encryption=none&type=ws&security=tls&sni=hub.victoriamet.net&alpn=http%2F1.1&path=%2Fgateway%2Fv1%2Fws%2Fc37b17e00136d3316b8adfe838f130ac&fp=edge##🇳🇱
+DROP duplicate :: vless://8ace3c13-a135-4857-bf6a-433a41e8aa28@hub.victoriamet.net:443?encryption=none&type=ws&security=tls&sni=hub.victoriamet.net&alpn=http%2F1.1&path=%2Fgateway%2Fv1%2Fws%2Fc37b17e00136d3316b8adfe838f130ac&fp=firefox##🇳🇱
+DROP duplicate :: vless://8ace3c13-a135-4857-bf6a-433a41e8aa28@hub.victoriamet.net:443?encryption=none&type=ws&security=tls&sni=hub.victoriamet.net&alpn=http%2F1.1&path=%2Fgateway%2Fv1%2Fws%2Fc37b17e00136d3316b8adfe838f130ac&fp=safari##🇳🇱
+DROP duplicate :: vless://c3696d6e-a57c-4cee-9ce8-0f1bfa5d223e@185.229.9.177:49094?security=reality&encryption=none&pbk=Td6o-BHBTNeIugm0r2RjtHgYFkhbRoInB1VxEQtOjyg&host=%2F%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=cdn102.lowriderclub.fans&sid=c95f&fp=chrome##🇳🇱
+DROP duplicate :: vless://c3696d6e-a57c-4cee-9ce8-0f1bfa5d223e@185.229.9.177:49094?security=reality&encryption=none&pbk=Td6o-BHBTNeIugm0r2RjtHgYFkhbRoInB1VxEQtOjyg&host=%2F%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=cdn102.lowriderclub.fans&sid=c95f&fp=edge##🇳🇱
+DROP duplicate :: vless://c3696d6e-a57c-4cee-9ce8-0f1bfa5d223e@185.229.9.177:49094?security=reality&encryption=none&pbk=Td6o-BHBTNeIugm0r2RjtHgYFkhbRoInB1VxEQtOjyg&host=%2F%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=cdn102.lowriderclub.fans&sid=c95f&fp=firefox##🇳🇱
+DROP duplicate :: vless://c3696d6e-a57c-4cee-9ce8-0f1bfa5d223e@185.229.9.177:49094?security=reality&encryption=none&pbk=Td6o-BHBTNeIugm0r2RjtHgYFkhbRoInB1VxEQtOjyg&host=%2F%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=cdn102.lowriderclub.fans&sid=c95f&fp=qq##🇳🇱
+DROP duplicate :: vless://c3696d6e-a57c-4cee-9ce8-0f1bfa5d223e@185.229.9.177:49094?security=reality&encryption=none&pbk=Td6o-BHBTNeIugm0r2RjtHgYFkhbRoInB1VxEQtOjyg&host=TELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=cdn102.lowriderclub.fans&sid=c95f&fp=chrome##🇳🇱
+DROP duplicate :: vless://c3696d6e-a57c-4cee-9ce8-0f1bfa5d223e@185.229.9.177:49094?security=reality&encryption=none&pbk=Td6o-BHBTNeIugm0r2RjtHgYFkhbRoInB1VxEQtOjyg&host=TELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=cdn102.lowriderclub.fans&sid=c95f&fp=firefox##🇳🇱
+DROP duplicate :: vless://c3696d6e-a57c-4cee-9ce8-0f1bfa5d223e@185.229.9.177:49094?security=reality&encryption=none&pbk=Td6o-BHBTNeIugm0r2RjtHgYFkhbRoInB1VxEQtOjyg&host=TELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=cdn102.lowriderclub.fans&sid=c95f&fp=qq##🇳🇱
+DROP duplicate :: vless://c3696d6e-a57c-4cee-9ce8-0f1bfa5d223e@185.229.9.177:49094?security=reality&encryption=none&pbk=Td6o-BHBTNeIugm0r2RjtHgYFkhbRoInB1VxEQtOjyg&host=TELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=cdn102.lowriderclub.fans&sid=c95f&fp=safari##🇳🇱
 DROP duplicate :: vless://6bdb99f8-ff57-48de-bc83-f81339e95337@95.129.236.149:443?path=%2Fgateway%2Fv1%2Fws%2Fed538a1fa54bd54fb14352a847675357&security=tls&encryption=none&insecure=0&host=d.nehtar.ru&type=ws&allowInsecure=0&sni=d.nehtar.ru&fp=chrome##🇳🇱
 DROP duplicate :: vless://6bdb99f8-ff57-48de-bc83-f81339e95337@95.129.236.149:443?path=%2Fgateway%2Fv1%2Fws%2Fed538a1fa54bd54fb14352a847675357&security=tls&encryption=none&insecure=0&host=d.nehtar.ru&type=ws&allowInsecure=0&sni=d.nehtar.ru&fp=edge##🇳🇱
 DROP duplicate :: vless://6bdb99f8-ff57-48de-bc83-f81339e95337@95.129.236.149:443?path=%2Fgateway%2Fv1%2Fws%2Fed538a1fa54bd54fb14352a847675357&security=tls&encryption=none&insecure=0&host=d.nehtar.ru&type=ws&allowInsecure=0&sni=d.nehtar.ru&fp=firefox##🇳🇱
 DROP duplicate :: vless://6bdb99f8-ff57-48de-bc83-f81339e95337@95.129.236.149:443?path=%2Fgateway%2Fv1%2Fws%2Fed538a1fa54bd54fb14352a847675357&security=tls&encryption=none&insecure=0&host=d.nehtar.ru&type=ws&allowInsecure=0&sni=d.nehtar.ru&fp=ios##🇳🇱
 DROP duplicate :: vless://6bdb99f8-ff57-48de-bc83-f81339e95337@95.129.236.149:443?path=%2Fgateway%2Fv1%2Fws%2Fed538a1fa54bd54fb14352a847675357&security=tls&encryption=none&insecure=0&host=d.nehtar.ru&type=ws&allowInsecure=0&sni=d.nehtar.ru&fp=qq##🇳🇱
 DROP duplicate :: vless://6bdb99f8-ff57-48de-bc83-f81339e95337@95.129.236.149:443?path=%2Fgateway%2Fv1%2Fws%2Fed538a1fa54bd54fb14352a847675357&security=tls&encryption=none&insecure=0&host=d.nehtar.ru&type=ws&allowInsecure=0&sni=d.nehtar.ru&fp=safari##🇳🇱
-DROP duplicate :: vless://6dc6df7c-6c06-43df-aa11-ec3e9750ac8b@harbor39.gazette.help:443?alpn=http%2F1.1&encryption=none&path=%2Fapi%2Fharbor%2Fv39-gb&security=tls&sni=harbor39.gazette.help&type=ws&fp=android##🇬🇧
-DROP duplicate :: vless://6dc6df7c-6c06-43df-aa11-ec3e9750ac8b@harbor39.gazette.help:443?alpn=http%2F1.1&encryption=none&path=%2Fapi%2Fharbor%2Fv39-gb&security=tls&sni=harbor39.gazette.help&type=ws&fp=edge##🇬🇧
-DROP duplicate :: vless://6dc6df7c-6c06-43df-aa11-ec3e9750ac8b@harbor39.gazette.help:443?alpn=http%2F1.1&encryption=none&path=%2Fapi%2Fharbor%2Fv39-gb&security=tls&sni=harbor39.gazette.help&type=ws&fp=firefox##🇬🇧
-DROP duplicate :: vless://3e58f3a5-aac5-44a9-8187-ef13de47d5e7@cedar74.washing.help:443?type=ws&security=tls&encryption=none&sni=cedar74.washing.help&alpn=http%2F1.1&path=%2Fapi%2Fwash%2Fv74-gb&fp=firefox##🇬🇧
-DROP duplicate :: vless://3e58f3a5-aac5-44a9-8187-ef13de47d5e7@cedar74.washing.help:443?type=ws&security=tls&encryption=none&sni=cedar74.washing.help&alpn=http%2F1.1&path=%2Fapi%2Fwash%2Fv74-gb&fp=ios##🇬🇧
-DROP duplicate :: vless://3e58f3a5-aac5-44a9-8187-ef13de47d5e7@cedar74.washing.help:443?type=ws&security=tls&encryption=none&sni=cedar74.washing.help&alpn=http%2F1.1&path=%2Fapi%2Fwash%2Fv74-gb&fp=qq##🇬🇧
-DROP duplicate :: vless://3e58f3a5-aac5-44a9-8187-ef13de47d5e7@cedar74.washing.help:443?type=ws&security=tls&encryption=none&sni=cedar74.washing.help&alpn=http%2F1.1&path=%2Fapi%2Fwash%2Fv74-gb&fp=safari##🇬🇧
-DROP duplicate :: vless://53a44f0c-a480-4042-802c-92e796ed77c9@45.133.149.212:25323?flow=xtls-rprx-vision&security=reality&sni=cdn-usa.peregrine-sub.net&pbk=MV2M8Vs3Gkznnm9OZXaPzkqU04IgY6j-a6bJBTy6Hl4&sid=9b4f3c3936a17085&fp=firefox##🇺🇸
-DROP duplicate :: vless://53a44f0c-a480-4042-802c-92e796ed77c9@45.133.149.212:25323?flow=xtls-rprx-vision&security=reality&sni=cdn-usa.peregrine-sub.net&pbk=MV2M8Vs3Gkznnm9OZXaPzkqU04IgY6j-a6bJBTy6Hl4&sid=9b4f3c3936a17085&fp=safari##🇺🇸
-DROP duplicate :: vless://53a44f0c-a480-4042-802c-92e796ed77c9@cdn-usa.peregrine-sub.net:25323?encryption=none&flow=xtls-rprx-vision&pbk=MV2M8Vs3Gkznnm9OZXaPzkqU04IgY6j-a6bJBTy6Hl4&security=reality&sid=9b4f3c3936a17085&sni=cdn-usa.peregrine-sub.net&type=tcp&fp=chrome##🇺🇸
-DROP duplicate :: vless://53a44f0c-a480-4042-802c-92e796ed77c9@cdn-usa.peregrine-sub.net:25323?encryption=none&flow=xtls-rprx-vision&pbk=MV2M8Vs3Gkznnm9OZXaPzkqU04IgY6j-a6bJBTy6Hl4&security=reality&sid=9b4f3c3936a17085&sni=cdn-usa.peregrine-sub.net&type=tcp&fp=edge##🇺🇸
-DROP duplicate :: vless://53a44f0c-a480-4042-802c-92e796ed77c9@cdn-usa.peregrine-sub.net:25323?encryption=none&flow=xtls-rprx-vision&pbk=MV2M8Vs3Gkznnm9OZXaPzkqU04IgY6j-a6bJBTy6Hl4&security=reality&sid=9b4f3c3936a17085&sni=cdn-usa.peregrine-sub.net&type=tcp&fp=firefox##🇺🇸
-DROP duplicate :: vless://53a44f0c-a480-4042-802c-92e796ed77c9@45.133.149.212:25323?flow=xtls-rprx-vision&security=reality&sni=cdn-usa.peregrine-sub.net&pbk=MV2M8Vs3Gkznnm9OZXaPzkqU04IgY6j-a6bJBTy6Hl4&sid=9b4f3c3936a17085&fp=ios##🇺🇸
-DROP duplicate :: vless://3e58f3a5-aac5-44a9-8187-ef13de47d5e7@folio198.illustrates.help:443?alpn=http%2F1.1&encryption=none&path=%2Fapi%2Feditions%2Ff198-de&security=tls&sni=folio198.illustrates.help&type=ws&fp=android##🇺🇸
-DROP duplicate :: vless://3e58f3a5-aac5-44a9-8187-ef13de47d5e7@folio198.illustrates.help:443?alpn=http%2F1.1&encryption=none&path=%2Fapi%2Feditions%2Ff198-de&security=tls&sni=folio198.illustrates.help&type=ws&fp=chrome##🇺🇸
-DROP duplicate :: vless://3e58f3a5-aac5-44a9-8187-ef13de47d5e7@folio198.illustrates.help:443?alpn=http%2F1.1&encryption=none&path=%2Fapi%2Feditions%2Ff198-de&security=tls&sni=folio198.illustrates.help&type=ws&fp=edge##🇺🇸
-DROP duplicate :: vless://3e58f3a5-aac5-44a9-8187-ef13de47d5e7@folio198.illustrates.help:443?alpn=http%2F1.1&encryption=none&path=%2Fapi%2Feditions%2Ff198-de&security=tls&sni=folio198.illustrates.help&type=ws&fp=firefox##🇺🇸
-DROP duplicate :: vless://3e58f3a5-aac5-44a9-8187-ef13de47d5e7@folio198.illustrates.help:443?alpn=http%2F1.1&encryption=none&path=%2Fapi%2Feditions%2Ff198-de&security=tls&sni=folio198.illustrates.help&type=ws&fp=qq##🇺🇸
-DROP duplicate :: vless://3e58f3a5-aac5-44a9-8187-ef13de47d5e7@folio198.illustrates.help:443?alpn=http%2F1.1&encryption=none&path=%2Fapi%2Feditions%2Ff198-de&security=tls&sni=folio198.illustrates.help&type=ws&fp=safari##🇺🇸
-DROP duplicate :: vless://3e58f3a5-aac5-44a9-8187-ef13de47d5e7@ledger79.illustrates.help:443?alpn=http%2F1.1&encryption=none&path=%2Fapi%2Fledger%2Fv79-de&security=tls&sni=ledger79.illustrates.help&type=ws&fp=android##🇺🇸
-DROP duplicate :: vless://3e58f3a5-aac5-44a9-8187-ef13de47d5e7@ledger79.illustrates.help:443?alpn=http%2F1.1&encryption=none&path=%2Fapi%2Fledger%2Fv79-de&security=tls&sni=ledger79.illustrates.help&type=ws&fp=edge##🇺🇸
-DROP duplicate :: vless://3e58f3a5-aac5-44a9-8187-ef13de47d5e7@ledger79.illustrates.help:443?alpn=http%2F1.1&encryption=none&path=%2Fapi%2Fledger%2Fv79-de&security=tls&sni=ledger79.illustrates.help&type=ws&fp=ios##🇺🇸
-DROP duplicate :: vless://3e58f3a5-aac5-44a9-8187-ef13de47d5e7@ledger79.illustrates.help:443?alpn=http%2F1.1&encryption=none&path=%2Fapi%2Fledger%2Fv79-de&security=tls&sni=ledger79.illustrates.help&type=ws&fp=qq##🇺🇸
-DROP duplicate :: vless://3e58f3a5-aac5-44a9-8187-ef13de47d5e7@ledger79.illustrates.help:443?alpn=http%2F1.1&encryption=none&path=%2Fapi%2Fledger%2Fv79-de&security=tls&sni=ledger79.illustrates.help&type=ws&fp=safari##🇺🇸
-DROP duplicate :: vless://3e58f3a5-aac5-44a9-8187-ef13de47d5e7@notes128.gazette.help:443?alpn=http%2F1.1&encryption=none&path=%2Fapi%2Fnotes%2Fv128-de&security=tls&sni=notes128.gazette.help&type=ws&fp=chrome##🇺🇸
-DROP duplicate :: vless://3e58f3a5-aac5-44a9-8187-ef13de47d5e7@notes128.gazette.help:443?alpn=http%2F1.1&encryption=none&path=%2Fapi%2Fnotes%2Fv128-de&security=tls&sni=notes128.gazette.help&type=ws&fp=firefox##🇺🇸
-DROP duplicate :: vless://3e58f3a5-aac5-44a9-8187-ef13de47d5e7@notes128.gazette.help:443?alpn=http%2F1.1&encryption=none&path=%2Fapi%2Fnotes%2Fv128-de&security=tls&sni=notes128.gazette.help&type=ws&fp=ios##🇺🇸
-DROP duplicate :: vless://3e58f3a5-aac5-44a9-8187-ef13de47d5e7@ledger79.illustrates.help:443?alpn=http%2F1.1&encryption=none&path=%2Fapi%2Fledger%2Fv79-de&security=tls&sni=ledger79.illustrates.help&type=ws&fp=firefox##🇺🇸
-DROP duplicate :: vless://3e58f3a5-aac5-44a9-8187-ef13de47d5e7@notes128.gazette.help:443?alpn=http%2F1.1&encryption=none&path=%2Fapi%2Fnotes%2Fv128-de&security=tls&sni=notes128.gazette.help&type=ws&fp=edge##🇺🇸
-DROP duplicate :: hysteria2://e5100f88-397d-438e-9416-6aff457ff754@178.249.68.114:443?sni=node2.transvideoshub.com##🇳🇱
-DROP duplicate :: hysteria2://e5100f88-397d-438e-9416-6aff457ff754@178.249.68.114:443?sni=node2.transvideoshub.com&alpn=h3##🇳🇱
-DROP duplicate :: hysteria2://e5100f88-397d-438e-9416-6aff457ff754@node2.transvideoshub.com:443?alpn=h3&sni=node2.transvideoshub.com##🇳🇱
-DROP duplicate :: hysteria2://e5100f88-397d-438e-9416-6aff457ff754@node2.transvideoshub.com:443?sni=node2.transvideoshub.com##🇳🇱
+DROP duplicate :: vless://d2bba20d-f308-41e4-b808-72ec76a8d7cb@sub-edge-17-1g.whitenw.net:10457?flow=xtls-rprx-vision&type=raw&security=reality&sni=ads.x5.ru&pbk=MAQju7q8wIeEznBQoDXP9l4SpuAkEs8CGDKaNNpKlHI&sid=4326&fp=chrome##🇳🇱
+DROP duplicate :: vless://d2bba20d-f308-41e4-b808-72ec76a8d7cb@sub-edge-17-1g.whitenw.net:10457?flow=xtls-rprx-vision&type=raw&security=reality&sni=ads.x5.ru&pbk=MAQju7q8wIeEznBQoDXP9l4SpuAkEs8CGDKaNNpKlHI&sid=4326&fp=android##🇳🇱
+DROP duplicate :: vless://d2bba20d-f308-41e4-b808-72ec76a8d7cb@sub-edge-17-1g.whitenw.net:10457?flow=xtls-rprx-vision&type=raw&security=reality&sni=ads.x5.ru&pbk=MAQju7q8wIeEznBQoDXP9l4SpuAkEs8CGDKaNNpKlHI&sid=4326&fp=qq##🇳🇱
+DROP duplicate :: vless://d2bba20d-f308-41e4-b808-72ec76a8d7cb@sub-edge-17-1g.whitenw.net:10457?flow=xtls-rprx-vision&type=raw&security=reality&sni=ads.x5.ru&pbk=MAQju7q8wIeEznBQoDXP9l4SpuAkEs8CGDKaNNpKlHI&sid=4326&fp=safari##🇳🇱
+DROP duplicate :: vless://fe46a700-2331-4940-9b05-21c9d5ae87b1@90.156.218.126:18563?flow=xtls-rprx-vision&pbk=aFbCyrLOre-V3ORpBjqenGfDt62Ng_i1sSq-DmZHVgc&security=reality&sid=89e0494514ec&sni=www.oracle.com&fp=ios##🇹🇷
+DROP duplicate :: vless://fe46a700-2331-4940-9b05-21c9d5ae87b1@90.156.218.126:18563?flow=xtls-rprx-vision&pbk=aFbCyrLOre-V3ORpBjqenGfDt62Ng_i1sSq-DmZHVgc&security=reality&sid=89e0494514ec&sni=www.oracle.com&fp=chrome##🇹🇷
+DROP duplicate :: vless://fe46a700-2331-4940-9b05-21c9d5ae87b1@90.156.218.126:18563?flow=xtls-rprx-vision&pbk=aFbCyrLOre-V3ORpBjqenGfDt62Ng_i1sSq-DmZHVgc&security=reality&sid=89e0494514ec&sni=www.oracle.com&fp=edge##🇹🇷
+DROP duplicate :: vless://fe46a700-2331-4940-9b05-21c9d5ae87b1@90.156.218.126:18563?flow=xtls-rprx-vision&pbk=aFbCyrLOre-V3ORpBjqenGfDt62Ng_i1sSq-DmZHVgc&security=reality&sid=89e0494514ec&sni=www.oracle.com&fp=safari##🇹🇷
+DROP duplicate :: vless://efae042e-2720-48e0-834c-10248806ab2b@31.131.251.138:8444?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=rurus.tuchkaspace.top&pbk=7SxI2QPVC608T9WkC1MkaSBUhHi4BSZkyxk20HHx_FA&sid=94a67ce1ea6fec8e&fp=android##🌐
+DROP duplicate :: vless://efae042e-2720-48e0-834c-10248806ab2b@31.131.251.138:8444?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=rurus.tuchkaspace.top&pbk=7SxI2QPVC608T9WkC1MkaSBUhHi4BSZkyxk20HHx_FA&sid=94a67ce1ea6fec8e&fp=chrome##🌐
+DROP duplicate :: vless://efae042e-2720-48e0-834c-10248806ab2b@31.131.251.138:8444?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=rurus.tuchkaspace.top&pbk=7SxI2QPVC608T9WkC1MkaSBUhHi4BSZkyxk20HHx_FA&sid=94a67ce1ea6fec8e&fp=ios##🌐
+DROP duplicate :: vless://d86e6fda-e519-46ab-98eb-9ff9a9da5984@95.129.234.108:8443?security=tls&serviceName=01ef4cdceb3b3439&sni=rowan-quay.cdn.cachefleet.com&type=grpc&fp=android##🌐
+DROP duplicate :: vless://d86e6fda-e519-46ab-98eb-9ff9a9da5984@95.129.234.108:8443?security=tls&serviceName=01ef4cdceb3b3439&sni=rowan-quay.cdn.cachefleet.com&type=grpc&fp=ios##🌐
+DROP duplicate :: vless://d86e6fda-e519-46ab-98eb-9ff9a9da5984@95.129.234.108:8443?security=tls&serviceName=01ef4cdceb3b3439&sni=rowan-quay.cdn.cachefleet.com&type=grpc&fp=qq##🌐
+DROP duplicate :: vless://d86e6fda-e519-46ab-98eb-9ff9a9da5984@95.129.234.108:8443?security=tls&serviceName=01ef4cdceb3b3439&sni=rowan-quay.cdn.cachefleet.com&type=grpc&fp=safari##🌐
+DROP duplicate :: vless://efae042e-2720-48e0-834c-10248806ab2b@31.131.251.138:8444?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=rurus.tuchkaspace.top&pbk=7SxI2QPVC608T9WkC1MkaSBUhHi4BSZkyxk20HHx_FA&sid=94a67ce1ea6fec8e&fp=firefox##🌐
+DROP duplicate :: hysteria2://fe46a700-2331-4940-9b05-21c9d5ae87b1@84.23.52.120:443?sni=nl.chick-chirik.com##🇪🇪
 DROP unsupported/blocked :: https://pozor.bond/sub/hocyo2cp32gb
 DROP unsupported/blocked :: https://pozor.bond/sub/hocyo2cp32gb
 DROP unsupported/blocked :: #profile-title:🍏 CID VPN 🍏
@@ -420,270 +401,262 @@ DROP unsupported/blocked :: #profile-update-interval:1
 DROP unsupported/blocked :: #support-url:https://t.me/CID_VPN_HELP_bot
 DROP unsupported/blocked :: #profile-web-page-url:https://t.me/CID_VPN
 DROP unsupported/blocked :: #subscription-userinfo: upload=0; download=0; total=0; expire=0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@185.215.132.18:19999#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@47.74.17.125:5555#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.99:19999#Notorgames_0
-DROP unsupported/blocked :: ss://2022-blake3-aes-256-gcm:sUR6Ny8Y6PSvHhl%2FDUxconwxg6VZyFdsdfaVCvEatJo%3D%3A7bTEhHgpErKiRjE1ega%2BH6pcpJsNLFB0CjQseujAHrA%3D@129.150.59.74:14384#Notorgames_0
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.184:8080#Notorgames_0
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@82.38.31.162:443#Notorgames_0
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpYZDRHOXhuN0FnVDg4bXNDWUM5TVpmYXZNVXFkM2RXRk5BdnN3aTZLZmFEOVljZXhwdE1iUG40Y1NFQ0VNekRndkFNb21BV0pIeXdlcUplcjk5c3NNVllHSDZUSzhrNGM=@216.172.144.199:40643#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WTZSOXBBdHZ4eHptR0M=@213.202.208.199:5000#Notorgames_0
-DROP unsupported/blocked :: ss://cmM0LW1kNToxNGZGUHJiZXpFM0hEWnpzTU9yNg==@107.155.57.11:8080#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.36:19999#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@38.109.228.110:19999#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.14.94:5555#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.17.189:5555#Notorgames_0
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@82.38.31.156:8080#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.211.128.146:5555#Notorgames_0
-DROP unsupported/blocked :: ss://cmM0LW1kNToxNGZGUHJiZXpFM0hEWnpzTU9yNg==@146.70.20.147:8080#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@47.74.24.29:5555#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.211.174.191:5555#Notorgames_0
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.206:8080#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@38.121.43.231:19999#Notorgames_0
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@82.38.31.62:8080#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@172.111.38.72:19999#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.9.41:5555#Notorgames_0
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@82.38.31.48:8080#Notorgames_0
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.195:8080#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.4.146:5555#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@47.74.40.243:5555#Notorgames_0
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@82.38.31.61:8080#Notorgames_0
-DROP unsupported/blocked :: ss://cmM0LW1kNToxNGZGUHJiZXpFM0hEWnpzTU9yNg==@98.98.79.198:8080#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@38.114.120.221:19999#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@67.220.73.178:19999#Notorgames_0
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.211:8080#Notorgames_0
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpTV0JKMmVPQ3JMSmtBQUE=@136.176.66.193:443#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1jZmI6QndjQVVaazhoVUZBa0RHTg==@5.188.181.201:9031#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@38.22.17.129:19999#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@47.74.18.249:5555#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.7.48:5555#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@193.151.160.9:19999#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@38.107.226.140:19999#Notorgames_0
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpTV0JKMmVPQ3JMSmtBQUE=@leviko-de8881.shopingggg.ir:443#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@38.22.17.219:19999#Notorgames_0
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpRQ1hEeHVEbFRUTUQ3anRnSFVqSW9q@193.29.139.168:8080#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@23.166.88.189:19999#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@47.91.29.60:5555#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@leviko-ch4663.shopingggg.ir:19999#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@38.91.107.188:19999#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206RGRKcWpHQVE4UVp6Z1NPbjRyVS9LRzN6c05tK1NWckRFM3dNV3hWbEh0OD0=@47.242.116.137:10612#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206a0RXdlhZWm9UQmNHa0M0@15.204.233.41:8882#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@leviko-it0888.shopingggg.ir:19999#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@172.99.189.142:19999#Notorgames_0
+DROP unsupported/blocked :: ss://2022-blake3-chacha20-poly1305:0F8GhH%2FjD27Oi%2BfaV0xw4cNcv7VVSaXr5ZWdUxEePhE%3D@34.245.102.218:443#Notorgames_0
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpOY0FYYzBVWkk2eVFKRTFwOFFtT3Y4@57.129.113.16:8388#Notorgames_0
+DROP unsupported/blocked :: ss://2022-blake3-chacha20-poly1305:Cg2Dw4OhdBZhqbeO9ZTA3g%2FGk%2FAvsrYZGhAJeGnQIx4%3D@18.130.13.61:443#Notorgames_0
+DROP unsupported/blocked :: ss://2022-blake3-chacha20-poly1305:%2BSwuws7mvR4pbA6jXQMD2jNPg0A9xX%2FOzu%2BaHYTMdvg%3D@13.38.77.84:443#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206a0RXdlhZWm9UQmNHa0M0@51.222.136.236:8882#Notorgames_0
+DROP unsupported/blocked :: ss://2022-blake3-chacha20-poly1305:0F8GhH%2FjD27Oi%2BfaV0xw4cNcv7VVSaXr5ZWdUxEePhE%3D@34.241.13.130:443#Notorgames_0
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp3b0hzTkQ4Z1Jub25va3lydzlHME5qZk92bWQ1SVdwc0VaWldLZkhZMmpN@38.207.142.92:3443#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@185.230.230.18:19999#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.7.248:5555#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@38.22.17.139:19999#Notorgames_0
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpEWlJ5NFEzUUgwalVHZktGbDJqRENa@138.197.89.234:28960#Notorgames_0
 DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206cEtFVzhKUEJ5VFZUTHRN@15.204.247.206:4444#Notorgames_0
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.204:8080#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@47.74.9.21:5555#Notorgames_0
-DROP unsupported/blocked :: ss://2022-blake3-chacha20-poly1305:8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y%3D@47.254.149.88:443#Notorgames_0
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.212:8080#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.72:19999#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1jZmI6cDl6NUJWQURIMllGczNNTg==@5.188.181.201:9040#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.54:19999#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.209.253.213:5555#Notorgames_0
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpXU3lMNFhUd05zZHY=@108.181.121.178:443#Notorgames_0
-DROP duplicate :: trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@208.69.78.19:443?security=tls&sni=www.yourultimateprofessionalcareerhub.com&fp=&type=tcp##Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@47.91.16.50:5555#Notorgames_0
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.191:8080#Notorgames_0
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.201:8080#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.3.160:5555#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.63:19999#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.209.236.164:5555#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1jZmI6VHlOa0dtcDloczZlR3BESw==@91.201.65.122:9092#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@149.88.106.74:19999#Notorgames_0
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo2eXpjR3hMYWx4MFQ=@108.181.88.2:443#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1jZmI6NFIzaFVmWjJGSGhEbU5jUA==@213.183.63.60:9061#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206UmV4bkJnVTdFVjVBRHhH@172.105.39.124:7002#Notorgames_0
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.185:8080#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1jZmI6R2VyZWdldFI4Y3ZRSHpZcg==@5.188.181.201:9030#Notorgames_0
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.179:8080#Notorgames_0
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.200:8080#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.3.83:5555#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.211.132.94:5555#Notorgames_0
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.181:8080#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@149.88.106.73:19999#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.36:19999#Notorgames_0
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@178.83.185.156:8080#Notorgames_0
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.206:8080#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M=@173.244.56.6:443#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1jZmI6VWtYUnNYdlI2YnVETUcyWQ==@5.188.181.201:9001#Notorgames_0
-DROP unsupported/blocked :: ss://cmM0LW1kNToxNGZGUHJiZXpFM0hEWnpzTU9yNg==@138.197.141.58:8080#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.209.245.25:5555#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.17.86:6666#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.45:19999#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.27:19999#Notorgames_0
-DROP unsupported/blocked :: ss://2022-blake3-chacha20-poly1305:8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y%3D@47.245.173.25:443#Notorgames_0
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpUeVdJeTZwYWlGVVg=@38.99.82.34:443#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@38.91.107.57:19999#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.6.223:5555#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@38.121.43.18:19999#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.0.168:5555#Notorgames_0
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.220:8080#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.16.98:5555#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.9.190:5555#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1jZmI6UGVIU0htNVNxRWpCdUVYRQ==@91.201.65.122:9065#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@149.88.107.74:19999#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.209.236.2:5555#Notorgames_0
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.193:8080#Notorgames_0
-DROP unsupported/blocked :: ss://cmM0LW1kNToxNGZGUHJiZXpFM0hEWnpzTU9yNg==@23.251.121.242:8080#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@149.40.57.133:19999#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.8.176:5555#Notorgames_0
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.194:8080#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.209.197.190:5555#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206UmV4bkJnVTdFVjVBRHhH@172.105.39.124:7002#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@151.241.19.29:19999#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1jZmI6VmNGdXlYdk5EMnlRV1NGWQ==@213.183.63.60:9054#Notorgames_0
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.190:8080#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@172.111.36.123:19999#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.45:19999#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@47.245.40.193:5555#Notorgames_0
-DROP unsupported/blocked :: ss://cmM0LW1kNToxNGZGUHJiZXpFM0hEWnpzTU9yNg==@107.155.57.51:8080#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1jZmI6MktVYUUyYThOV1R2dUNaMw==@213.183.63.60:9066#Notorgames_0
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@82.38.31.35:8080#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.9.154:5555#Notorgames_0
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpBZGF3ZmZGTUh5bWxhc1JiMFZPUDNIRmY3c1RHNXNKeA==@152.53.1.57:8388#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206Y2RCSURWNDJEQ3duZklO@51.79.64.198:8119#Notorgames_0
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.205:8080#Notorgames_0
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@82.38.31.46:8080#Notorgames_0
-DROP unsupported/blocked :: ss://cmM0LW1kNToxNGZGUHJiZXpFM0hEWnpzTU9yNg==@169.150.210.233:8080#Notorgames_0
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.192:8080#Notorgames_0
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@193.29.139.235:443#Notorgames_0
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.198:8080#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1jZmI6U241QjdqVHFyNzZhQ0pUOA==@91.201.65.122:9097#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206aXR6dnBuQDMyMQ==@40.160.86.43:8388#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1jZmI6Y3A4cFJTVUF5TGhUZlZXSA==@213.183.63.60:9064#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@82.110.60.9:19999#Notorgames_0
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.213:8080#Notorgames_0
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.200:8080#Notorgames_0
-DROP duplicate :: trojan://f0eb8c92ce8946aaba856569cff1a16b@216.106.186.33:443?security=tls&sni=resources.findlocaljobnetworkandbuildcommunityconnections.com&fp=&type=tcp##Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@47.245.42.226:5555#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206UmV4bkJnVTdFVjVBRHhH@213.202.208.199:7001#Notorgames_0
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.210:8080#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.209.222.150:5555#Notorgames_0
 DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@47.245.54.15:5555#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.211.131.30:5555#Notorgames_0
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.215:8080#Notorgames_0
-DROP duplicate :: trojan://dba20dcb635e430fa4d3bfc303a149d2@216.106.186.32:443?security=tls&sni=blog.findlocaljobnetworkandbuildcommunityconnections.com&fp=&type=tcp##Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@47.74.49.154:5555#Notorgames_0
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.182:8080#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.9.142:5555#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.18:19999#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206aXR6dnBuQDMyMQ==@135.148.42.13:8388#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@47.245.42.226:5555#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@38.121.43.231:19999#Notorgames_0
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTplRGZON1NPRFFjZUlPbUlBYnRKSnRL@198.98.53.130:443#Notorgames_0
+DROP unsupported/blocked :: ss://2022-blake3-chacha20-poly1305:8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y%3D@47.254.149.88:443#Notorgames_0
+DROP unsupported/blocked :: ss://cmM0LW1kNToxNGZGUHJiZXpFM0hEWnpzTU9yNg==@79.110.54.250:8080#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@151.241.19.29:19999#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@23.166.88.127:19999#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@185.164.175.81:19999#Notorgames_0
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.203:8080#Notorgames_0
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpBZGF3ZmZGTUh5bWxhc1JiMFZPUDNIRmY3c1RHNXNKeA==@152.53.1.57:8388#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@38.143.66.146:19999#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.209.249.190:5555#Notorgames_0
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.220:8080#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.209.221.90:5555#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@216.106.178.169:19999#Notorgames_0
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.213:8080#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.17.19:5555#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.14.94:5555#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1jZmI6MTIzNCFAIyQ=@49.254.204.133:1774#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@47.91.18.202:5555#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M=@173.244.56.6:443#Notorgames_0
+DROP unsupported/blocked :: ss://cmM0LW1kNToxNGZGUHJiZXpFM0hEWnpzTU9yNg==@23.251.121.242:8080#Notorgames_0
+DROP unsupported/blocked :: ss://2022-blake3-aes-256-gcm:sUR6Ny8Y6PSvHhl%2FDUxconwxg6VZyFdsdfaVCvEatJo%3D%3A7bTEhHgpErKiRjE1ega%2BH6pcpJsNLFB0CjQseujAHrA%3D@129.150.59.74:14384#Notorgames_0
+DROP unsupported/blocked :: ss://cmM0LW1kNToxNGZGUHJiZXpFM0hEWnpzTU9yNg==@98.98.79.198:8080#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1jZmI6MktVYUUyYThOV1R2dUNaMw==@213.183.63.60:9066#Notorgames_0
+DROP unsupported/blocked :: ss://cmM0LW1kNToxNGZGUHJiZXpFM0hEWnpzTU9yNg==@146.70.61.18:8080#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206aXR6dnBuQDMyMQ==@40.160.86.43:8388#Notorgames_0
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@82.38.31.35:8080#Notorgames_0
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.190:8080#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.18.167:5555#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M=@141.98.101.181:443#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1jZmI6VWtYUnNYdlI2YnVETUcyWQ==@5.188.181.201:9001#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.211.130.59:5555#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1jZmI6R0E5S3plRWd2ZnhOcmdtTQ==@5.188.181.201:9019#Notorgames_0
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.208:8080#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.209.253.213:5555#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.18.170:5555#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@47.74.27.11:5555#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.14.14:5555#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@193.151.163.18:19999#Notorgames_0
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpXU3lMNFhUd05zZHY=@108.181.121.178:443#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.6.223:5555#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@82.110.60.9:19999#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@167.17.64.175:19999#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1jZmI6VHlOa0dtcDloczZlR3BESw==@91.201.65.122:9092#Notorgames_0
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@193.29.139.198:8080#Notorgames_0
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo2ZGFMcVYzQWpVYjM=@108.181.124.226:443#Notorgames_0
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@82.38.31.156:8080#Notorgames_0
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@193.29.139.235:443#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@185.215.132.9:19999#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.45:19999#Notorgames_0
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.212:8080#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.16.98:5555#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.209.245.25:5555#Notorgames_0
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.207:8080#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206a0RXdlhZWm9UQmNHa0M0@15.204.246.108:8881#Notorgames_0
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.201:8080#Notorgames_0
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.218:8080#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@167.17.64.27:19999#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206aXR6dnBuQDMyMQ==@192.99.151.230:8388#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206Y2RCSURWNDJEQ3duZklO@51.79.64.198:8119#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.211.174.60:5555#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@38.91.107.57:19999#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1jZmI6SmRtUks5Z01FcUZnczhuUA==@5.188.181.201:9003#Notorgames_0
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpUMTk5TUNub2daQktpMFFKZGNTZ1Vub0wzVTl3bDd0MQ==@tr.subscriptionservice.ir:2089#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@47.245.40.193:5555#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@47.74.9.21:5555#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.72:19999#Notorgames_0
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo2eXpjR3hMYWx4MFQ=@108.181.88.2:443#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@47.74.40.243:5555#Notorgames_0
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@82.38.31.66:8080#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1jZmI6YUxwUXRmRVplNDQ1UXlIaw==@213.183.63.60:9098#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@149.88.107.74:19999#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.209.199.75:5555#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@79.137.99.183:19999#Notorgames_0
+DROP unsupported/blocked :: ss://cmM0LW1kNToxNGZGUHJiZXpFM0hEWnpzTU9yNg==@146.70.20.147:8080#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.209.236.2:5555#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.6.19:5555#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.99:19999#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@38.91.100.39:19999#Notorgames_0
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.186:8080#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@149.40.57.134:19999#Notorgames_0
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.184:8080#Notorgames_0
+DROP unsupported/blocked :: ss://2022-blake3-chacha20-poly1305:8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y%3D@47.245.173.25:443#Notorgames_0
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.193:8080#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.4.146:5555#Notorgames_0
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpYZDRHOXhuN0FnVDg4bXNDWUM5TVpmYXZNVXFkM2RXRk5BdnN3aTZLZmFEOVljZXhwdE1iUG40Y1NFQ0VNekRndkFNb21BV0pIeXdlcUplcjk5c3NNVllHSDZUSzhrNGM=@216.172.144.199:40643#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M=@141.98.101.182:443#Notorgames_0
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.216:8080#Notorgames_0
 DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@47.74.0.207:5555#Notorgames_0
 DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@185.176.204.18:19999#Notorgames_0
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.185:8080#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.54:19999#Notorgames_0
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.195:8080#Notorgames_0
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.216:8080#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.15.30:5555#Notorgames_0
-DROP unsupported/blocked :: ss://cmM0LW1kNToxNGZGUHJiZXpFM0hEWnpzTU9yNg==@79.110.54.250:8080#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@167.17.64.27:19999#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206Rm9PaUdsa0FBOXlQRUdQ@15.204.246.132:7307#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206M2VPRmVOc3NkZTdQWVlNdg==@84.247.155.196:80#Notorgames_0
-DROP unsupported/blocked :: ss://cmM0LW1kNToxNGZGUHJiZXpFM0hEWnpzTU9yNg==@146.70.61.18:8080#Notorgames_0
-DROP unsupported/blocked :: ss://cmM0LW1kNToxNGZGUHJiZXpFM0hEWnpzTU9yNg==@68.183.235.122:8080#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@167.17.64.175:19999#Notorgames_0
-DROP unsupported/blocked :: ss://cmM0LW1kNToxNGZGUHJiZXpFM0hEWnpzTU9yNg==@138.199.43.159:8080#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1jZmI6MTIzNCFAIyQ=@49.254.204.133:1774#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@198.244.201.129:19999#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.209.249.190:5555#Notorgames_0
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.181:8080#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@47.74.49.154:5555#Notorgames_0
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@82.38.31.46:8080#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206aXR6dnBuQDMyMQ==@192.99.151.230:8388#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.6.19:5555#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@185.176.206.9:19999#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WTZSOXBBdHZ4eHptR0M=@15.204.246.107:8888#Notorgames_0
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@193.29.139.147:8080#Notorgames_0
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@193.29.139.132:8080#Notorgames_0
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.207:8080#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.209.221.90:5555#Notorgames_0
-DROP unsupported/blocked :: ss://2022-blake3-aes-256-gcm:sUR6Ny8Y6PSvHhl%2FDUxconwxg6VZyFdsdfaVCvEatJo%3D%3A7bTEhHgpErKiRjE1ega%2BH6pcpJsNLFB0CjQseujAHrA%3D@129.150.59.74:14384#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@149.40.57.134:19999#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.81:19999#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.8.185:5555#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1jZmI6YTNHRll0MzZTbTgyVnlzOQ==@5.188.181.201:9000#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.18.167:5555#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.9.142:5555#Notorgames_0
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.208:8080#Notorgames_0
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.210:8080#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.45:19999#Notorgames_0
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.215:8080#Notorgames_0
-DROP unsupported/blocked :: ss://cmM0LW1kNToxNGZGUHJiZXpFM0hEWnpzTU9yNg==@98.98.142.161:8080#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@38.91.100.39:19999#Notorgames_0
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.218:8080#Notorgames_0
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.189:8080#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WTZSOXBBdHZ4eHptR0M=@51.222.155.113:5601#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.209.222.150:5555#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@47.74.24.29:5555#Notorgames_0
 DROP unsupported/blocked :: ss://cmM0LW1kNToxNGZGUHJiZXpFM0hEWnpzTU9yNg==@146.70.61.37:8080#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.211.174.60:5555#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.209.198.176:5555#Notorgames_0
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.220:8080#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.10.204:5555#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.90:19999#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.18.170:5555#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M=@141.98.101.181:443#Notorgames_0
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@82.38.31.157:8080#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.63:19999#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M=@141.98.101.179:443#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.9.42:5555#Notorgames_0
-DROP unsupported/blocked :: ss://cmM0LW1kNToxNGZGUHJiZXpFM0hEWnpzTU9yNg==@137.184.174.93:8080#Notorgames_0
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.180:8080#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@47.91.18.202:5555#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1jZmI6OWVlSjJmd25aQTVGeGd6OA==@213.183.63.60:9028#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.209.199.75:5555#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1jZmI6YUxwUXRmRVplNDQ1UXlIaw==@213.183.63.60:9098#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@138.199.55.243:19999#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@45.86.51.18:19999#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@185.164.175.81:19999#Notorgames_0
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@82.38.31.66:8080#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1jZmI6SmRtUks5Z01FcUZnczhuUA==@5.188.181.201:9003#Notorgames_0
-DROP duplicate :: trojan://f0eb8c92ce8946aaba856569cff1a16b@resources.findlocaljobnetworkandbuildcommunityconnections.com:443?security=tls&sni=resources.findlocaljobnetworkandbuildcommunityconnections.com&fp=&type=tcp##Notorgames_0
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo2ZGFMcVYzQWpVYjM=@108.181.124.226:443#Notorgames_0
-DROP unsupported/blocked :: ss://cmM0LW1kNToxNGZGUHJiZXpFM0hEWnpzTU9yNg==@98.98.207.163:8080#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.18:19999#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206Rm9PaUdsa0FBOXlQRUdQ@15.204.246.132:7307#Notorgames_0
-DROP unsupported/blocked :: ss://cmM0LW1kNToxNGZGUHJiZXpFM0hEWnpzTU9yNg==@128.1.186.73:8080#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.36:19999#Notorgames_0
 DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.209.221.183:5555#Notorgames_0
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpQbUNxSzk4V3FoU0M=@134.195.198.163:443#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@23.166.88.127:19999#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.90:19999#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@79.127.184.104:19999#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@23.162.152.22:19999#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@167.88.63.99:19999#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.14.14:5555#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.99:19999#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206cEtFVzhKUEJ5VFZUTHRN@15.204.247.244:443#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206RGdNeXdYS3FvakhYZXVYWThoT0phWUdQRmNqd2VDSUplRDVjZGcvY1VVWT0=@213.176.92.148:40647#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1jZmI6Qk5tQVhYeEFIWXBUUmR6dQ==@5.188.181.201:9020#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@47.74.27.11:5555#Notorgames_0
-DROP duplicate :: vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@76574ct.nl8.h1clayd.click:443?security=reality&sni=76574ct.nl8.h1clayd.click&fp=firefox&pbk=9zW5lTDbs9svY-lzlPp-pq0j2Sr6g031SY0E-3xSHDc&sid=2ca59bdc5121f921&type=tcp&packetEncoding=xudp&encryption=none##Notorgames_0
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTphZHVCOUhHeFFIakEyU0JNUmprSFg2@102.37.156.224:443#Notorgames_0
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.182:8080#Notorgames_0
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.186:8080#Notorgames_0
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.213:8080#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M=@141.98.101.182:443#Notorgames_0
-DROP duplicate :: trojan://qjQdBgnCuhLVLxYKyBrEWHYtWJYtBjpS@checkout.salu.lalibobi.online:443?security=tls&sni=checkout.salu.lalibobi.online&fp=&type=tcp##Notorgames_0
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpUMTk5TUNub2daQktpMFFKZGNTZ1Vub0wzVTl3bDd0MQ==@tr.subscriptionservice.ir:2089#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.211.130.59:5555#Notorgames_0
-DROP unsupported/blocked :: ss://2022-blake3-aes-256-gcm:sUR6Ny8Y6PSvHhl%2FDUxconwxg6VZyFdsdfaVCvEatJo%3D%3A7bTEhHgpErKiRjE1ega%2BH6pcpJsNLFB0CjQseujAHrA%3D@129.150.59.74:14384#Notorgames_0
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTplRGZON1NPRFFjZUlPbUlBYnRKSnRL@198.98.53.130:443#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.8.84:5555#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.90:19999#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@216.106.178.169:19999#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.5.89:5555#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.19.169:5555#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@185.215.132.9:19999#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.15.55:5555#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.17.19:5555#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@79.137.99.183:19999#Notorgames_0
-DROP unsupported/blocked :: ss://cmM0LW1kNToxNGZGUHJiZXpFM0hEWnpzTU9yNg==@79.110.53.169:8080#Notorgames_0
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@178.83.185.156:8080#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.54:19999#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@149.40.57.135:19999#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.9.217:5555#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@38.143.66.146:19999#Notorgames_0
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.200:8080#Notorgames_0
-DROP unsupported/blocked :: ss://cmM0LW1kNToxNGZGUHJiZXpFM0hEWnpzTU9yNg==@107.151.182.197:8080#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206bEdxczk1UWtGSG8yTlY=@15.204.246.111:5498#Notorgames_0
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.214:8080#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@38.121.43.225:19999#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@193.151.163.18:19999#Notorgames_0
 DROP unsupported/blocked :: ss://YWVzLTI1Ni1jZmI6RVhOM1MzZVFwakU3RUp1OA==@5.188.181.201:9027#Notorgames_0
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@193.29.139.198:8080#Notorgames_0
-DROP duplicate :: trojan://pR320Cwdj7mJ9HKc_UVz-VJyuecT4qdh@ee1.nngo.cc:443?security=tls&sni=ee1.nngo.cc&fp=firefox&type=tcp##Notorgames_0
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.203:8080#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206aXR6dnBuQDMyMQ==@135.148.42.13:8388#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@167.88.63.39:19999#Notorgames_0
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.212:8080#Notorgames_0
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.207:8080#Notorgames_0
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.219:8080#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@167.88.63.99:19999#Notorgames_0
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.185:8080#Notorgames_0
+DROP unsupported/blocked :: ss://cmM0LW1kNToxNGZGUHJiZXpFM0hEWnpzTU9yNg==@98.98.207.163:8080#Notorgames_0
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTphZHVCOUhHeFFIakEyU0JNUmprSFg2@102.37.156.224:443#Notorgames_0
+DROP unsupported/blocked :: ss://cmM0LW1kNToxNGZGUHJiZXpFM0hEWnpzTU9yNg==@98.98.142.161:8080#Notorgames_0
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.215:8080#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.9.41:5555#Notorgames_0
+DROP unsupported/blocked :: ss://cmM0LW1kNToxNGZGUHJiZXpFM0hEWnpzTU9yNg==@169.150.210.233:8080#Notorgames_0
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpQbUNxSzk4V3FoU0M=@134.195.198.163:443#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1jZmI6VmNGdXlYdk5EMnlRV1NGWQ==@213.183.63.60:9054#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.8.176:5555#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@47.74.17.125:5555#Notorgames_0
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@178.83.185.156:8080#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@23.162.152.22:19999#Notorgames_0
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@193.29.139.132:8080#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.8.84:5555#Notorgames_0
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@82.38.31.46:8080#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.15.55:5555#Notorgames_0
 DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@66.163.125.120:19999#Notorgames_0
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.183:8080#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.72:19999#Notorgames_0
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.212:8080#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206a0RXdlhZWm9UQmNHa0M0@15.204.246.108:8881#Notorgames_0
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.183:8080#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.63:19999#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.18:19999#Notorgames_0
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.204:8080#Notorgames_0
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.206:8080#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.81:19999#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.17.86:6666#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.211.128.146:5555#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1jZmI6R2VyZWdldFI4Y3ZRSHpZcg==@5.188.181.201:9030#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.9.217:5555#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@45.86.51.18:19999#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206M2VPRmVOc3NkZTdQWVlNdg==@84.247.155.196:80#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.3.83:5555#Notorgames_0
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.214:8080#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.17.189:5555#Notorgames_0
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@82.38.31.162:443#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206UmV4bkJnVTdFVjVBRHhH@172.105.39.124:7002#Notorgames_0
+DROP unsupported/blocked :: ss://cmM0LW1kNToxNGZGUHJiZXpFM0hEWnpzTU9yNg==@107.155.57.51:8080#Notorgames_0
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.200:8080#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.54:19999#Notorgames_0
 DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.5.230:5555#Notorgames_0
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1jZmI6R0E5S3plRWd2ZnhOcmdtTQ==@5.188.181.201:9019#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@38.121.43.18:19999#Notorgames_0
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.194:8080#Notorgames_0
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.179:8080#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WTZSOXBBdHZ4eHptR0M=@213.202.208.199:5000#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.211.131.30:5555#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.209.198.176:5555#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1jZmI6OWVlSjJmd25aQTVGeGd6OA==@213.183.63.60:9028#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@47.91.16.50:5555#Notorgames_0
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.206:8080#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206Rm9PaUdsa0FBOXlQRUdQ@15.204.246.132:7307#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.0.168:5555#Notorgames_0
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.189:8080#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.5.89:5555#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206UmV4bkJnVTdFVjVBRHhH@213.202.208.199:7001#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@167.88.63.39:19999#Notorgames_0
+DROP unsupported/blocked :: ss://cmM0LW1kNToxNGZGUHJiZXpFM0hEWnpzTU9yNg==@68.183.235.122:8080#Notorgames_0
+DROP unsupported/blocked :: ss://cmM0LW1kNToxNGZGUHJiZXpFM0hEWnpzTU9yNg==@107.155.57.11:8080#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@149.88.106.73:19999#Notorgames_0
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@82.38.31.61:8080#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@172.111.38.72:19999#Notorgames_0
+DROP unsupported/blocked :: ss://cmM0LW1kNToxNGZGUHJiZXpFM0hEWnpzTU9yNg==@137.184.174.93:8080#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@38.121.43.225:19999#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.211.174.191:5555#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1jZmI6cDl6NUJWQURIMllGczNNTg==@5.188.181.201:9040#Notorgames_0
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.183:8080#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.8.185:5555#Notorgames_0
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@82.38.31.157:8080#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.10.204:5555#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WTZSOXBBdHZ4eHptR0M=@51.222.155.113:5601#Notorgames_0
+DROP unsupported/blocked :: ss://cmM0LW1kNToxNGZGUHJiZXpFM0hEWnpzTU9yNg==@128.1.186.73:8080#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.90:19999#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@138.199.55.243:19999#Notorgames_0
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@82.38.31.62:8080#Notorgames_0
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.219:8080#Notorgames_0
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.195:8080#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.9.190:5555#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M=@141.98.101.179:443#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@185.215.132.18:19999#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1jZmI6Qk5tQVhYeEFIWXBUUmR6dQ==@5.188.181.201:9020#Notorgames_0
+DROP unsupported/blocked :: ss://cmM0LW1kNToxNGZGUHJiZXpFM0hEWnpzTU9yNg==@138.199.43.159:8080#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.211.132.94:5555#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WTZSOXBBdHZ4eHptR0M=@15.204.246.107:8888#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@149.40.57.133:19999#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206RGdNeXdYS3FvakhYZXVYWThoT0phWUdQRmNqd2VDSUplRDVjZGcvY1VVWT0=@213.176.92.148:40647#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.209.236.164:5555#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@38.109.228.110:19999#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.15.30:5555#Notorgames_0
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.191:8080#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.3.160:5555#Notorgames_0
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.192:8080#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.19.169:5555#Notorgames_0
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.204:8080#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1jZmI6U241QjdqVHFyNzZhQ0pUOA==@91.201.65.122:9097#Notorgames_0
+DROP unsupported/blocked :: ss://cmM0LW1kNToxNGZGUHJiZXpFM0hEWnpzTU9yNg==@79.110.53.169:8080#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@198.244.201.129:19999#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@149.40.57.135:19999#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@172.111.36.123:19999#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1jZmI6YTNHRll0MzZTbTgyVnlzOQ==@5.188.181.201:9000#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1jZmI6NFIzaFVmWjJGSGhEbU5jUA==@213.183.63.60:9061#Notorgames_0
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.180:8080#Notorgames_0
+DROP unsupported/blocked :: ss://cmM0LW1kNToxNGZGUHJiZXpFM0hEWnpzTU9yNg==@107.151.182.197:8080#Notorgames_0
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@193.29.139.147:8080#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.63:19999#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206cEtFVzhKUEJ5VFZUTHRN@15.204.247.244:443#Notorgames_0
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.198:8080#Notorgames_0
+DROP unsupported/blocked :: ss://cmM0LW1kNToxNGZGUHJiZXpFM0hEWnpzTU9yNg==@138.197.141.58:8080#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1jZmI6Y3A4cFJTVUF5TGhUZlZXSA==@213.183.63.60:9064#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.9.154:5555#Notorgames_0
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpUeVdJeTZwYWlGVVg=@38.99.82.34:443#Notorgames_0
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.205:8080#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1jZmI6UGVIU0htNVNxRWpCdUVYRQ==@91.201.65.122:9065#Notorgames_0
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@82.38.31.48:8080#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@185.176.206.9:19999#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.9.42:5555#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@149.88.106.74:19999#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.27:19999#Notorgames_0
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.181:8080#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206bEdxczk1UWtGSG8yTlY=@15.204.246.111:5498#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206MTIzNDU2@8.209.197.190:5555#Notorgames_0
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@79.127.184.104:19999#Notorgames_0
 DROP unsupported/blocked :: # profile-title: 🏳️ БЕЛЫЕ СПИСКИ 🏳️ WHITE LISTS | CIDR | Mobile-150-(1)
 DROP unsupported/blocked :: # profile-update-interval: 1
-DROP unsupported/blocked :: # Date/Time: 2026-12-11 / 07:32 (Moscow)
-DROP unsupported/blocked :: # Количество: 75
+DROP unsupported/blocked :: # Date/Time: 2026-12-12 / 06:51 (Moscow)
+DROP unsupported/blocked :: # Количество: 59
 DROP unsupported/blocked :: # For more info and VPN-configs - visit: www.github.com/igareck/vpn-configs-for-russia
 DROP dead endpoint :: 184.170.131.163:443
 DROP dead endpoint :: 85.239.49.68:4443
@@ -1145,41 +1118,75 @@ DROP dead endpoint :: 0.0.0.0:1
 DROP dead endpoint :: 0.0.0.0:2
 DROP dead endpoint :: 0.0.0.0:3
 DROP dead endpoint :: 0.0.0.0:4
-DROP dead endpoint :: 188.225.79.233:4443
-DROP dead endpoint :: 188.225.79.233:4443
 DROP dead endpoint :: 83.147.18.3:443
 DROP dead endpoint :: 83.147.18.3:443
-DROP dead endpoint :: 90.156.218.126:18573
-DROP dead endpoint :: 143.246.41.217:443
-DROP dead endpoint :: 160.187.100.109:443
-DROP dead endpoint :: 13.36.234.11:443
-DROP dead endpoint :: 196.245.52.183:443
-DROP dead endpoint :: 45.133.149.214:443
-DROP dead endpoint :: 89.169.54.244:443
-DROP dead endpoint :: 83.171.241.163:25497
-DROP dead endpoint :: 23.27.25.86:443
-DROP dead endpoint :: 150.251.143.253:443
+DROP dead endpoint :: 135.125.93.169:2095
+DROP dead endpoint :: 152.70.237.123:2053
+DROP dead endpoint :: 47.89.232.46:8443
+DROP dead endpoint :: 185.242.105.129:8443
+DROP dead endpoint :: 132.226.226.189:50160
+DROP dead endpoint :: 144.31.153.216:443
+DROP dead endpoint :: 144.31.173.10:8443
+DROP dead endpoint :: 212.227.235.66:8445
+DROP dead endpoint :: 153.76.190.205:8443
+DROP dead endpoint :: leviko-fi8504.shopingggg.ir:8009
+DROP dead endpoint :: media.embrofree.org:443
+DROP dead endpoint :: 51.68.157.39:443
+DROP dead endpoint :: fi3.nihaoschool.space:443
+DROP dead endpoint :: 185.236.22.181:443
+DROP dead endpoint :: 84.75.64.92:25330
+DROP dead endpoint :: 185.86.145.166:47831
+DROP dead endpoint :: 144.31.153.236:443
+DROP dead endpoint :: 128.254.186.146:13337
+DROP dead endpoint :: 137.131.177.121:20000
+DROP dead endpoint :: 138.2.73.238:50160
+DROP dead endpoint :: 9.247.54.38:2223
+DROP dead endpoint :: dol.roytg.com:443
+DROP dead endpoint :: 185.86.145.166:47831
+DROP dead endpoint :: 138.124.8.54:443
+DROP dead endpoint :: 150.40.126.40:443
+DROP dead endpoint :: 140.225.209.138:8443
+DROP dead endpoint :: 144.31.217.217:443
+DROP dead endpoint :: 140.225.209.166:8443
+DROP dead endpoint :: 150.251.142.36:8443
+DROP dead endpoint :: 179.254.94.184:8443
+DROP dead endpoint :: 144.31.52.178:443
+DROP dead endpoint :: 185.86.145.166:47831
+DROP dead endpoint :: 179.254.160.10:8445
+DROP dead endpoint :: 2.27.26.145:443
+DROP dead endpoint :: 150.251.143.236:4443
+DROP dead endpoint :: 179.254.115.194:8443
+DROP dead endpoint :: 196.245.52.178:443
 DROP dead endpoint :: vpn-tw-002.fastervpn.world:443
-DROP dead endpoint :: 89.169.54.244:443
-DROP dead endpoint :: 160.187.100.109:443
-DROP dead endpoint :: 132.243.67.224:443
-DROP dead endpoint :: uae.unixzone.us:22573
-DROP dead endpoint :: 188.225.25.96:443
+DROP dead endpoint :: 79.182.39.131:443
+DROP dead endpoint :: promo.betust.net:443
 DROP dead endpoint :: 138.2.89.249:443
+DROP dead endpoint :: 50.7.38.243:443
+DROP dead endpoint :: 188.225.25.96:443
+DROP dead endpoint :: 13.36.234.11:443
+DROP dead endpoint :: 89.169.54.244:443
+DROP dead endpoint :: 196.245.52.183:443
+DROP dead endpoint :: 206.1.101.220:25037
+DROP dead endpoint :: uae.unixzone.us:22573
+DROP dead endpoint :: 193.122.106.29:20000
+DROP dead endpoint :: 206.1.96.127:443
+DROP dead endpoint :: 91.211.27.231:42848
+DROP dead endpoint :: 132.243.67.224:443
+DROP dead endpoint :: 91.211.27.231:42848
+DROP dead endpoint :: 45.133.149.214:443
+DROP dead endpoint :: 143.246.41.217:443
+DROP dead endpoint :: 89.169.54.244:443
+DROP dead endpoint :: uae.unixzone.us:22573
+DROP dead endpoint :: 159.13.55.48:20000
+DROP dead endpoint :: 89.169.54.244:443
+DROP dead endpoint :: 150.251.143.253:443
+DROP dead endpoint :: 188.225.25.96:443
+DROP dead endpoint :: 160.187.100.109:443
+DROP dead endpoint :: 83.171.241.163:25497
 DROP dead endpoint :: 171.22.183.158:42848
 DROP dead endpoint :: 196.245.52.183:443
-DROP dead endpoint :: 159.13.55.48:20000
-DROP dead endpoint :: 193.122.106.29:20000
-DROP dead endpoint :: 50.7.38.243:443
-DROP dead endpoint :: 206.1.101.220:25037
-DROP dead endpoint :: 79.182.39.131:443
-DROP dead endpoint :: 91.211.27.231:42848
-DROP dead endpoint :: 91.211.27.231:42848
-DROP dead endpoint :: 206.1.96.127:443
-DROP dead endpoint :: uae.unixzone.us:22573
-DROP dead endpoint :: promo.betust.net:443
-DROP dead endpoint :: 188.225.25.96:443
-DROP dead endpoint :: 89.169.54.244:443
+DROP dead endpoint :: 160.187.100.109:443
+DROP dead endpoint :: 23.27.25.86:443
 DROP dead endpoint :: fr.safepass.click:443
 DROP dead endpoint :: kz.keepsecurevpn.com:443
 DROP dead endpoint :: tr.safepass.click:443
@@ -1355,256 +1362,7 @@ DROP dead endpoint :: lol-rou-0001.api.neuralrelay.stream:443
 DROP dead endpoint :: 167.253.153.147:443
 DROP dead endpoint :: 72.56.34.155:9443
 DROP dead endpoint :: 218.152.227.25:12000
-DROP dead endpoint :: 144.31.172.152:2083
-DROP dead endpoint :: 130.49.57.20:443
-DROP dead endpoint :: proxyip.jp.cmliussss.net:443
 DROP dead endpoint :: cf.3666888.xyz:443
-DROP dead endpoint :: proxyip.jp.cmliussss.net:443
-DROP dead endpoint :: 103.112.70.144:39813
-DROP dead endpoint :: 84.252.149.198:4436
-DROP dead endpoint :: 176.114.122.24:4436
-DROP dead endpoint :: 217.16.21.98:27472
-DROP dead endpoint :: 79.174.95.135:5443
-DROP dead endpoint :: 79.174.95.135:5447
-DROP dead endpoint :: 185.73.193.68:4355
-DROP dead endpoint :: 95.163.211.240:8444
-DROP dead endpoint :: 79.174.92.31:3443
-DROP dead endpoint :: 95.163.61.73:4359
-DROP dead endpoint :: 95.163.211.237:7433
-DROP dead endpoint :: 91.219.227.200:8083
-DROP dead endpoint :: 91.219.227.189:7443
-DROP dead endpoint :: 95.163.215.196:443
-DROP dead endpoint :: 79.174.95.135:5447
-DROP dead endpoint :: 95.163.211.240:8080
-DROP dead endpoint :: 79.174.92.31:3449
-DROP dead endpoint :: 79.174.92.31:3443
-DROP dead endpoint :: 91.219.227.200:80
-DROP dead endpoint :: 212.192.156.10:4356
-DROP dead endpoint :: 155.212.204.70:4356
-DROP dead endpoint :: 91.219.227.200:8083
-DROP dead endpoint :: 213.184.155.142:4357
-DROP dead endpoint :: 79.174.95.135:5443
-DROP dead endpoint :: 79.174.95.135:5443
-DROP dead endpoint :: 79.174.95.135:5443
-DROP dead endpoint :: 91.219.227.200:8444
-DROP dead endpoint :: 79.174.95.135:5443
-DROP dead endpoint :: 95.163.211.237:8081
-DROP dead endpoint :: 213.24.76.23:4424
-DROP dead endpoint :: 91.219.227.189:8444
-DROP dead endpoint :: 185.179.144.43:4356
-DROP dead endpoint :: 79.174.95.135:5443
-DROP dead endpoint :: 95.163.215.196:443
-DROP dead endpoint :: 79.174.95.135:5443
-DROP dead endpoint :: 95.163.211.237:8083
-DROP dead endpoint :: 79.174.95.135:5447
-DROP dead endpoint :: 95.163.211.237:8181
-DROP dead endpoint :: 91.219.227.189:7443
-DROP dead endpoint :: 79.174.95.135:5443
-DROP dead endpoint :: 95.163.211.240:80
-DROP dead endpoint :: 5.188.140.166:443
-DROP dead endpoint :: 213.59.254.7:4357
-DROP dead endpoint :: 95.163.211.237:8444
-DROP dead endpoint :: 155.212.204.150:4357
-DROP dead endpoint :: 95.163.211.237:8444
-DROP dead endpoint :: 91.219.227.189:8181
-DROP dead endpoint :: 95.163.61.31:4356
-DROP dead endpoint :: 79.174.95.135:5443
-DROP dead endpoint :: 79.174.95.135:5447
-DROP dead endpoint :: 79.174.95.135:5447
-DROP dead endpoint :: 185.169.155.116:4357
-DROP dead endpoint :: 79.174.95.135:5443
-DROP dead endpoint :: 95.163.211.237:7443
-DROP dead endpoint :: 95.163.211.240:8181
-DROP dead endpoint :: 91.219.227.189:80
-DROP dead endpoint :: 91.219.227.189:8083
-DROP dead endpoint :: 155.212.204.74:4436
-DROP dead endpoint :: 89.208.231.81:443
-DROP dead endpoint :: 95.163.211.237:8181
-DROP dead endpoint :: 79.174.95.135:5443
-DROP dead endpoint :: 79.174.95.135:5447
-DROP dead endpoint :: 79.174.95.135:5443
-DROP dead endpoint :: 213.184.155.47:4357
-DROP dead endpoint :: 185.180.200.2:4359
-DROP dead endpoint :: 217.12.104.100:4355
-DROP dead endpoint :: 93.186.225.194:4436
-DROP dead endpoint :: 79.174.92.31:3449
-DROP dead endpoint :: 95.163.211.240:80
-DROP dead endpoint :: 87.240.137.164:4357
-DROP dead endpoint :: 79.174.95.135:5447
-DROP dead endpoint :: 79.174.95.135:5443
-DROP dead endpoint :: 79.174.95.135:5443
-DROP dead endpoint :: 95.173.136.70:4357
-DROP dead endpoint :: 95.163.211.240:8444
-DROP dead endpoint :: 95.163.211.237:8181
-DROP dead endpoint :: 79.174.95.135:5443
-DROP dead endpoint :: 79.174.95.135:5443
-DROP dead endpoint :: 79.174.95.135:5443
-DROP dead endpoint :: 185.6.47.14:4355
-DROP dead endpoint :: 155.212.204.90:4359
-DROP dead endpoint :: 79.174.95.135:5443
-DROP dead endpoint :: 85.198.79.99:4424
-DROP dead endpoint :: 155.212.204.194:4424
-DROP dead endpoint :: 185.138.253.1:4359
-DROP dead endpoint :: 89.208.231.52:443
-DROP dead endpoint :: 212.192.156.40:4436
-DROP dead endpoint :: 155.212.204.140:4356
-DROP dead endpoint :: 91.219.227.200:8083
-DROP dead endpoint :: 155.212.204.5:4355
-DROP dead endpoint :: 95.163.211.240:8081
-DROP dead endpoint :: 79.174.95.135:5446
-DROP dead endpoint :: 79.174.95.135:5447
-DROP dead endpoint :: 79.174.95.135:5447
-DROP dead endpoint :: 79.174.95.135:5443
-DROP dead endpoint :: 91.221.164.120:4356
-DROP dead endpoint :: 91.219.227.189:80
-DROP dead endpoint :: 95.163.211.240:8444
-DROP dead endpoint :: 95.163.211.237:8444
-DROP dead endpoint :: 79.174.92.31:3443
-DROP dead endpoint :: 79.174.92.31:3449
-DROP dead endpoint :: 176.114.124.24:4356
-DROP dead endpoint :: 79.174.95.135:5447
-DROP dead endpoint :: 176.114.122.2:4359
-DROP dead endpoint :: 79.174.95.135:5447
-DROP dead endpoint :: 95.163.211.237:8083
-DROP dead endpoint :: 95.163.211.237:7443
-DROP dead endpoint :: 95.163.211.237:8181
-DROP dead endpoint :: 95.163.211.237:8081
-DROP dead endpoint :: 87.250.251.10:4424
-DROP dead endpoint :: 91.219.227.200:80
-DROP dead endpoint :: 84.252.149.51:4355
-DROP dead endpoint :: 185.31.113.54:4355
-DROP dead endpoint :: 95.163.211.237:8181
-DROP dead endpoint :: 87.250.250.16:4359
-DROP dead endpoint :: 79.174.95.135:5447
-DROP dead endpoint :: 213.180.199.9:4424
-DROP dead endpoint :: 79.174.92.31:3443
-DROP dead endpoint :: 79.174.95.135:5443
-DROP dead endpoint :: 95.163.211.237:8444
-DROP dead endpoint :: 79.174.95.135:5447
-DROP dead endpoint :: 91.219.227.189:80
-DROP dead endpoint :: 79.174.92.31:3449
-DROP dead endpoint :: 178.248.239.157:4357
-DROP dead endpoint :: 95.163.211.237:8444
-DROP dead endpoint :: 79.174.95.135:5447
-DROP dead endpoint :: 79.174.95.135:5447
-DROP dead endpoint :: 84.42.111.139:4356
-DROP dead endpoint :: 79.174.92.31:3449
-DROP dead endpoint :: 95.163.211.240:8081
-DROP dead endpoint :: 95.163.211.237:8181
-DROP dead endpoint :: 79.174.95.135:5443
-DROP dead endpoint :: 95.163.211.237:8444
-DROP dead endpoint :: 213.24.64.181:4436
-DROP dead endpoint :: 194.0.219.107:4436
-DROP dead endpoint :: 95.163.211.237:8444
-DROP dead endpoint :: 77.88.55.88:4424
-DROP dead endpoint :: 95.163.211.237:8083
-DROP dead endpoint :: 185.138.255.1:4424
-DROP dead endpoint :: 91.219.227.200:80
-DROP dead endpoint :: 79.174.95.135:5443
-DROP dead endpoint :: 95.163.211.237:8083
-DROP dead endpoint :: 79.174.95.135:5443
-DROP dead endpoint :: 79.174.95.135:5443
-DROP dead endpoint :: 95.173.128.89:4355
-DROP dead endpoint :: 95.163.211.237:7433
-DROP dead endpoint :: 79.174.95.135:5443
-DROP dead endpoint :: 87.240.132.78:4424
-DROP dead endpoint :: 87.250.250.22:4436
-DROP dead endpoint :: 95.163.211.237:8181
-DROP dead endpoint :: 79.174.95.135:5443
-DROP dead endpoint :: 79.174.95.135:5447
-DROP dead endpoint :: 79.174.95.135:5447
-DROP dead endpoint :: 95.163.211.237:8083
-DROP dead endpoint :: 77.88.44.55:4356
-DROP dead endpoint :: 79.174.92.31:3449
-DROP dead endpoint :: 79.174.95.135:5447
-DROP dead endpoint :: 185.73.195.98:4424
-DROP dead endpoint :: 91.219.227.189:8444
-DROP dead endpoint :: 176.114.124.6:4424
-DROP dead endpoint :: 95.163.211.237:8081
-DROP dead endpoint :: 91.219.227.189:8081
-DROP dead endpoint :: 91.219.227.189:8083
-DROP dead endpoint :: 95.163.211.240:8181
-DROP dead endpoint :: 79.174.95.135:5443
-DROP dead endpoint :: 91.219.227.200:8080
-DROP dead endpoint :: 95.163.211.240:7443
-DROP dead endpoint :: 185.138.253.1:4436
-DROP dead endpoint :: 155.212.204.133:4436
-DROP dead endpoint :: 95.163.211.237:7433
-DROP dead endpoint :: 185.169.155.100:4356
-DROP dead endpoint :: 79.174.92.31:3443
-DROP dead endpoint :: 79.174.95.135:5447
-DROP dead endpoint :: 95.163.211.237:8081
-DROP dead endpoint :: 79.174.95.135:5447
-DROP dead endpoint :: 185.73.194.82:4436
-DROP dead endpoint :: 79.174.95.135:5447
-DROP dead endpoint :: 79.174.92.31:3449
-DROP dead endpoint :: 79.174.95.135:5447
-DROP dead endpoint :: 95.163.211.237:8083
-DROP dead endpoint :: 95.163.211.240:8083
-DROP dead endpoint :: 95.163.211.237:8083
-DROP dead endpoint :: 95.163.211.240:8081
-DROP dead endpoint :: 213.184.155.142:4356
-DROP dead endpoint :: 79.174.95.135:5443
-DROP dead endpoint :: 91.219.227.189:8444
-DROP dead endpoint :: 79.174.95.135:5443
-DROP dead endpoint :: 79.174.95.135:5447
-DROP dead endpoint :: 79.174.95.135:5443
-DROP dead endpoint :: 79.174.92.31:3443
-DROP dead endpoint :: 87.250.250.50:4355
-DROP dead endpoint :: 95.163.211.240:8083
-DROP dead endpoint :: 185.138.255.1:4355
-DROP dead endpoint :: 79.174.95.135:5443
-DROP dead endpoint :: 91.219.227.189:8083
-DROP dead endpoint :: 91.219.227.189:7433
-DROP dead endpoint :: 79.174.95.135:5447
-DROP dead endpoint :: 5.255.255.77:4357
-DROP dead endpoint :: 87.240.132.67:4356
-DROP dead endpoint :: 95.163.211.240:8181
-DROP dead endpoint :: 185.62.202.8:4357
-DROP dead endpoint :: 79.174.95.135:5447
-DROP dead endpoint :: 95.163.61.74:4355
-DROP dead endpoint :: 178.130.128.27:4359
-DROP dead endpoint :: 89.208.231.81:443
-DROP dead endpoint :: 87.240.129.133:4359
-DROP dead endpoint :: 79.174.95.135:5443
-DROP dead endpoint :: 85.198.78.11:4359
-DROP dead endpoint :: 5.61.23.39:4436
-DROP dead endpoint :: 95.163.211.237:8081
-DROP dead endpoint :: 79.174.92.31:3443
-DROP dead endpoint :: 79.174.95.135:5443
-DROP dead endpoint :: 79.174.95.135:5443
-DROP dead endpoint :: 95.163.211.237:8444
-DROP dead endpoint :: 217.12.98.129:4359
-DROP dead endpoint :: 79.174.95.135:5443
-DROP dead endpoint :: 79.174.95.135:5443
-DROP dead endpoint :: 87.240.132.72:4355
-DROP dead endpoint :: 83.222.28.15:4355
-DROP dead endpoint :: 91.219.227.189:8444
-DROP dead endpoint :: 79.174.95.135:5447
-DROP dead endpoint :: 91.219.227.200:8444
-DROP dead endpoint :: 85.119.149.3:4424
-DROP dead endpoint :: 79.174.95.135:5447
-DROP dead endpoint :: 79.174.95.135:5443
-DROP dead endpoint :: 185.73.194.82:4357
-DROP dead endpoint :: 79.174.95.135:5443
-DROP dead endpoint :: 79.174.95.135:5447
-DROP dead endpoint :: 91.219.227.200:7443
-DROP dead endpoint :: 79.174.95.135:5447
-DROP dead endpoint :: 95.173.128.90:4359
-DROP dead endpoint :: 95.163.211.237:7443
-DROP dead endpoint :: 79.174.95.135:5443
-DROP dead endpoint :: 79.174.95.135:5443
-DROP dead endpoint :: 178.130.128.26:4424
-DROP dead endpoint :: 79.174.95.135:5443
-DROP dead endpoint :: 213.59.253.7:4424
-DROP dead endpoint :: 95.163.211.237:7443
-DROP dead endpoint :: 91.219.227.189:8083
-DROP dead endpoint :: 79.174.95.135:5447
-DROP dead endpoint :: 95.163.211.237:8081
-DROP dead endpoint :: 91.219.227.200:7443
-DROP dead endpoint :: 79.174.95.135:5447
-DROP dead endpoint :: 79.174.95.135:5443
-DROP dead endpoint :: 79.174.95.135:5447
 DROP dead endpoint :: yoy-api.bachidze.com:443
 DROP dead endpoint :: 185.126.93.225:443
 DROP dead endpoint :: 78.159.250.214:443
@@ -1777,9 +1535,10 @@ DROP dead endpoint :: milo.rubinaz.xyz:8080
 DROP dead endpoint :: 130.49.161.70:443
 DROP dead endpoint :: 152.32.254.68:5010
 DROP dead endpoint :: 152.32.254.68:5010
-DROP dead endpoint :: 201.51.6.17:8444
-DROP dead endpoint :: 201.51.6.17:8444
-DROP dead endpoint :: 201.51.6.17:8444
+DROP dead endpoint :: 90.156.218.126:18563
+DROP dead endpoint :: 90.156.218.126:18563
+DROP dead endpoint :: 90.156.218.126:18563
+DROP dead endpoint :: 90.156.218.126:18563
 DROP dead endpoint :: 85.136.80.77:443
 DROP dead endpoint :: ru.fatvenv.space:8443
 DROP dead endpoint :: 85.136.81.101:8443
@@ -1959,36 +1718,74 @@ DROP dead endpoint :: lol-rou-0001.api.neuralrelay.stream:443
 DROP dead endpoint :: 167.253.153.147:443
 DROP dead endpoint :: 72.56.34.155:9443
 DROP dead endpoint :: 218.152.227.25:12000
-DROP dead endpoint :: 143.246.41.217:443
-DROP dead endpoint :: 160.187.100.109:443
-DROP dead endpoint :: 13.36.234.11:443
-DROP dead endpoint :: 196.245.52.183:443
-DROP dead endpoint :: 45.133.149.214:443
-DROP dead endpoint :: 89.169.54.244:443
-DROP dead endpoint :: 83.171.241.163:25497
-DROP dead endpoint :: 23.27.25.86:443
-DROP dead endpoint :: 150.251.143.253:443
+DROP dead endpoint :: 135.125.93.169:2095
+DROP dead endpoint :: 152.70.237.123:2053
+DROP dead endpoint :: 47.89.232.46:8443
+DROP dead endpoint :: 185.242.105.129:8443
+DROP dead endpoint :: 132.226.226.189:50160
+DROP dead endpoint :: 144.31.153.216:443
+DROP dead endpoint :: 144.31.173.10:8443
+DROP dead endpoint :: 212.227.235.66:8445
+DROP dead endpoint :: 153.76.190.205:8443
+DROP dead endpoint :: leviko-fi8504.shopingggg.ir:8009
+DROP dead endpoint :: media.embrofree.org:443
+DROP dead endpoint :: 51.68.157.39:443
+DROP dead endpoint :: fi3.nihaoschool.space:443
+DROP dead endpoint :: 185.236.22.181:443
+DROP dead endpoint :: 84.75.64.92:25330
+DROP dead endpoint :: 185.86.145.166:47831
+DROP dead endpoint :: 144.31.153.236:443
+DROP dead endpoint :: 128.254.186.146:13337
+DROP dead endpoint :: 137.131.177.121:20000
+DROP dead endpoint :: 138.2.73.238:50160
+DROP dead endpoint :: 9.247.54.38:2223
+DROP dead endpoint :: dol.roytg.com:443
+DROP dead endpoint :: 185.86.145.166:47831
+DROP dead endpoint :: 138.124.8.54:443
+DROP dead endpoint :: 150.40.126.40:443
+DROP dead endpoint :: 140.225.209.138:8443
+DROP dead endpoint :: 144.31.217.217:443
+DROP dead endpoint :: 140.225.209.166:8443
+DROP dead endpoint :: 150.251.142.36:8443
+DROP dead endpoint :: 179.254.94.184:8443
+DROP dead endpoint :: 144.31.52.178:443
+DROP dead endpoint :: 185.86.145.166:47831
+DROP dead endpoint :: 179.254.160.10:8445
+DROP dead endpoint :: 2.27.26.145:443
+DROP dead endpoint :: 150.251.143.236:4443
+DROP dead endpoint :: 179.254.115.194:8443
+DROP dead endpoint :: 196.245.52.178:443
 DROP dead endpoint :: vpn-tw-002.fastervpn.world:443
-DROP dead endpoint :: 89.169.54.244:443
-DROP dead endpoint :: 160.187.100.109:443
-DROP dead endpoint :: 132.243.67.224:443
-DROP dead endpoint :: uae.unixzone.us:22573
-DROP dead endpoint :: 188.225.25.96:443
+DROP dead endpoint :: 79.182.39.131:443
+DROP dead endpoint :: promo.betust.net:443
 DROP dead endpoint :: 138.2.89.249:443
+DROP dead endpoint :: 50.7.38.243:443
+DROP dead endpoint :: 188.225.25.96:443
+DROP dead endpoint :: 13.36.234.11:443
+DROP dead endpoint :: 89.169.54.244:443
+DROP dead endpoint :: 196.245.52.183:443
+DROP dead endpoint :: 206.1.101.220:25037
+DROP dead endpoint :: uae.unixzone.us:22573
+DROP dead endpoint :: 193.122.106.29:20000
+DROP dead endpoint :: 206.1.96.127:443
+DROP dead endpoint :: 91.211.27.231:42848
+DROP dead endpoint :: 132.243.67.224:443
+DROP dead endpoint :: 91.211.27.231:42848
+DROP dead endpoint :: 45.133.149.214:443
+DROP dead endpoint :: 143.246.41.217:443
+DROP dead endpoint :: 89.169.54.244:443
+DROP dead endpoint :: uae.unixzone.us:22573
+DROP dead endpoint :: 159.13.55.48:20000
+DROP dead endpoint :: 89.169.54.244:443
+DROP dead endpoint :: 150.251.143.253:443
+DROP dead endpoint :: 188.225.25.96:443
+DROP dead endpoint :: 160.187.100.109:443
+DROP dead endpoint :: 83.171.241.163:25497
 DROP dead endpoint :: 171.22.183.158:42848
 DROP dead endpoint :: 196.245.52.183:443
-DROP dead endpoint :: 159.13.55.48:20000
-DROP dead endpoint :: 193.122.106.29:20000
-DROP dead endpoint :: 50.7.38.243:443
-DROP dead endpoint :: 206.1.101.220:25037
-DROP dead endpoint :: 79.182.39.131:443
-DROP dead endpoint :: 91.211.27.231:42848
-DROP dead endpoint :: 91.211.27.231:42848
-DROP dead endpoint :: 206.1.96.127:443
-DROP dead endpoint :: uae.unixzone.us:22573
-DROP dead endpoint :: promo.betust.net:443
-DROP dead endpoint :: 188.225.25.96:443
-DROP dead endpoint :: 89.169.54.244:443
-DROP dead endpoint :: 201.51.6.17:8444
-DROP dead endpoint :: 201.51.6.17:8444
-DROP dead endpoint :: 201.51.6.17:8444
+DROP dead endpoint :: 160.187.100.109:443
+DROP dead endpoint :: 23.27.25.86:443
+DROP dead endpoint :: 90.156.218.126:18563
+DROP dead endpoint :: 90.156.218.126:18563
+DROP dead endpoint :: 90.156.218.126:18563
+DROP dead endpoint :: 90.156.218.126:18563
