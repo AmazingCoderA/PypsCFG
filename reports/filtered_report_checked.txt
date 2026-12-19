@@ -491,8 +491,8 @@ DROP unsupported/blocked :: #profile-web-page-url:https://t.me/CID_VPN
 DROP unsupported/blocked :: #subscription-userinfo: upload=0; download=0; total=0; expire=0
 DROP unsupported/blocked :: # profile-title: 🏴 ЧЕРНЫЕ СПИСКИ 🏴 BLACK LISTS | Полная • Full | VLESS
 DROP unsupported/blocked :: # profile-update-interval: 1
-DROP unsupported/blocked :: # Date/Time: 2026-12-19 / 04:35 (Moscow)
-DROP unsupported/blocked :: # Количество: 574
+DROP unsupported/blocked :: # Date/Time: 2026-12-19 / 18:12 (Moscow)
+DROP unsupported/blocked :: # Количество: 413
 DROP unsupported/blocked :: # For more info and VPN-configs - visit: www.github.com/igareck/vpn-configs-for-russia
 DROP unsupported/blocked :: #profile-title: WL RUS (selected)
 DROP unsupported/blocked :: #profile-update-interval: 24
@@ -501,12 +501,12 @@ DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp1c09qQVFYbXlScWN
 DROP unsupported/blocked :: #profile-title: WL RUS (wl.txt)
 DROP unsupported/blocked :: #profile-update-interval: 24
 DROP unsupported/blocked :: #announce: Сервера из подписки должны использоваться ТОЛЬКО при белых списках!
-DROP unsupported/blocked :: # Обновлено: 02:27 | 19.12.2026
-DROP unsupported/blocked :: # Всего конфигов: 419
+DROP unsupported/blocked :: # Обновлено: 14:43 | 19.12.2026
+DROP unsupported/blocked :: # Всего конфигов: 413
 DROP unsupported/blocked :: ##################################################
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1jZmI6QndjQVVaazhoVUZBa0RHTg==@5.188.181.201:9031#88.%20SS%20%7C%20CIDR%3A%20VK%20%7C%20TG%3A%20%40wlrustg
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@45.129.133.9:19999#195.%20%F0%9F%87%BA%F0%9F%87%B8%20SS%20%7C%20CIDR%3A%20%3F%20%7C%20TG%3A%20%40wlrustg
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp1c09qQVFYbXlScWNZOGFSQUZGZ2hueVJS@83.166.250.6:51287#297.%20%F0%9F%87%B7%F0%9F%87%BA%20SS%20%7C%20CIDR%3A%20VK%20%7C%20TG%3A%20%40wlrustg
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1jZmI6QndjQVVaazhoVUZBa0RHTg==@5.188.181.201:9031#78.%20SS%20%7C%20CIDR%3A%20VK%20%7C%20TG%3A%20%40wlrustg
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@45.129.133.9:19999#189.%20%F0%9F%87%BA%F0%9F%87%B8%20SS%20%7C%20CIDR%3A%20%3F%20%7C%20TG%3A%20%40wlrustg
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp1c09qQVFYbXlScWNZOGFSQUZGZ2hueVJS@83.166.250.6:51287#291.%20%F0%9F%87%B7%F0%9F%87%BA%20SS%20%7C%20CIDR%3A%20VK%20%7C%20TG%3A%20%40wlrustg
 DROP unsupported/blocked :: #announce: Обновлено: 2026-10-18 14:05:51
 DROP unsupported/blocked :: #profile-web-page-url: https://github.com/terik21/HiddifySubs-VlessKeys
 DROP unsupported/blocked :: #profile-title: WhiteKeys
@@ -519,34 +519,39 @@ DROP unsupported/blocked :: #profile-web-page-url:https://t.me/CID_VPN
 DROP unsupported/blocked :: #subscription-userinfo: upload=0; download=0; total=0; expire=0
 DROP unsupported/blocked :: # profile-title: 🏳️ БЕЛЫЕ СПИСКИ 🏳️ WHITE LISTS | CIDR | Только VK, Yandex, CDNvideo, Beeline
 DROP unsupported/blocked :: # profile-update-interval: 1
-DROP unsupported/blocked :: # Date/Time: 2026-12-19 / 06:10 (Moscow)
-DROP unsupported/blocked :: # Количество: 40
+DROP unsupported/blocked :: # Date/Time: 2026-12-19 / 18:35 (Moscow)
+DROP unsupported/blocked :: # Количество: 44
 DROP unsupported/blocked :: # For more info and VPN-configs - visit: www.github.com/igareck/vpn-configs-for-russia
 DROP unsupported/blocked :: # profile-title: 🏳️ БЕЛЫЕ СПИСКИ 🏳️ WHITE LISTS | CIDR | Mobile-150-(1)
 DROP unsupported/blocked :: # profile-update-interval: 1
-DROP unsupported/blocked :: # Date/Time: 2026-12-19 / 06:10 (Moscow)
-DROP unsupported/blocked :: # Количество: 45
+DROP unsupported/blocked :: # Date/Time: 2026-12-19 / 18:35 (Moscow)
+DROP unsupported/blocked :: # Количество: 57
 DROP unsupported/blocked :: # For more info and VPN-configs - visit: www.github.com/igareck/vpn-configs-for-russia
-DROP duplicate :: vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@185.86.145.118:443?alpn=http%2F1.1%2Ch2&encryption=none&extra=%7B%22host%22%3A%22%22%2C%22path%22%3A%22%22%2C%22mode%22%3A%22%22%2C%22headers%22%3Anull%2C%22xPaddingBytes%22%3A%22100-1000%22%2C%22xPaddingObfsMode%22%3Afalse%2C%22xPaddingKey%22%3A%22%22%2C%22xPaddingHeader%22%3A%22%22%2C%22xPaddingPlacement%22%3A%22%22%2C%22xPaddingMethod%22%3A%22%22%2C%22uplinkHTTPMethod%22%3A%22%22%2C%22sessionIDPlacement%22%3A%22%22%2C%22sessionIDKey%22%3A%22%22%2C%22sessionIDTable%22%3A%22%22%2C%22sessionIDLength%22%3A%220%22%2C%22seqPlacement%22%3A%22%22%2C%22seqKey%22%3A%22%22%2C%22uplinkDataPlacement%22%3A%22%22%2C%22uplinkDataKey%22%3A%22%22%2C%22uplinkChunkSize%22%3A%220%22%2C%22noGRPCHeader%22%3Afalse%2C%22noSSEHeader%22%3Afalse%2C%22scMaxEachPostBytes%22%3A%221000000%22%2C%22scMinPostsIntervalMs%22%3A%2230%22%2C%22scMaxBufferedPosts%22%3A0%2C%22scStreamUpServerSecs%22%3A%220%22%2C%22serverMaxHeaderBytes%22%3A0%2C%22xmux%22%3A%7B%22maxConcurrency%22%3A%2216-32%22%2C%22maxConnections%22%3A%220%22%2C%22cMaxReuseTimes%22%3A%2264-128%22%2C%22hMaxRequestTimes%22%3A%220%22%2C%22hMaxReusableSecs%22%3A%220%22%2C%22hKeepAlivePeriod%22%3A0%7D%2C%22downloadSettings%22%3Anull%2C%22extra%22%3Anull%7D&host=dearsail.com&mode=auto&path=%2Fapi%2Fv1%2Fupload&security=tls&sni=dearsail.com&type=xhttp&fp=chrome##🇧🇬
-DROP duplicate :: vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@185.86.145.118:443?encryption=none&security=tls&sni=dearsail.com&type=xhttp&path=%2Fapi%2Fv1%2Fupload&host=dearsail.com&mode=auto&fp=safari##🇧🇬
-DROP duplicate :: vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@slimelk.com:443?mode=auto&path=%2Fapi%2Fv1%2Fupload&security=tls&alpn=http%2F1.1%2Ch2&encryption=none&extra=%7B%22xmux%22%3A%7B%22cMaxReuseTimes%22%3A%2264-128%22%2C%22maxConcurrency%22%3A%2216-32%22%2C%22maxConnections%22%3A0%7D%2C%22xPaddingBytes%22%3A%22100-1000%22%2C%22scMaxEachPostBytes%22%3A1000000%2C%22scMinPostsIntervalMs%22%3A30%7D&insecure=0&host=dearsail.com&type=xhttp&allowInsecure=0&sni=dearsail.com&fp=android##🇧🇬
-DROP duplicate :: vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@slimelk.com:443?mode=auto&path=%2Fapi%2Fv1%2Fupload&security=tls&alpn=http%2F1.1%2Ch2&encryption=none&extra=%7B%22xmux%22%3A%7B%22cMaxReuseTimes%22%3A%2264-128%22%2C%22maxConcurrency%22%3A%2216-32%22%2C%22maxConnections%22%3A0%7D%2C%22xPaddingBytes%22%3A%22100-1000%22%2C%22scMaxEachPostBytes%22%3A1000000%2C%22scMinPostsIntervalMs%22%3A30%7D&insecure=0&host=dearsail.com&type=xhttp&allowInsecure=0&sni=dearsail.com&fp=edge##🇧🇬
-DROP duplicate :: vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@slimelk.com:443?mode=auto&path=%2Fapi%2Fv1%2Fupload&security=tls&alpn=http%2F1.1%2Ch2&encryption=none&extra=%7B%22xmux%22%3A%7B%22cMaxReuseTimes%22%3A%2264-128%22%2C%22maxConcurrency%22%3A%2216-32%22%2C%22maxConnections%22%3A0%7D%2C%22xPaddingBytes%22%3A%22100-1000%22%2C%22scMaxEachPostBytes%22%3A1000000%2C%22scMinPostsIntervalMs%22%3A30%7D&insecure=0&host=dearsail.com&type=xhttp&allowInsecure=0&sni=dearsail.com&fp=ios##🇧🇬
-DROP duplicate :: vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@185.86.145.118:443?alpn=http%252F1.1%252Ch2&encryption=none&extra=%257B%2522host%2522%253A%2522%2522%252C%2522path%2522%253A%2522%2522%252C%2522mode%2522%253A%2522%2522%252C%2522headers%2522%253Anull%252C%2522xPaddingBytes%2522%253A%2522100-1000%2522%252C%2522xPaddingObfsMode%2522%253Afalse%252C%2522xPaddingKey%2522%253A%2522%2522%252C%2522xPaddingHeader%2522%253A%2522%2522%252C%2522xPaddingPlacement%2522%253A%2522%2522%252C%2522xPaddingMethod%2522%253A%2522%2522%252C%2522uplinkHTTPMethod%2522%253A%2522%2522%252C%2522sessionIDPlacement%2522%253A%2522%2522%252C%2522sessionIDKey%2522%253A%2522%2522%252C%2522sessionIDTable%2522%253A%2522%2522%252C%2522sessionIDLength%2522%253A%25220%2522%252C%2522seqPlacement%2522%253A%2522%2522%252C%2522seqKey%2522%253A%2522%2522%252C%2522uplinkDataPlacement%2522%253A%2522%2522%252C%2522uplinkDataKey%2522%253A%2522%2522%252C%2522uplinkChunkSize%2522%253A%25220%2522%252C%2522noGRPCHeader%2522%253Afalse%252C%2522noSSEHeader%2522%253Afalse%252C%2522scMaxEachPostBytes%2522%253A%25221000000%2522%252C%2522scMinPostsIntervalMs%2522%253A%252230%2522%252C%2522scMaxBufferedPosts%2522%253A0%252C%2522scStreamUpServerSecs%2522%253A%25220%2522%252C%2522serverMaxHeaderBytes%2522%253A0%252C%2522xmux%2522%253A%257B%2522maxConcurrency%2522%253A%252216-32%2522%252C%2522maxConnections%2522%253A%25220%2522%252C%2522cMaxReuseTimes%2522%253A%252264-128%2522%252C%2522hMaxRequestTimes%2522%253A%25220%2522%252C%2522hMaxReusableSecs%2522%253A%25220%2522%252C%2522hKeepAlivePeriod%2522%253A0%257D%252C%2522downloadSettings%2522%253Anull%252C%2522extra%2522%253Anull%257D&host=dearsail.com&mode=auto&path=%252Fapi%252Fv1%252Fupload&security=tls&sni=dearsail.com&type=xhttp&fp=edge##🇧🇬
-DROP duplicate :: vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@185.86.145.118:443?alpn=http%252F1.1%252Ch2&encryption=none&extra=%257B%2522host%2522%253A%2522%2522%252C%2522path%2522%253A%2522%2522%252C%2522mode%2522%253A%2522%2522%252C%2522headers%2522%253Anull%252C%2522xPaddingBytes%2522%253A%2522100-1000%2522%252C%2522xPaddingObfsMode%2522%253Afalse%252C%2522xPaddingKey%2522%253A%2522%2522%252C%2522xPaddingHeader%2522%253A%2522%2522%252C%2522xPaddingPlacement%2522%253A%2522%2522%252C%2522xPaddingMethod%2522%253A%2522%2522%252C%2522uplinkHTTPMethod%2522%253A%2522%2522%252C%2522sessionIDPlacement%2522%253A%2522%2522%252C%2522sessionIDKey%2522%253A%2522%2522%252C%2522sessionIDTable%2522%253A%2522%2522%252C%2522sessionIDLength%2522%253A%25220%2522%252C%2522seqPlacement%2522%253A%2522%2522%252C%2522seqKey%2522%253A%2522%2522%252C%2522uplinkDataPlacement%2522%253A%2522%2522%252C%2522uplinkDataKey%2522%253A%2522%2522%252C%2522uplinkChunkSize%2522%253A%25220%2522%252C%2522noGRPCHeader%2522%253Afalse%252C%2522noSSEHeader%2522%253Afalse%252C%2522scMaxEachPostBytes%2522%253A%25221000000%2522%252C%2522scMinPostsIntervalMs%2522%253A%252230%2522%252C%2522scMaxBufferedPosts%2522%253A0%252C%2522scStreamUpServerSecs%2522%253A%25220%2522%252C%2522serverMaxHeaderBytes%2522%253A0%252C%2522xmux%2522%253A%257B%2522maxConcurrency%2522%253A%252216-32%2522%252C%2522maxConnections%2522%253A%25220%2522%252C%2522cMaxReuseTimes%2522%253A%252264-128%2522%252C%2522hMaxRequestTimes%2522%253A%25220%2522%252C%2522hMaxReusableSecs%2522%253A%25220%2522%252C%2522hKeepAlivePeriod%2522%253A0%257D%252C%2522downloadSettings%2522%253Anull%252C%2522extra%2522%253Anull%257D&host=dearsail.com&mode=auto&path=%252Fapi%252Fv1%252Fupload&security=tls&sni=dearsail.com&type=xhttp&fp=ios##🇧🇬
-DROP duplicate :: vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@185.86.145.118:443?alpn=http%2F1.1%2Ch2&encryption=none&extra=%7B%22host%22%3A%22%22%2C%22path%22%3A%22%22%2C%22mode%22%3A%22%22%2C%22headers%22%3Anull%2C%22xPaddingBytes%22%3A%22100-1000%22%2C%22xPaddingObfsMode%22%3Afalse%2C%22xPaddingKey%22%3A%22%22%2C%22xPaddingHeader%22%3A%22%22%2C%22xPaddingPlacement%22%3A%22%22%2C%22xPaddingMethod%22%3A%22%22%2C%22uplinkHTTPMethod%22%3A%22%22%2C%22sessionIDPlacement%22%3A%22%22%2C%22sessionIDKey%22%3A%22%22%2C%22sessionIDTable%22%3A%22%22%2C%22sessionIDLength%22%3A%220%22%2C%22seqPlacement%22%3A%22%22%2C%22seqKey%22%3A%22%22%2C%22uplinkDataPlacement%22%3A%22%22%2C%22uplinkDataKey%22%3A%22%22%2C%22uplinkChunkSize%22%3A%220%22%2C%22noGRPCHeader%22%3Afalse%2C%22noSSEHeader%22%3Afalse%2C%22scMaxEachPostBytes%22%3A%221000000%22%2C%22scMinPostsIntervalMs%22%3A%2230%22%2C%22scMaxBufferedPosts%22%3A0%2C%22scStreamUpServerSecs%22%3A%220%22%2C%22serverMaxHeaderBytes%22%3A0%2C%22xmux%22%3A%7B%22maxConcurrency%22%3A%2216-32%22%2C%22maxConnections%22%3A%220%22%2C%22cMaxReuseTimes%22%3A%2264-128%22%2C%22hMaxRequestTimes%22%3A%220%22%2C%22hMaxReusableSecs%22%3A%220%22%2C%22hKeepAlivePeriod%22%3A0%7D%2C%22downloadSettings%22%3Anull%2C%22extra%22%3Anull%7D&host=dearsail.com&mode=auto&path=%2Fapi%2Fv1%2Fupload&security=tls&sni=dearsail.com&type=xhttp&fp=ios##🇧🇬
-DROP duplicate :: vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@185.86.145.118:443?encryption=none&extra=null&host=dearsail.com&mode=auto&path=%252Fapi%252Fv1%252Fupload&security=tls&sni=dearsail.com&type=xhttp&fp=firefox##🇧🇬
-DROP duplicate :: vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@185.86.145.118:443?encryption=none&security=tls&sni=dearsail.com&type=xhttp&path=%2Fapi%2Fv1%2Fupload&host=dearsail.com&mode=auto&fp=chrome##🇧🇬
 DROP duplicate :: vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@185.86.145.118:443?alpn=http%252F1.1%252Ch2&encryption=none&extra=%257B%2522host%2522%253A%2522%2522%252C%2522path%2522%253A%2522%2522%252C%2522mode%2522%253A%2522%2522%252C%2522headers%2522%253Anull%252C%2522xPaddingBytes%2522%253A%2522100-1000%2522%252C%2522xPaddingObfsMode%2522%253Afalse%252C%2522xPaddingKey%2522%253A%2522%2522%252C%2522xPaddingHeader%2522%253A%2522%2522%252C%2522xPaddingPlacement%2522%253A%2522%2522%252C%2522xPaddingMethod%2522%253A%2522%2522%252C%2522uplinkHTTPMethod%2522%253A%2522%2522%252C%2522sessionIDPlacement%2522%253A%2522%2522%252C%2522sessionIDKey%2522%253A%2522%2522%252C%2522sessionIDTable%2522%253A%2522%2522%252C%2522sessionIDLength%2522%253A%25220%2522%252C%2522seqPlacement%2522%253A%2522%2522%252C%2522seqKey%2522%253A%2522%2522%252C%2522uplinkDataPlacement%2522%253A%2522%2522%252C%2522uplinkDataKey%2522%253A%2522%2522%252C%2522uplinkChunkSize%2522%253A%25220%2522%252C%2522noGRPCHeader%2522%253Afalse%252C%2522noSSEHeader%2522%253Afalse%252C%2522scMaxEachPostBytes%2522%253A%25221000000%2522%252C%2522scMinPostsIntervalMs%2522%253A%252230%2522%252C%2522scMaxBufferedPosts%2522%253A0%252C%2522scStreamUpServerSecs%2522%253A%25220%2522%252C%2522serverMaxHeaderBytes%2522%253A0%252C%2522xmux%2522%253A%257B%2522maxConcurrency%2522%253A%252216-32%2522%252C%2522maxConnections%2522%253A%25220%2522%252C%2522cMaxReuseTimes%2522%253A%252264-128%2522%252C%2522hMaxRequestTimes%2522%253A%25220%2522%252C%2522hMaxReusableSecs%2522%253A%25220%2522%252C%2522hKeepAlivePeriod%2522%253A0%257D%252C%2522downloadSettings%2522%253Anull%252C%2522extra%2522%253Anull%257D&host=dearsail.com&mode=auto&path=%252Fapi%252Fv1%252Fupload&security=tls&sni=dearsail.com&type=xhttp&fp=android##🇧🇬
-DROP duplicate :: vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@185.86.145.118:443?alpn=http%252F1.1%252Ch2&encryption=none&extra=%257B%2522host%2522%253A%2522%2522%252C%2522path%2522%253A%2522%2522%252C%2522mode%2522%253A%2522%2522%252C%2522headers%2522%253Anull%252C%2522xPaddingBytes%2522%253A%2522100-1000%2522%252C%2522xPaddingObfsMode%2522%253Afalse%252C%2522xPaddingKey%2522%253A%2522%2522%252C%2522xPaddingHeader%2522%253A%2522%2522%252C%2522xPaddingPlacement%2522%253A%2522%2522%252C%2522xPaddingMethod%2522%253A%2522%2522%252C%2522uplinkHTTPMethod%2522%253A%2522%2522%252C%2522sessionIDPlacement%2522%253A%2522%2522%252C%2522sessionIDKey%2522%253A%2522%2522%252C%2522sessionIDTable%2522%253A%2522%2522%252C%2522sessionIDLength%2522%253A%25220%2522%252C%2522seqPlacement%2522%253A%2522%2522%252C%2522seqKey%2522%253A%2522%2522%252C%2522uplinkDataPlacement%2522%253A%2522%2522%252C%2522uplinkDataKey%2522%253A%2522%2522%252C%2522uplinkChunkSize%2522%253A%25220%2522%252C%2522noGRPCHeader%2522%253Afalse%252C%2522noSSEHeader%2522%253Afalse%252C%2522scMaxEachPostBytes%2522%253A%25221000000%2522%252C%2522scMinPostsIntervalMs%2522%253A%252230%2522%252C%2522scMaxBufferedPosts%2522%253A0%252C%2522scStreamUpServerSecs%2522%253A%25220%2522%252C%2522serverMaxHeaderBytes%2522%253A0%252C%2522xmux%2522%253A%257B%2522maxConcurrency%2522%253A%252216-32%2522%252C%2522maxConnections%2522%253A%25220%2522%252C%2522cMaxReuseTimes%2522%253A%252264-128%2522%252C%2522hMaxRequestTimes%2522%253A%25220%2522%252C%2522hMaxReusableSecs%2522%253A%25220%2522%252C%2522hKeepAlivePeriod%2522%253A0%257D%252C%2522downloadSettings%2522%253Anull%252C%2522extra%2522%253Anull%257D&host=dearsail.com&mode=auto&path=%252Fapi%252Fv1%252Fupload&security=tls&sni=dearsail.com&type=xhttp&fp=firefox##🇧🇬
-DROP duplicate :: vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@185.86.145.118:443?encryption=none&extra=null&host=dearsail.com&mode=auto&path=%252Fapi%252Fv1%252Fupload&security=tls&sni=dearsail.com&type=xhttp&fp=android##🇧🇬
-DROP duplicate :: vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@185.86.145.118:443?encryption=none&extra=null&host=dearsail.com&mode=auto&path=%252Fapi%252Fv1%252Fupload&security=tls&sni=dearsail.com&type=xhttp&fp=chrome##🇧🇬
+DROP duplicate :: vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@185.86.145.118:443?alpn=http%252F1.1%252Ch2&encryption=none&extra=%257B%2522host%2522%253A%2522%2522%252C%2522path%2522%253A%2522%2522%252C%2522mode%2522%253A%2522%2522%252C%2522headers%2522%253Anull%252C%2522xPaddingBytes%2522%253A%2522100-1000%2522%252C%2522xPaddingObfsMode%2522%253Afalse%252C%2522xPaddingKey%2522%253A%2522%2522%252C%2522xPaddingHeader%2522%253A%2522%2522%252C%2522xPaddingPlacement%2522%253A%2522%2522%252C%2522xPaddingMethod%2522%253A%2522%2522%252C%2522uplinkHTTPMethod%2522%253A%2522%2522%252C%2522sessionIDPlacement%2522%253A%2522%2522%252C%2522sessionIDKey%2522%253A%2522%2522%252C%2522sessionIDTable%2522%253A%2522%2522%252C%2522sessionIDLength%2522%253A%25220%2522%252C%2522seqPlacement%2522%253A%2522%2522%252C%2522seqKey%2522%253A%2522%2522%252C%2522uplinkDataPlacement%2522%253A%2522%2522%252C%2522uplinkDataKey%2522%253A%2522%2522%252C%2522uplinkChunkSize%2522%253A%25220%2522%252C%2522noGRPCHeader%2522%253Afalse%252C%2522noSSEHeader%2522%253Afalse%252C%2522scMaxEachPostBytes%2522%253A%25221000000%2522%252C%2522scMinPostsIntervalMs%2522%253A%252230%2522%252C%2522scMaxBufferedPosts%2522%253A0%252C%2522scStreamUpServerSecs%2522%253A%25220%2522%252C%2522serverMaxHeaderBytes%2522%253A0%252C%2522xmux%2522%253A%257B%2522maxConcurrency%2522%253A%252216-32%2522%252C%2522maxConnections%2522%253A%25220%2522%252C%2522cMaxReuseTimes%2522%253A%252264-128%2522%252C%2522hMaxRequestTimes%2522%253A%25220%2522%252C%2522hMaxReusableSecs%2522%253A%25220%2522%252C%2522hKeepAlivePeriod%2522%253A0%257D%252C%2522downloadSettings%2522%253Anull%252C%2522extra%2522%253Anull%257D&host=dearsail.com&mode=auto&path=%252Fapi%252Fv1%252Fupload&security=tls&sni=dearsail.com&type=xhttp&fp=edge##🇧🇬
+DROP duplicate :: vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@185.86.145.118:443?alpn=http%2F1.1%2Ch2&encryption=none&extra=%7B%22host%22%3A%22%22%2C%22path%22%3A%22%22%2C%22mode%22%3A%22%22%2C%22headers%22%3Anull%2C%22xPaddingBytes%22%3A%22100-1000%22%2C%22xPaddingObfsMode%22%3Afalse%2C%22xPaddingKey%22%3A%22%22%2C%22xPaddingHeader%22%3A%22%22%2C%22xPaddingPlacement%22%3A%22%22%2C%22xPaddingMethod%22%3A%22%22%2C%22uplinkHTTPMethod%22%3A%22%22%2C%22sessionIDPlacement%22%3A%22%22%2C%22sessionIDKey%22%3A%22%22%2C%22sessionIDTable%22%3A%22%22%2C%22sessionIDLength%22%3A%220%22%2C%22seqPlacement%22%3A%22%22%2C%22seqKey%22%3A%22%22%2C%22uplinkDataPlacement%22%3A%22%22%2C%22uplinkDataKey%22%3A%22%22%2C%22uplinkChunkSize%22%3A%220%22%2C%22noGRPCHeader%22%3Afalse%2C%22noSSEHeader%22%3Afalse%2C%22scMaxEachPostBytes%22%3A%221000000%22%2C%22scMinPostsIntervalMs%22%3A%2230%22%2C%22scMaxBufferedPosts%22%3A0%2C%22scStreamUpServerSecs%22%3A%220%22%2C%22serverMaxHeaderBytes%22%3A0%2C%22xmux%22%3A%7B%22maxConcurrency%22%3A%2216-32%22%2C%22maxConnections%22%3A%220%22%2C%22cMaxReuseTimes%22%3A%2264-128%22%2C%22hMaxRequestTimes%22%3A%220%22%2C%22hMaxReusableSecs%22%3A%220%22%2C%22hKeepAlivePeriod%22%3A0%7D%2C%22downloadSettings%22%3Anull%2C%22extra%22%3Anull%7D&host=dearsail.com&mode=auto&path=%2Fapi%2Fv1%2Fupload&security=tls&sni=dearsail.com&type=xhttp&fp=firefox##🇧🇬
 DROP duplicate :: vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@185.86.145.118:443?encryption=none&extra=null&host=dearsail.com&mode=auto&path=%252Fapi%252Fv1%252Fupload&security=tls&sni=dearsail.com&type=xhttp&fp=qq##🇧🇬
-DROP duplicate :: vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@185.86.145.118:443?alpn=http%2F1.1%2Ch2&encryption=none&extra=%7B%22host%22%3A%22%22%2C%22path%22%3A%22%22%2C%22mode%22%3A%22%22%2C%22headers%22%3Anull%2C%22xPaddingBytes%22%3A%22100-1000%22%2C%22xPaddingObfsMode%22%3Afalse%2C%22xPaddingKey%22%3A%22%22%2C%22xPaddingHeader%22%3A%22%22%2C%22xPaddingPlacement%22%3A%22%22%2C%22xPaddingMethod%22%3A%22%22%2C%22uplinkHTTPMethod%22%3A%22%22%2C%22sessionIDPlacement%22%3A%22%22%2C%22sessionIDKey%22%3A%22%22%2C%22sessionIDTable%22%3A%22%22%2C%22sessionIDLength%22%3A%220%22%2C%22seqPlacement%22%3A%22%22%2C%22seqKey%22%3A%22%22%2C%22uplinkDataPlacement%22%3A%22%22%2C%22uplinkDataKey%22%3A%22%22%2C%22uplinkChunkSize%22%3A%220%22%2C%22noGRPCHeader%22%3Afalse%2C%22noSSEHeader%22%3Afalse%2C%22scMaxEachPostBytes%22%3A%221000000%22%2C%22scMinPostsIntervalMs%22%3A%2230%22%2C%22scMaxBufferedPosts%22%3A0%2C%22scStreamUpServerSecs%22%3A%220%22%2C%22serverMaxHeaderBytes%22%3A0%2C%22xmux%22%3A%7B%22maxConcurrency%22%3A%2216-32%22%2C%22maxConnections%22%3A%220%22%2C%22cMaxReuseTimes%22%3A%2264-128%22%2C%22hMaxRequestTimes%22%3A%220%22%2C%22hMaxReusableSecs%22%3A%220%22%2C%22hKeepAlivePeriod%22%3A0%7D%2C%22downloadSettings%22%3Anull%2C%22extra%22%3Anull%7D&host=dearsail.com&mode=auto&path=%2Fapi%2Fv1%2Fupload&security=tls&sni=dearsail.com&type=xhttp&fp=edge##🇧🇬
-DROP duplicate :: vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@185.86.145.118:443?alpn=http%2F1.1%2Ch2&encryption=none&extra=%7B%22host%22%3A%22%22%2C%22path%22%3A%22%22%2C%22mode%22%3A%22%22%2C%22headers%22%3Anull%2C%22xPaddingBytes%22%3A%22100-1000%22%2C%22xPaddingObfsMode%22%3Afalse%2C%22xPaddingKey%22%3A%22%22%2C%22xPaddingHeader%22%3A%22%22%2C%22xPaddingPlacement%22%3A%22%22%2C%22xPaddingMethod%22%3A%22%22%2C%22uplinkHTTPMethod%22%3A%22%22%2C%22sessionIDPlacement%22%3A%22%22%2C%22sessionIDKey%22%3A%22%22%2C%22sessionIDTable%22%3A%22%22%2C%22sessionIDLength%22%3A%220%22%2C%22seqPlacement%22%3A%22%22%2C%22seqKey%22%3A%22%22%2C%22uplinkDataPlacement%22%3A%22%22%2C%22uplinkDataKey%22%3A%22%22%2C%22uplinkChunkSize%22%3A%220%22%2C%22noGRPCHeader%22%3Afalse%2C%22noSSEHeader%22%3Afalse%2C%22scMaxEachPostBytes%22%3A%221000000%22%2C%22scMinPostsIntervalMs%22%3A%2230%22%2C%22scMaxBufferedPosts%22%3A0%2C%22scStreamUpServerSecs%22%3A%220%22%2C%22serverMaxHeaderBytes%22%3A0%2C%22xmux%22%3A%7B%22maxConcurrency%22%3A%2216-32%22%2C%22maxConnections%22%3A%220%22%2C%22cMaxReuseTimes%22%3A%2264-128%22%2C%22hMaxRequestTimes%22%3A%220%22%2C%22hMaxReusableSecs%22%3A%220%22%2C%22hKeepAlivePeriod%22%3A0%7D%2C%22downloadSettings%22%3Anull%2C%22extra%22%3Anull%7D&host=dearsail.com&mode=auto&path=%2Fapi%2Fv1%2Fupload&security=tls&sni=dearsail.com&type=xhttp&fp=safari##🇧🇬
-DROP duplicate :: vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@185.86.145.118:443?encryption=none&security=tls&sni=dearsail.com&type=xhttp&path=%2Fapi%2Fv1%2Fupload&host=dearsail.com&mode=auto&fp=edge##🇧🇬
+DROP duplicate :: vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@185.86.145.118:443?encryption=none&security=tls&sni=dearsail.com&type=xhttp&path=%2Fapi%2Fv1%2Fupload&host=dearsail.com&mode=auto&fp=chrome##🇧🇬
+DROP duplicate :: vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@slimelk.com:443?encryption=none&security=tls&sni=dearsail.com&type=xhttp&path=%2Fapi%2Fv1%2Fupload&host=dearsail.com&mode=auto&fp=android##🇧🇬
+DROP duplicate :: vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@slimelk.com:443?encryption=none&type=xhttp&security=tls&sni=dearsail.com&alpn=http%2F1.1%2Ch2&path=%2Fapi%2Fv1%2Fupload&host=dearsail.com&mode=auto&extra=%7B%22xmux%22%3A%7B%22cMaxReuseTimes%22%3A%2264-128%22%2C%22maxConcurrency%22%3A%2216-32%22%2C%22maxConnections%22%3A0%7D%2C%22xPaddingBytes%22%3A%22100-1000%22%2C%22scMaxEachPostBytes%22%3A1000000%2C%22scMinPostsIntervalMs%22%3A30%7D&fp=edge##🇧🇬
+DROP duplicate :: vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@slimelk.com:443?encryption=none&type=xhttp&security=tls&sni=dearsail.com&alpn=http%2F1.1%2Ch2&path=%2Fapi%2Fv1%2Fupload&host=dearsail.com&mode=auto&extra=%7B%22xmux%22%3A%7B%22cMaxReuseTimes%22%3A%2264-128%22%2C%22maxConcurrency%22%3A%2216-32%22%2C%22maxConnections%22%3A0%7D%2C%22xPaddingBytes%22%3A%22100-1000%22%2C%22scMaxEachPostBytes%22%3A1000000%2C%22scMinPostsIntervalMs%22%3A30%7D&fp=qq##🇧🇬
+DROP duplicate :: vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@slimelk.com:443?encryption=none&type=xhttp&security=tls&sni=dearsail.com&alpn=http%2F1.1%2Ch2&path=%2Fapi%2Fv1%2Fupload&host=dearsail.com&mode=auto&extra=%7B%22xmux%22%3A%7B%22cMaxReuseTimes%22%3A%2264-128%22%2C%22maxConcurrency%22%3A%2216-32%22%2C%22maxConnections%22%3A0%7D%2C%22xPaddingBytes%22%3A%22100-1000%22%2C%22scMaxEachPostBytes%22%3A1000000%2C%22scMinPostsIntervalMs%22%3A30%7D&fp=safari##🇧🇬
+DROP duplicate :: vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@185.86.145.118:443?alpn=http%252F1.1%252Ch2&encryption=none&extra=%257B%2522host%2522%253A%2522%2522%252C%2522path%2522%253A%2522%2522%252C%2522mode%2522%253A%2522%2522%252C%2522headers%2522%253Anull%252C%2522xPaddingBytes%2522%253A%2522100-1000%2522%252C%2522xPaddingObfsMode%2522%253Afalse%252C%2522xPaddingKey%2522%253A%2522%2522%252C%2522xPaddingHeader%2522%253A%2522%2522%252C%2522xPaddingPlacement%2522%253A%2522%2522%252C%2522xPaddingMethod%2522%253A%2522%2522%252C%2522uplinkHTTPMethod%2522%253A%2522%2522%252C%2522sessionIDPlacement%2522%253A%2522%2522%252C%2522sessionIDKey%2522%253A%2522%2522%252C%2522sessionIDTable%2522%253A%2522%2522%252C%2522sessionIDLength%2522%253A%25220%2522%252C%2522seqPlacement%2522%253A%2522%2522%252C%2522seqKey%2522%253A%2522%2522%252C%2522uplinkDataPlacement%2522%253A%2522%2522%252C%2522uplinkDataKey%2522%253A%2522%2522%252C%2522uplinkChunkSize%2522%253A%25220%2522%252C%2522noGRPCHeader%2522%253Afalse%252C%2522noSSEHeader%2522%253Afalse%252C%2522scMaxEachPostBytes%2522%253A%25221000000%2522%252C%2522scMinPostsIntervalMs%2522%253A%252230%2522%252C%2522scMaxBufferedPosts%2522%253A0%252C%2522scStreamUpServerSecs%2522%253A%25220%2522%252C%2522serverMaxHeaderBytes%2522%253A0%252C%2522xmux%2522%253A%257B%2522maxConcurrency%2522%253A%252216-32%2522%252C%2522maxConnections%2522%253A%25220%2522%252C%2522cMaxReuseTimes%2522%253A%252264-128%2522%252C%2522hMaxRequestTimes%2522%253A%25220%2522%252C%2522hMaxReusableSecs%2522%253A%25220%2522%252C%2522hKeepAlivePeriod%2522%253A0%257D%252C%2522downloadSettings%2522%253Anull%252C%2522extra%2522%253Anull%257D&host=dearsail.com&mode=auto&path=%252Fapi%252Fv1%252Fupload&security=tls&sni=dearsail.com&type=xhttp&fp=qq##🇧🇬
+DROP duplicate :: vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@185.86.145.118:443?alpn=http%2F1.1%2Ch2&encryption=none&extra=%7B%22host%22%3A%22%22%2C%22path%22%3A%22%22%2C%22mode%22%3A%22%22%2C%22headers%22%3Anull%2C%22xPaddingBytes%22%3A%22100-1000%22%2C%22xPaddingObfsMode%22%3Afalse%2C%22xPaddingKey%22%3A%22%22%2C%22xPaddingHeader%22%3A%22%22%2C%22xPaddingPlacement%22%3A%22%22%2C%22xPaddingMethod%22%3A%22%22%2C%22uplinkHTTPMethod%22%3A%22%22%2C%22sessionIDPlacement%22%3A%22%22%2C%22sessionIDKey%22%3A%22%22%2C%22sessionIDTable%22%3A%22%22%2C%22sessionIDLength%22%3A%220%22%2C%22seqPlacement%22%3A%22%22%2C%22seqKey%22%3A%22%22%2C%22uplinkDataPlacement%22%3A%22%22%2C%22uplinkDataKey%22%3A%22%22%2C%22uplinkChunkSize%22%3A%220%22%2C%22noGRPCHeader%22%3Afalse%2C%22noSSEHeader%22%3Afalse%2C%22scMaxEachPostBytes%22%3A%221000000%22%2C%22scMinPostsIntervalMs%22%3A%2230%22%2C%22scMaxBufferedPosts%22%3A0%2C%22scStreamUpServerSecs%22%3A%220%22%2C%22serverMaxHeaderBytes%22%3A0%2C%22xmux%22%3A%7B%22maxConcurrency%22%3A%2216-32%22%2C%22maxConnections%22%3A%220%22%2C%22cMaxReuseTimes%22%3A%2264-128%22%2C%22hMaxRequestTimes%22%3A%220%22%2C%22hMaxReusableSecs%22%3A%220%22%2C%22hKeepAlivePeriod%22%3A0%7D%2C%22downloadSettings%22%3Anull%2C%22extra%22%3Anull%7D&host=dearsail.com&mode=auto&path=%2Fapi%2Fv1%2Fupload&security=tls&sni=dearsail.com&type=xhttp&fp=chrome##🇧🇬
+DROP duplicate :: vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@185.86.145.118:443?alpn=http%2F1.1%2Ch2&encryption=none&extra=%7B%22host%22%3A%22%22%2C%22path%22%3A%22%22%2C%22mode%22%3A%22%22%2C%22headers%22%3Anull%2C%22xPaddingBytes%22%3A%22100-1000%22%2C%22xPaddingObfsMode%22%3Afalse%2C%22xPaddingKey%22%3A%22%22%2C%22xPaddingHeader%22%3A%22%22%2C%22xPaddingPlacement%22%3A%22%22%2C%22xPaddingMethod%22%3A%22%22%2C%22uplinkHTTPMethod%22%3A%22%22%2C%22sessionIDPlacement%22%3A%22%22%2C%22sessionIDKey%22%3A%22%22%2C%22sessionIDTable%22%3A%22%22%2C%22sessionIDLength%22%3A%220%22%2C%22seqPlacement%22%3A%22%22%2C%22seqKey%22%3A%22%22%2C%22uplinkDataPlacement%22%3A%22%22%2C%22uplinkDataKey%22%3A%22%22%2C%22uplinkChunkSize%22%3A%220%22%2C%22noGRPCHeader%22%3Afalse%2C%22noSSEHeader%22%3Afalse%2C%22scMaxEachPostBytes%22%3A%221000000%22%2C%22scMinPostsIntervalMs%22%3A%2230%22%2C%22scMaxBufferedPosts%22%3A0%2C%22scStreamUpServerSecs%22%3A%220%22%2C%22serverMaxHeaderBytes%22%3A0%2C%22xmux%22%3A%7B%22maxConcurrency%22%3A%2216-32%22%2C%22maxConnections%22%3A%220%22%2C%22cMaxReuseTimes%22%3A%2264-128%22%2C%22hMaxRequestTimes%22%3A%220%22%2C%22hMaxReusableSecs%22%3A%220%22%2C%22hKeepAlivePeriod%22%3A0%7D%2C%22downloadSettings%22%3Anull%2C%22extra%22%3Anull%7D&host=dearsail.com&mode=auto&path=%2Fapi%2Fv1%2Fupload&security=tls&sni=dearsail.com&type=xhttp&fp=ios##🇧🇬
+DROP duplicate :: vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@185.86.145.118:443?encryption=none&extra=null&host=dearsail.com&mode=auto&path=%252Fapi%252Fv1%252Fupload&security=tls&sni=dearsail.com&type=xhttp&fp=safari##🇧🇬
+DROP duplicate :: vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@185.86.145.118:443?encryption=none&security=tls&sni=dearsail.com&type=xhttp&path=%2Fapi%2Fv1%2Fupload&host=dearsail.com&mode=auto&fp=firefox##🇧🇬
+DROP duplicate :: vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@185.86.145.118:443?encryption=none&security=tls&sni=dearsail.com&type=xhttp&path=%2Fapi%2Fv1%2Fupload&host=dearsail.com&mode=auto&fp=ios##🇧🇬
 DROP duplicate :: vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@185.86.145.118:443?encryption=none&security=tls&sni=dearsail.com&type=xhttp&path=%2Fapi%2Fv1%2Fupload&host=dearsail.com&mode=auto&fp=qq##🇧🇬
-DROP duplicate :: vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@slimelk.com:443?mode=auto&path=%2Fapi%2Fv1%2Fupload&security=tls&alpn=http%2F1.1%2Ch2&encryption=none&extra=%7B%22xmux%22%3A%7B%22cMaxReuseTimes%22%3A%2264-128%22%2C%22maxConcurrency%22%3A%2216-32%22%2C%22maxConnections%22%3A0%7D%2C%22xPaddingBytes%22%3A%22100-1000%22%2C%22scMaxEachPostBytes%22%3A1000000%2C%22scMinPostsIntervalMs%22%3A30%7D&insecure=0&host=dearsail.com&type=xhttp&allowInsecure=0&sni=dearsail.com&fp=qq##🇧🇬
+DROP duplicate :: vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@slimelk.com:443?encryption=none&security=tls&sni=dearsail.com&type=xhttp&path=%2Fapi%2Fv1%2Fupload&host=dearsail.com&mode=auto&fp=firefox##🇧🇬
+DROP duplicate :: vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@slimelk.com:443?encryption=none&security=tls&sni=dearsail.com&type=xhttp&path=%2Fapi%2Fv1%2Fupload&host=dearsail.com&mode=auto&fp=qq##🇧🇬
+DROP duplicate :: vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@185.86.145.118:443?alpn=http%252F1.1%252Ch2&encryption=none&extra=%257B%2522host%2522%253A%2522%2522%252C%2522path%2522%253A%2522%2522%252C%2522mode%2522%253A%2522%2522%252C%2522headers%2522%253Anull%252C%2522xPaddingBytes%2522%253A%2522100-1000%2522%252C%2522xPaddingObfsMode%2522%253Afalse%252C%2522xPaddingKey%2522%253A%2522%2522%252C%2522xPaddingHeader%2522%253A%2522%2522%252C%2522xPaddingPlacement%2522%253A%2522%2522%252C%2522xPaddingMethod%2522%253A%2522%2522%252C%2522uplinkHTTPMethod%2522%253A%2522%2522%252C%2522sessionIDPlacement%2522%253A%2522%2522%252C%2522sessionIDKey%2522%253A%2522%2522%252C%2522sessionIDTable%2522%253A%2522%2522%252C%2522sessionIDLength%2522%253A%25220%2522%252C%2522seqPlacement%2522%253A%2522%2522%252C%2522seqKey%2522%253A%2522%2522%252C%2522uplinkDataPlacement%2522%253A%2522%2522%252C%2522uplinkDataKey%2522%253A%2522%2522%252C%2522uplinkChunkSize%2522%253A%25220%2522%252C%2522noGRPCHeader%2522%253Afalse%252C%2522noSSEHeader%2522%253Afalse%252C%2522scMaxEachPostBytes%2522%253A%25221000000%2522%252C%2522scMinPostsIntervalMs%2522%253A%252230%2522%252C%2522scMaxBufferedPosts%2522%253A0%252C%2522scStreamUpServerSecs%2522%253A%25220%2522%252C%2522serverMaxHeaderBytes%2522%253A0%252C%2522xmux%2522%253A%257B%2522maxConcurrency%2522%253A%252216-32%2522%252C%2522maxConnections%2522%253A%25220%2522%252C%2522cMaxReuseTimes%2522%253A%252264-128%2522%252C%2522hMaxRequestTimes%2522%253A%25220%2522%252C%2522hMaxReusableSecs%2522%253A%25220%2522%252C%2522hKeepAlivePeriod%2522%253A0%257D%252C%2522downloadSettings%2522%253Anull%252C%2522extra%2522%253Anull%257D&host=dearsail.com&mode=auto&path=%252Fapi%252Fv1%252Fupload&security=tls&sni=dearsail.com&type=xhttp&fp=ios##🇧🇬
+DROP duplicate :: vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@185.86.145.118:443?alpn=http%2F1.1%2Ch2&encryption=none&extra=%7B%22host%22%3A%22%22%2C%22path%22%3A%22%22%2C%22mode%22%3A%22%22%2C%22headers%22%3Anull%2C%22xPaddingBytes%22%3A%22100-1000%22%2C%22xPaddingObfsMode%22%3Afalse%2C%22xPaddingKey%22%3A%22%22%2C%22xPaddingHeader%22%3A%22%22%2C%22xPaddingPlacement%22%3A%22%22%2C%22xPaddingMethod%22%3A%22%22%2C%22uplinkHTTPMethod%22%3A%22%22%2C%22sessionIDPlacement%22%3A%22%22%2C%22sessionIDKey%22%3A%22%22%2C%22sessionIDTable%22%3A%22%22%2C%22sessionIDLength%22%3A%220%22%2C%22seqPlacement%22%3A%22%22%2C%22seqKey%22%3A%22%22%2C%22uplinkDataPlacement%22%3A%22%22%2C%22uplinkDataKey%22%3A%22%22%2C%22uplinkChunkSize%22%3A%220%22%2C%22noGRPCHeader%22%3Afalse%2C%22noSSEHeader%22%3Afalse%2C%22scMaxEachPostBytes%22%3A%221000000%22%2C%22scMinPostsIntervalMs%22%3A%2230%22%2C%22scMaxBufferedPosts%22%3A0%2C%22scStreamUpServerSecs%22%3A%220%22%2C%22serverMaxHeaderBytes%22%3A0%2C%22xmux%22%3A%7B%22maxConcurrency%22%3A%2216-32%22%2C%22maxConnections%22%3A%220%22%2C%22cMaxReuseTimes%22%3A%2264-128%22%2C%22hMaxRequestTimes%22%3A%220%22%2C%22hMaxReusableSecs%22%3A%220%22%2C%22hKeepAlivePeriod%22%3A0%7D%2C%22downloadSettings%22%3Anull%2C%22extra%22%3Anull%7D&host=dearsail.com&mode=auto&path=%2Fapi%2Fv1%2Fupload&security=tls&sni=dearsail.com&type=xhttp&fp=qq##🇧🇬
+DROP duplicate :: vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@185.86.145.118:443?encryption=none&extra=null&host=dearsail.com&mode=auto&path=%252Fapi%252Fv1%252Fupload&security=tls&sni=dearsail.com&type=xhttp&fp=chrome##🇧🇬
+DROP duplicate :: vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@185.86.145.118:443?encryption=none&extra=null&host=dearsail.com&mode=auto&path=%252Fapi%252Fv1%252Fupload&security=tls&sni=dearsail.com&type=xhttp&fp=firefox##🇧🇬
+DROP duplicate :: vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@185.86.145.118:443?encryption=none&security=tls&sni=dearsail.com&type=xhttp&path=%2Fapi%2Fv1%2Fupload&host=dearsail.com&mode=auto&fp=edge##🇧🇬
+DROP duplicate :: vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@slimelk.com:443?encryption=none&security=tls&sni=dearsail.com&type=xhttp&path=%2Fapi%2Fv1%2Fupload&host=dearsail.com&mode=auto&fp=ios##🇧🇬
+DROP duplicate :: vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@slimelk.com:443?encryption=none&type=xhttp&security=tls&sni=dearsail.com&alpn=http%2F1.1%2Ch2&path=%2Fapi%2Fv1%2Fupload&host=dearsail.com&mode=auto&extra=%7B%22xmux%22%3A%7B%22cMaxReuseTimes%22%3A%2264-128%22%2C%22maxConcurrency%22%3A%2216-32%22%2C%22maxConnections%22%3A0%7D%2C%22xPaddingBytes%22%3A%22100-1000%22%2C%22scMaxEachPostBytes%22%3A1000000%2C%22scMinPostsIntervalMs%22%3A30%7D&fp=firefox##🇧🇬
 DROP unsupported/blocked :: #profile-update-interval: 1
 DROP unsupported/blocked :: #profile-title: 👻GhostVPN
 DROP unsupported/blocked :: #support-url: https://t.me/GhostVpn_Support_Bot
@@ -554,43 +559,70 @@ DROP unsupported/blocked :: #profile-web-page-url: https://t.me/GhostVpn_net
 DROP unsupported/blocked :: #announce: base64:8J+RuyBHaG9zdFZQTiAtINCR0YvRgdGC0YDRi9C5INC4INCd0LDQtNGR0LbQvdGL0Lkg0JLQn9CdCuKciO+4jyDQotC10LvQtdCz0YDQsNC8OiBAR2hvc3RWcG5fbmV0
 DROP unsupported/blocked :: # profile-title: 🏳️ БЕЛЫЕ СПИСКИ 🏳️ WHITE LISTS | CIDR | Полная • Full
 DROP unsupported/blocked :: # profile-update-interval: 1
-DROP unsupported/blocked :: # Date/Time: 2026-12-19 / 06:10 (Moscow)
-DROP unsupported/blocked :: # Количество: 65
+DROP unsupported/blocked :: # Date/Time: 2026-12-19 / 18:35 (Moscow)
+DROP unsupported/blocked :: # Количество: 76
 DROP unsupported/blocked :: # For more info and VPN-configs - visit: www.github.com/igareck/vpn-configs-for-russia
-DROP duplicate :: vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@185.86.145.118:443?alpn=http%2F1.1%2Ch2&encryption=none&extra=%7B%22host%22%3A%22%22%2C%22path%22%3A%22%22%2C%22mode%22%3A%22%22%2C%22headers%22%3Anull%2C%22xPaddingBytes%22%3A%22100-1000%22%2C%22xPaddingObfsMode%22%3Afalse%2C%22xPaddingKey%22%3A%22%22%2C%22xPaddingHeader%22%3A%22%22%2C%22xPaddingPlacement%22%3A%22%22%2C%22xPaddingMethod%22%3A%22%22%2C%22uplinkHTTPMethod%22%3A%22%22%2C%22sessionIDPlacement%22%3A%22%22%2C%22sessionIDKey%22%3A%22%22%2C%22sessionIDTable%22%3A%22%22%2C%22sessionIDLength%22%3A%220%22%2C%22seqPlacement%22%3A%22%22%2C%22seqKey%22%3A%22%22%2C%22uplinkDataPlacement%22%3A%22%22%2C%22uplinkDataKey%22%3A%22%22%2C%22uplinkChunkSize%22%3A%220%22%2C%22noGRPCHeader%22%3Afalse%2C%22noSSEHeader%22%3Afalse%2C%22scMaxEachPostBytes%22%3A%221000000%22%2C%22scMinPostsIntervalMs%22%3A%2230%22%2C%22scMaxBufferedPosts%22%3A0%2C%22scStreamUpServerSecs%22%3A%220%22%2C%22serverMaxHeaderBytes%22%3A0%2C%22xmux%22%3A%7B%22maxConcurrency%22%3A%2216-32%22%2C%22maxConnections%22%3A%220%22%2C%22cMaxReuseTimes%22%3A%2264-128%22%2C%22hMaxRequestTimes%22%3A%220%22%2C%22hMaxReusableSecs%22%3A%220%22%2C%22hKeepAlivePeriod%22%3A0%7D%2C%22downloadSettings%22%3Anull%2C%22extra%22%3Anull%7D&host=dearsail.com&mode=auto&path=%2Fapi%2Fv1%2Fupload&security=tls&sni=dearsail.com&type=xhttp&fp=chrome##🇧🇬
-DROP duplicate :: vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@185.86.145.118:443?encryption=none&security=tls&sni=dearsail.com&type=xhttp&path=%2Fapi%2Fv1%2Fupload&host=dearsail.com&mode=auto&fp=safari##🇧🇬
-DROP duplicate :: vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@slimelk.com:443?mode=auto&path=%2Fapi%2Fv1%2Fupload&security=tls&alpn=http%2F1.1%2Ch2&encryption=none&extra=%7B%22xmux%22%3A%7B%22cMaxReuseTimes%22%3A%2264-128%22%2C%22maxConcurrency%22%3A%2216-32%22%2C%22maxConnections%22%3A0%7D%2C%22xPaddingBytes%22%3A%22100-1000%22%2C%22scMaxEachPostBytes%22%3A1000000%2C%22scMinPostsIntervalMs%22%3A30%7D&insecure=0&host=dearsail.com&type=xhttp&allowInsecure=0&sni=dearsail.com&fp=android##🇧🇬
-DROP duplicate :: vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@slimelk.com:443?mode=auto&path=%2Fapi%2Fv1%2Fupload&security=tls&alpn=http%2F1.1%2Ch2&encryption=none&extra=%7B%22xmux%22%3A%7B%22cMaxReuseTimes%22%3A%2264-128%22%2C%22maxConcurrency%22%3A%2216-32%22%2C%22maxConnections%22%3A0%7D%2C%22xPaddingBytes%22%3A%22100-1000%22%2C%22scMaxEachPostBytes%22%3A1000000%2C%22scMinPostsIntervalMs%22%3A30%7D&insecure=0&host=dearsail.com&type=xhttp&allowInsecure=0&sni=dearsail.com&fp=edge##🇧🇬
-DROP duplicate :: vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@slimelk.com:443?mode=auto&path=%2Fapi%2Fv1%2Fupload&security=tls&alpn=http%2F1.1%2Ch2&encryption=none&extra=%7B%22xmux%22%3A%7B%22cMaxReuseTimes%22%3A%2264-128%22%2C%22maxConcurrency%22%3A%2216-32%22%2C%22maxConnections%22%3A0%7D%2C%22xPaddingBytes%22%3A%22100-1000%22%2C%22scMaxEachPostBytes%22%3A1000000%2C%22scMinPostsIntervalMs%22%3A30%7D&insecure=0&host=dearsail.com&type=xhttp&allowInsecure=0&sni=dearsail.com&fp=ios##🇧🇬
-DROP duplicate :: vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@185.86.145.118:443?alpn=http%252F1.1%252Ch2&encryption=none&extra=%257B%2522host%2522%253A%2522%2522%252C%2522path%2522%253A%2522%2522%252C%2522mode%2522%253A%2522%2522%252C%2522headers%2522%253Anull%252C%2522xPaddingBytes%2522%253A%2522100-1000%2522%252C%2522xPaddingObfsMode%2522%253Afalse%252C%2522xPaddingKey%2522%253A%2522%2522%252C%2522xPaddingHeader%2522%253A%2522%2522%252C%2522xPaddingPlacement%2522%253A%2522%2522%252C%2522xPaddingMethod%2522%253A%2522%2522%252C%2522uplinkHTTPMethod%2522%253A%2522%2522%252C%2522sessionIDPlacement%2522%253A%2522%2522%252C%2522sessionIDKey%2522%253A%2522%2522%252C%2522sessionIDTable%2522%253A%2522%2522%252C%2522sessionIDLength%2522%253A%25220%2522%252C%2522seqPlacement%2522%253A%2522%2522%252C%2522seqKey%2522%253A%2522%2522%252C%2522uplinkDataPlacement%2522%253A%2522%2522%252C%2522uplinkDataKey%2522%253A%2522%2522%252C%2522uplinkChunkSize%2522%253A%25220%2522%252C%2522noGRPCHeader%2522%253Afalse%252C%2522noSSEHeader%2522%253Afalse%252C%2522scMaxEachPostBytes%2522%253A%25221000000%2522%252C%2522scMinPostsIntervalMs%2522%253A%252230%2522%252C%2522scMaxBufferedPosts%2522%253A0%252C%2522scStreamUpServerSecs%2522%253A%25220%2522%252C%2522serverMaxHeaderBytes%2522%253A0%252C%2522xmux%2522%253A%257B%2522maxConcurrency%2522%253A%252216-32%2522%252C%2522maxConnections%2522%253A%25220%2522%252C%2522cMaxReuseTimes%2522%253A%252264-128%2522%252C%2522hMaxRequestTimes%2522%253A%25220%2522%252C%2522hMaxReusableSecs%2522%253A%25220%2522%252C%2522hKeepAlivePeriod%2522%253A0%257D%252C%2522downloadSettings%2522%253Anull%252C%2522extra%2522%253Anull%257D&host=dearsail.com&mode=auto&path=%252Fapi%252Fv1%252Fupload&security=tls&sni=dearsail.com&type=xhttp&fp=edge##🇧🇬
-DROP duplicate :: vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@185.86.145.118:443?alpn=http%252F1.1%252Ch2&encryption=none&extra=%257B%2522host%2522%253A%2522%2522%252C%2522path%2522%253A%2522%2522%252C%2522mode%2522%253A%2522%2522%252C%2522headers%2522%253Anull%252C%2522xPaddingBytes%2522%253A%2522100-1000%2522%252C%2522xPaddingObfsMode%2522%253Afalse%252C%2522xPaddingKey%2522%253A%2522%2522%252C%2522xPaddingHeader%2522%253A%2522%2522%252C%2522xPaddingPlacement%2522%253A%2522%2522%252C%2522xPaddingMethod%2522%253A%2522%2522%252C%2522uplinkHTTPMethod%2522%253A%2522%2522%252C%2522sessionIDPlacement%2522%253A%2522%2522%252C%2522sessionIDKey%2522%253A%2522%2522%252C%2522sessionIDTable%2522%253A%2522%2522%252C%2522sessionIDLength%2522%253A%25220%2522%252C%2522seqPlacement%2522%253A%2522%2522%252C%2522seqKey%2522%253A%2522%2522%252C%2522uplinkDataPlacement%2522%253A%2522%2522%252C%2522uplinkDataKey%2522%253A%2522%2522%252C%2522uplinkChunkSize%2522%253A%25220%2522%252C%2522noGRPCHeader%2522%253Afalse%252C%2522noSSEHeader%2522%253Afalse%252C%2522scMaxEachPostBytes%2522%253A%25221000000%2522%252C%2522scMinPostsIntervalMs%2522%253A%252230%2522%252C%2522scMaxBufferedPosts%2522%253A0%252C%2522scStreamUpServerSecs%2522%253A%25220%2522%252C%2522serverMaxHeaderBytes%2522%253A0%252C%2522xmux%2522%253A%257B%2522maxConcurrency%2522%253A%252216-32%2522%252C%2522maxConnections%2522%253A%25220%2522%252C%2522cMaxReuseTimes%2522%253A%252264-128%2522%252C%2522hMaxRequestTimes%2522%253A%25220%2522%252C%2522hMaxReusableSecs%2522%253A%25220%2522%252C%2522hKeepAlivePeriod%2522%253A0%257D%252C%2522downloadSettings%2522%253Anull%252C%2522extra%2522%253Anull%257D&host=dearsail.com&mode=auto&path=%252Fapi%252Fv1%252Fupload&security=tls&sni=dearsail.com&type=xhttp&fp=ios##🇧🇬
-DROP duplicate :: vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@185.86.145.118:443?alpn=http%2F1.1%2Ch2&encryption=none&extra=%7B%22host%22%3A%22%22%2C%22path%22%3A%22%22%2C%22mode%22%3A%22%22%2C%22headers%22%3Anull%2C%22xPaddingBytes%22%3A%22100-1000%22%2C%22xPaddingObfsMode%22%3Afalse%2C%22xPaddingKey%22%3A%22%22%2C%22xPaddingHeader%22%3A%22%22%2C%22xPaddingPlacement%22%3A%22%22%2C%22xPaddingMethod%22%3A%22%22%2C%22uplinkHTTPMethod%22%3A%22%22%2C%22sessionIDPlacement%22%3A%22%22%2C%22sessionIDKey%22%3A%22%22%2C%22sessionIDTable%22%3A%22%22%2C%22sessionIDLength%22%3A%220%22%2C%22seqPlacement%22%3A%22%22%2C%22seqKey%22%3A%22%22%2C%22uplinkDataPlacement%22%3A%22%22%2C%22uplinkDataKey%22%3A%22%22%2C%22uplinkChunkSize%22%3A%220%22%2C%22noGRPCHeader%22%3Afalse%2C%22noSSEHeader%22%3Afalse%2C%22scMaxEachPostBytes%22%3A%221000000%22%2C%22scMinPostsIntervalMs%22%3A%2230%22%2C%22scMaxBufferedPosts%22%3A0%2C%22scStreamUpServerSecs%22%3A%220%22%2C%22serverMaxHeaderBytes%22%3A0%2C%22xmux%22%3A%7B%22maxConcurrency%22%3A%2216-32%22%2C%22maxConnections%22%3A%220%22%2C%22cMaxReuseTimes%22%3A%2264-128%22%2C%22hMaxRequestTimes%22%3A%220%22%2C%22hMaxReusableSecs%22%3A%220%22%2C%22hKeepAlivePeriod%22%3A0%7D%2C%22downloadSettings%22%3Anull%2C%22extra%22%3Anull%7D&host=dearsail.com&mode=auto&path=%2Fapi%2Fv1%2Fupload&security=tls&sni=dearsail.com&type=xhttp&fp=ios##🇧🇬
-DROP duplicate :: vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@185.86.145.118:443?encryption=none&extra=null&host=dearsail.com&mode=auto&path=%252Fapi%252Fv1%252Fupload&security=tls&sni=dearsail.com&type=xhttp&fp=firefox##🇧🇬
-DROP duplicate :: vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@185.86.145.118:443?encryption=none&security=tls&sni=dearsail.com&type=xhttp&path=%2Fapi%2Fv1%2Fupload&host=dearsail.com&mode=auto&fp=chrome##🇧🇬
+DROP duplicate :: vless://5e491620-2c31-4b1e-81c7-f3e8bf2d557e@66.90.96.20:443?security=tls&sni=5e491620.wezen.download&alpn=h2&type=xhttp&path=%2F&mode=auto&fp=android##.𖥔
+DROP duplicate :: vless://5e491620-2c31-4b1e-81c7-f3e8bf2d557e@66.90.96.20:443?security=tls&sni=5e491620.wezen.download&alpn=h2&type=xhttp&path=%2F&mode=auto&fp=chrome##.𖥔
+DROP duplicate :: vless://5e491620-2c31-4b1e-81c7-f3e8bf2d557e@66.90.96.20:443?security=tls&sni=5e491620.wezen.download&alpn=h2&type=xhttp&path=%2F&mode=auto&fp=edge##.𖥔
+DROP duplicate :: vless://5e491620-2c31-4b1e-81c7-f3e8bf2d557e@66.90.96.20:443?security=tls&sni=5e491620.wezen.download&alpn=h2&type=xhttp&path=%2F&mode=auto&fp=safari##.𖥔
+DROP duplicate :: vless://f8d52ece-fad4-478d-875d-df6eed3befa7@r8.pythonmakemigreat.wiki:443?type=xhttp&security=reality&encryption=none&sni=cdn.study.golangwikito.cfd&path=%2F&pbk=QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI&mode=packet-up&extra=%7B++%22xPaddingBytes%22%3A+%22100-500%22%2C++%22scMaxEachPostBytes%22%3A+%22500000-1000000%22%2C++%22scMinPostsIntervalMs%22%3A+%2220-40%22%2C++%22scMaxBufferedPosts%22%3A+10%2C++%22xmux%22%3A+%7B++++%22maxConnections%22%3A+%223%22++%7D%7D&fp=android##.𖥔
+DROP duplicate :: vless://f8d52ece-fad4-478d-875d-df6eed3befa7@r8.pythonmakemigreat.wiki:443?type=xhttp&security=reality&encryption=none&sni=cdn.study.golangwikito.cfd&path=%2F&pbk=QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI&mode=packet-up&extra=%7B++%22xPaddingBytes%22%3A+%22100-500%22%2C++%22scMaxEachPostBytes%22%3A+%22500000-1000000%22%2C++%22scMinPostsIntervalMs%22%3A+%2220-40%22%2C++%22scMaxBufferedPosts%22%3A+10%2C++%22xmux%22%3A+%7B++++%22maxConnections%22%3A+%223%22++%7D%7D&fp=chrome##.𖥔
+DROP duplicate :: vless://f8d52ece-fad4-478d-875d-df6eed3befa7@r8.pythonmakemigreat.wiki:443?type=xhttp&security=reality&encryption=none&sni=cdn.study.golangwikito.cfd&path=%2F&pbk=QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI&mode=packet-up&extra=%7B++%22xPaddingBytes%22%3A+%22100-500%22%2C++%22scMaxEachPostBytes%22%3A+%22500000-1000000%22%2C++%22scMinPostsIntervalMs%22%3A+%2220-40%22%2C++%22scMaxBufferedPosts%22%3A+10%2C++%22xmux%22%3A+%7B++++%22maxConnections%22%3A+%223%22++%7D%7D&fp=edge##.𖥔
+DROP duplicate :: vless://f8d52ece-fad4-478d-875d-df6eed3befa7@r8.pythonmakemigreat.wiki:443?type=xhttp&security=reality&encryption=none&sni=cdn.study.golangwikito.cfd&path=%2F&pbk=QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI&mode=packet-up&extra=%7B++%22xPaddingBytes%22%3A+%22100-500%22%2C++%22scMaxEachPostBytes%22%3A+%22500000-1000000%22%2C++%22scMinPostsIntervalMs%22%3A+%2220-40%22%2C++%22scMaxBufferedPosts%22%3A+10%2C++%22xmux%22%3A+%7B++++%22maxConnections%22%3A+%223%22++%7D%7D&fp=firefox##.𖥔
+DROP duplicate :: vless://bc91db10-1fa1-4af2-8210-19f289214eb1@176.109.108.159:443?flow=xtls-rprx-vision&security=reality&sni=by2.nfnpx.online&pbk=1oH_VauTGwZz_0J3ccHdhaQGpLkud-V4daxC0KASLD8&sid=105c8ced5e3ffd65&fp=firefox##🇧🇾
+DROP duplicate :: vless://bc91db10-1fa1-4af2-8210-19f289214eb1@176.109.108.159:443?flow=xtls-rprx-vision&security=reality&sni=by2.nfnpx.online&pbk=1oH_VauTGwZz_0J3ccHdhaQGpLkud-V4daxC0KASLD8&sid=105c8ced5e3ffd65&fp=android##🇧🇾
+DROP duplicate :: vless://bc91db10-1fa1-4af2-8210-19f289214eb1@176.109.108.159:443?flow=xtls-rprx-vision&security=reality&sni=by2.nfnpx.online&pbk=1oH_VauTGwZz_0J3ccHdhaQGpLkud-V4daxC0KASLD8&sid=105c8ced5e3ffd65&fp=edge##🇧🇾
+DROP duplicate :: vless://bc91db10-1fa1-4af2-8210-19f289214eb1@176.109.108.159:443?flow=xtls-rprx-vision&security=reality&sni=by2.nfnpx.online&pbk=1oH_VauTGwZz_0J3ccHdhaQGpLkud-V4daxC0KASLD8&sid=105c8ced5e3ffd65&fp=qq##🇧🇾
 DROP duplicate :: vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@185.86.145.118:443?alpn=http%252F1.1%252Ch2&encryption=none&extra=%257B%2522host%2522%253A%2522%2522%252C%2522path%2522%253A%2522%2522%252C%2522mode%2522%253A%2522%2522%252C%2522headers%2522%253Anull%252C%2522xPaddingBytes%2522%253A%2522100-1000%2522%252C%2522xPaddingObfsMode%2522%253Afalse%252C%2522xPaddingKey%2522%253A%2522%2522%252C%2522xPaddingHeader%2522%253A%2522%2522%252C%2522xPaddingPlacement%2522%253A%2522%2522%252C%2522xPaddingMethod%2522%253A%2522%2522%252C%2522uplinkHTTPMethod%2522%253A%2522%2522%252C%2522sessionIDPlacement%2522%253A%2522%2522%252C%2522sessionIDKey%2522%253A%2522%2522%252C%2522sessionIDTable%2522%253A%2522%2522%252C%2522sessionIDLength%2522%253A%25220%2522%252C%2522seqPlacement%2522%253A%2522%2522%252C%2522seqKey%2522%253A%2522%2522%252C%2522uplinkDataPlacement%2522%253A%2522%2522%252C%2522uplinkDataKey%2522%253A%2522%2522%252C%2522uplinkChunkSize%2522%253A%25220%2522%252C%2522noGRPCHeader%2522%253Afalse%252C%2522noSSEHeader%2522%253Afalse%252C%2522scMaxEachPostBytes%2522%253A%25221000000%2522%252C%2522scMinPostsIntervalMs%2522%253A%252230%2522%252C%2522scMaxBufferedPosts%2522%253A0%252C%2522scStreamUpServerSecs%2522%253A%25220%2522%252C%2522serverMaxHeaderBytes%2522%253A0%252C%2522xmux%2522%253A%257B%2522maxConcurrency%2522%253A%252216-32%2522%252C%2522maxConnections%2522%253A%25220%2522%252C%2522cMaxReuseTimes%2522%253A%252264-128%2522%252C%2522hMaxRequestTimes%2522%253A%25220%2522%252C%2522hMaxReusableSecs%2522%253A%25220%2522%252C%2522hKeepAlivePeriod%2522%253A0%257D%252C%2522downloadSettings%2522%253Anull%252C%2522extra%2522%253Anull%257D&host=dearsail.com&mode=auto&path=%252Fapi%252Fv1%252Fupload&security=tls&sni=dearsail.com&type=xhttp&fp=android##🇧🇬
-DROP duplicate :: vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@185.86.145.118:443?alpn=http%252F1.1%252Ch2&encryption=none&extra=%257B%2522host%2522%253A%2522%2522%252C%2522path%2522%253A%2522%2522%252C%2522mode%2522%253A%2522%2522%252C%2522headers%2522%253Anull%252C%2522xPaddingBytes%2522%253A%2522100-1000%2522%252C%2522xPaddingObfsMode%2522%253Afalse%252C%2522xPaddingKey%2522%253A%2522%2522%252C%2522xPaddingHeader%2522%253A%2522%2522%252C%2522xPaddingPlacement%2522%253A%2522%2522%252C%2522xPaddingMethod%2522%253A%2522%2522%252C%2522uplinkHTTPMethod%2522%253A%2522%2522%252C%2522sessionIDPlacement%2522%253A%2522%2522%252C%2522sessionIDKey%2522%253A%2522%2522%252C%2522sessionIDTable%2522%253A%2522%2522%252C%2522sessionIDLength%2522%253A%25220%2522%252C%2522seqPlacement%2522%253A%2522%2522%252C%2522seqKey%2522%253A%2522%2522%252C%2522uplinkDataPlacement%2522%253A%2522%2522%252C%2522uplinkDataKey%2522%253A%2522%2522%252C%2522uplinkChunkSize%2522%253A%25220%2522%252C%2522noGRPCHeader%2522%253Afalse%252C%2522noSSEHeader%2522%253Afalse%252C%2522scMaxEachPostBytes%2522%253A%25221000000%2522%252C%2522scMinPostsIntervalMs%2522%253A%252230%2522%252C%2522scMaxBufferedPosts%2522%253A0%252C%2522scStreamUpServerSecs%2522%253A%25220%2522%252C%2522serverMaxHeaderBytes%2522%253A0%252C%2522xmux%2522%253A%257B%2522maxConcurrency%2522%253A%252216-32%2522%252C%2522maxConnections%2522%253A%25220%2522%252C%2522cMaxReuseTimes%2522%253A%252264-128%2522%252C%2522hMaxRequestTimes%2522%253A%25220%2522%252C%2522hMaxReusableSecs%2522%253A%25220%2522%252C%2522hKeepAlivePeriod%2522%253A0%257D%252C%2522downloadSettings%2522%253Anull%252C%2522extra%2522%253Anull%257D&host=dearsail.com&mode=auto&path=%252Fapi%252Fv1%252Fupload&security=tls&sni=dearsail.com&type=xhttp&fp=firefox##🇧🇬
-DROP duplicate :: vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@185.86.145.118:443?encryption=none&extra=null&host=dearsail.com&mode=auto&path=%252Fapi%252Fv1%252Fupload&security=tls&sni=dearsail.com&type=xhttp&fp=android##🇧🇬
-DROP duplicate :: vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@185.86.145.118:443?encryption=none&extra=null&host=dearsail.com&mode=auto&path=%252Fapi%252Fv1%252Fupload&security=tls&sni=dearsail.com&type=xhttp&fp=chrome##🇧🇬
+DROP duplicate :: vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@185.86.145.118:443?alpn=http%252F1.1%252Ch2&encryption=none&extra=%257B%2522host%2522%253A%2522%2522%252C%2522path%2522%253A%2522%2522%252C%2522mode%2522%253A%2522%2522%252C%2522headers%2522%253Anull%252C%2522xPaddingBytes%2522%253A%2522100-1000%2522%252C%2522xPaddingObfsMode%2522%253Afalse%252C%2522xPaddingKey%2522%253A%2522%2522%252C%2522xPaddingHeader%2522%253A%2522%2522%252C%2522xPaddingPlacement%2522%253A%2522%2522%252C%2522xPaddingMethod%2522%253A%2522%2522%252C%2522uplinkHTTPMethod%2522%253A%2522%2522%252C%2522sessionIDPlacement%2522%253A%2522%2522%252C%2522sessionIDKey%2522%253A%2522%2522%252C%2522sessionIDTable%2522%253A%2522%2522%252C%2522sessionIDLength%2522%253A%25220%2522%252C%2522seqPlacement%2522%253A%2522%2522%252C%2522seqKey%2522%253A%2522%2522%252C%2522uplinkDataPlacement%2522%253A%2522%2522%252C%2522uplinkDataKey%2522%253A%2522%2522%252C%2522uplinkChunkSize%2522%253A%25220%2522%252C%2522noGRPCHeader%2522%253Afalse%252C%2522noSSEHeader%2522%253Afalse%252C%2522scMaxEachPostBytes%2522%253A%25221000000%2522%252C%2522scMinPostsIntervalMs%2522%253A%252230%2522%252C%2522scMaxBufferedPosts%2522%253A0%252C%2522scStreamUpServerSecs%2522%253A%25220%2522%252C%2522serverMaxHeaderBytes%2522%253A0%252C%2522xmux%2522%253A%257B%2522maxConcurrency%2522%253A%252216-32%2522%252C%2522maxConnections%2522%253A%25220%2522%252C%2522cMaxReuseTimes%2522%253A%252264-128%2522%252C%2522hMaxRequestTimes%2522%253A%25220%2522%252C%2522hMaxReusableSecs%2522%253A%25220%2522%252C%2522hKeepAlivePeriod%2522%253A0%257D%252C%2522downloadSettings%2522%253Anull%252C%2522extra%2522%253Anull%257D&host=dearsail.com&mode=auto&path=%252Fapi%252Fv1%252Fupload&security=tls&sni=dearsail.com&type=xhttp&fp=edge##🇧🇬
+DROP duplicate :: vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@185.86.145.118:443?alpn=http%2F1.1%2Ch2&encryption=none&extra=%7B%22host%22%3A%22%22%2C%22path%22%3A%22%22%2C%22mode%22%3A%22%22%2C%22headers%22%3Anull%2C%22xPaddingBytes%22%3A%22100-1000%22%2C%22xPaddingObfsMode%22%3Afalse%2C%22xPaddingKey%22%3A%22%22%2C%22xPaddingHeader%22%3A%22%22%2C%22xPaddingPlacement%22%3A%22%22%2C%22xPaddingMethod%22%3A%22%22%2C%22uplinkHTTPMethod%22%3A%22%22%2C%22sessionIDPlacement%22%3A%22%22%2C%22sessionIDKey%22%3A%22%22%2C%22sessionIDTable%22%3A%22%22%2C%22sessionIDLength%22%3A%220%22%2C%22seqPlacement%22%3A%22%22%2C%22seqKey%22%3A%22%22%2C%22uplinkDataPlacement%22%3A%22%22%2C%22uplinkDataKey%22%3A%22%22%2C%22uplinkChunkSize%22%3A%220%22%2C%22noGRPCHeader%22%3Afalse%2C%22noSSEHeader%22%3Afalse%2C%22scMaxEachPostBytes%22%3A%221000000%22%2C%22scMinPostsIntervalMs%22%3A%2230%22%2C%22scMaxBufferedPosts%22%3A0%2C%22scStreamUpServerSecs%22%3A%220%22%2C%22serverMaxHeaderBytes%22%3A0%2C%22xmux%22%3A%7B%22maxConcurrency%22%3A%2216-32%22%2C%22maxConnections%22%3A%220%22%2C%22cMaxReuseTimes%22%3A%2264-128%22%2C%22hMaxRequestTimes%22%3A%220%22%2C%22hMaxReusableSecs%22%3A%220%22%2C%22hKeepAlivePeriod%22%3A0%7D%2C%22downloadSettings%22%3Anull%2C%22extra%22%3Anull%7D&host=dearsail.com&mode=auto&path=%2Fapi%2Fv1%2Fupload&security=tls&sni=dearsail.com&type=xhttp&fp=firefox##🇧🇬
 DROP duplicate :: vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@185.86.145.118:443?encryption=none&extra=null&host=dearsail.com&mode=auto&path=%252Fapi%252Fv1%252Fupload&security=tls&sni=dearsail.com&type=xhttp&fp=qq##🇧🇬
-DROP duplicate :: vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@185.86.145.118:443?alpn=http%2F1.1%2Ch2&encryption=none&extra=%7B%22host%22%3A%22%22%2C%22path%22%3A%22%22%2C%22mode%22%3A%22%22%2C%22headers%22%3Anull%2C%22xPaddingBytes%22%3A%22100-1000%22%2C%22xPaddingObfsMode%22%3Afalse%2C%22xPaddingKey%22%3A%22%22%2C%22xPaddingHeader%22%3A%22%22%2C%22xPaddingPlacement%22%3A%22%22%2C%22xPaddingMethod%22%3A%22%22%2C%22uplinkHTTPMethod%22%3A%22%22%2C%22sessionIDPlacement%22%3A%22%22%2C%22sessionIDKey%22%3A%22%22%2C%22sessionIDTable%22%3A%22%22%2C%22sessionIDLength%22%3A%220%22%2C%22seqPlacement%22%3A%22%22%2C%22seqKey%22%3A%22%22%2C%22uplinkDataPlacement%22%3A%22%22%2C%22uplinkDataKey%22%3A%22%22%2C%22uplinkChunkSize%22%3A%220%22%2C%22noGRPCHeader%22%3Afalse%2C%22noSSEHeader%22%3Afalse%2C%22scMaxEachPostBytes%22%3A%221000000%22%2C%22scMinPostsIntervalMs%22%3A%2230%22%2C%22scMaxBufferedPosts%22%3A0%2C%22scStreamUpServerSecs%22%3A%220%22%2C%22serverMaxHeaderBytes%22%3A0%2C%22xmux%22%3A%7B%22maxConcurrency%22%3A%2216-32%22%2C%22maxConnections%22%3A%220%22%2C%22cMaxReuseTimes%22%3A%2264-128%22%2C%22hMaxRequestTimes%22%3A%220%22%2C%22hMaxReusableSecs%22%3A%220%22%2C%22hKeepAlivePeriod%22%3A0%7D%2C%22downloadSettings%22%3Anull%2C%22extra%22%3Anull%7D&host=dearsail.com&mode=auto&path=%2Fapi%2Fv1%2Fupload&security=tls&sni=dearsail.com&type=xhttp&fp=edge##🇧🇬
-DROP duplicate :: vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@185.86.145.118:443?alpn=http%2F1.1%2Ch2&encryption=none&extra=%7B%22host%22%3A%22%22%2C%22path%22%3A%22%22%2C%22mode%22%3A%22%22%2C%22headers%22%3Anull%2C%22xPaddingBytes%22%3A%22100-1000%22%2C%22xPaddingObfsMode%22%3Afalse%2C%22xPaddingKey%22%3A%22%22%2C%22xPaddingHeader%22%3A%22%22%2C%22xPaddingPlacement%22%3A%22%22%2C%22xPaddingMethod%22%3A%22%22%2C%22uplinkHTTPMethod%22%3A%22%22%2C%22sessionIDPlacement%22%3A%22%22%2C%22sessionIDKey%22%3A%22%22%2C%22sessionIDTable%22%3A%22%22%2C%22sessionIDLength%22%3A%220%22%2C%22seqPlacement%22%3A%22%22%2C%22seqKey%22%3A%22%22%2C%22uplinkDataPlacement%22%3A%22%22%2C%22uplinkDataKey%22%3A%22%22%2C%22uplinkChunkSize%22%3A%220%22%2C%22noGRPCHeader%22%3Afalse%2C%22noSSEHeader%22%3Afalse%2C%22scMaxEachPostBytes%22%3A%221000000%22%2C%22scMinPostsIntervalMs%22%3A%2230%22%2C%22scMaxBufferedPosts%22%3A0%2C%22scStreamUpServerSecs%22%3A%220%22%2C%22serverMaxHeaderBytes%22%3A0%2C%22xmux%22%3A%7B%22maxConcurrency%22%3A%2216-32%22%2C%22maxConnections%22%3A%220%22%2C%22cMaxReuseTimes%22%3A%2264-128%22%2C%22hMaxRequestTimes%22%3A%220%22%2C%22hMaxReusableSecs%22%3A%220%22%2C%22hKeepAlivePeriod%22%3A0%7D%2C%22downloadSettings%22%3Anull%2C%22extra%22%3Anull%7D&host=dearsail.com&mode=auto&path=%2Fapi%2Fv1%2Fupload&security=tls&sni=dearsail.com&type=xhttp&fp=safari##🇧🇬
-DROP duplicate :: vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@185.86.145.118:443?encryption=none&security=tls&sni=dearsail.com&type=xhttp&path=%2Fapi%2Fv1%2Fupload&host=dearsail.com&mode=auto&fp=edge##🇧🇬
+DROP duplicate :: vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@185.86.145.118:443?encryption=none&security=tls&sni=dearsail.com&type=xhttp&path=%2Fapi%2Fv1%2Fupload&host=dearsail.com&mode=auto&fp=chrome##🇧🇬
+DROP duplicate :: vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@slimelk.com:443?encryption=none&security=tls&sni=dearsail.com&type=xhttp&path=%2Fapi%2Fv1%2Fupload&host=dearsail.com&mode=auto&fp=android##🇧🇬
+DROP duplicate :: vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@slimelk.com:443?encryption=none&type=xhttp&security=tls&sni=dearsail.com&alpn=http%2F1.1%2Ch2&path=%2Fapi%2Fv1%2Fupload&host=dearsail.com&mode=auto&extra=%7B%22xmux%22%3A%7B%22cMaxReuseTimes%22%3A%2264-128%22%2C%22maxConcurrency%22%3A%2216-32%22%2C%22maxConnections%22%3A0%7D%2C%22xPaddingBytes%22%3A%22100-1000%22%2C%22scMaxEachPostBytes%22%3A1000000%2C%22scMinPostsIntervalMs%22%3A30%7D&fp=edge##🇧🇬
+DROP duplicate :: vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@slimelk.com:443?encryption=none&type=xhttp&security=tls&sni=dearsail.com&alpn=http%2F1.1%2Ch2&path=%2Fapi%2Fv1%2Fupload&host=dearsail.com&mode=auto&extra=%7B%22xmux%22%3A%7B%22cMaxReuseTimes%22%3A%2264-128%22%2C%22maxConcurrency%22%3A%2216-32%22%2C%22maxConnections%22%3A0%7D%2C%22xPaddingBytes%22%3A%22100-1000%22%2C%22scMaxEachPostBytes%22%3A1000000%2C%22scMinPostsIntervalMs%22%3A30%7D&fp=qq##🇧🇬
+DROP duplicate :: vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@slimelk.com:443?encryption=none&type=xhttp&security=tls&sni=dearsail.com&alpn=http%2F1.1%2Ch2&path=%2Fapi%2Fv1%2Fupload&host=dearsail.com&mode=auto&extra=%7B%22xmux%22%3A%7B%22cMaxReuseTimes%22%3A%2264-128%22%2C%22maxConcurrency%22%3A%2216-32%22%2C%22maxConnections%22%3A0%7D%2C%22xPaddingBytes%22%3A%22100-1000%22%2C%22scMaxEachPostBytes%22%3A1000000%2C%22scMinPostsIntervalMs%22%3A30%7D&fp=safari##🇧🇬
+DROP duplicate :: vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@185.86.145.118:443?alpn=http%252F1.1%252Ch2&encryption=none&extra=%257B%2522host%2522%253A%2522%2522%252C%2522path%2522%253A%2522%2522%252C%2522mode%2522%253A%2522%2522%252C%2522headers%2522%253Anull%252C%2522xPaddingBytes%2522%253A%2522100-1000%2522%252C%2522xPaddingObfsMode%2522%253Afalse%252C%2522xPaddingKey%2522%253A%2522%2522%252C%2522xPaddingHeader%2522%253A%2522%2522%252C%2522xPaddingPlacement%2522%253A%2522%2522%252C%2522xPaddingMethod%2522%253A%2522%2522%252C%2522uplinkHTTPMethod%2522%253A%2522%2522%252C%2522sessionIDPlacement%2522%253A%2522%2522%252C%2522sessionIDKey%2522%253A%2522%2522%252C%2522sessionIDTable%2522%253A%2522%2522%252C%2522sessionIDLength%2522%253A%25220%2522%252C%2522seqPlacement%2522%253A%2522%2522%252C%2522seqKey%2522%253A%2522%2522%252C%2522uplinkDataPlacement%2522%253A%2522%2522%252C%2522uplinkDataKey%2522%253A%2522%2522%252C%2522uplinkChunkSize%2522%253A%25220%2522%252C%2522noGRPCHeader%2522%253Afalse%252C%2522noSSEHeader%2522%253Afalse%252C%2522scMaxEachPostBytes%2522%253A%25221000000%2522%252C%2522scMinPostsIntervalMs%2522%253A%252230%2522%252C%2522scMaxBufferedPosts%2522%253A0%252C%2522scStreamUpServerSecs%2522%253A%25220%2522%252C%2522serverMaxHeaderBytes%2522%253A0%252C%2522xmux%2522%253A%257B%2522maxConcurrency%2522%253A%252216-32%2522%252C%2522maxConnections%2522%253A%25220%2522%252C%2522cMaxReuseTimes%2522%253A%252264-128%2522%252C%2522hMaxRequestTimes%2522%253A%25220%2522%252C%2522hMaxReusableSecs%2522%253A%25220%2522%252C%2522hKeepAlivePeriod%2522%253A0%257D%252C%2522downloadSettings%2522%253Anull%252C%2522extra%2522%253Anull%257D&host=dearsail.com&mode=auto&path=%252Fapi%252Fv1%252Fupload&security=tls&sni=dearsail.com&type=xhttp&fp=qq##🇧🇬
+DROP duplicate :: vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@185.86.145.118:443?alpn=http%2F1.1%2Ch2&encryption=none&extra=%7B%22host%22%3A%22%22%2C%22path%22%3A%22%22%2C%22mode%22%3A%22%22%2C%22headers%22%3Anull%2C%22xPaddingBytes%22%3A%22100-1000%22%2C%22xPaddingObfsMode%22%3Afalse%2C%22xPaddingKey%22%3A%22%22%2C%22xPaddingHeader%22%3A%22%22%2C%22xPaddingPlacement%22%3A%22%22%2C%22xPaddingMethod%22%3A%22%22%2C%22uplinkHTTPMethod%22%3A%22%22%2C%22sessionIDPlacement%22%3A%22%22%2C%22sessionIDKey%22%3A%22%22%2C%22sessionIDTable%22%3A%22%22%2C%22sessionIDLength%22%3A%220%22%2C%22seqPlacement%22%3A%22%22%2C%22seqKey%22%3A%22%22%2C%22uplinkDataPlacement%22%3A%22%22%2C%22uplinkDataKey%22%3A%22%22%2C%22uplinkChunkSize%22%3A%220%22%2C%22noGRPCHeader%22%3Afalse%2C%22noSSEHeader%22%3Afalse%2C%22scMaxEachPostBytes%22%3A%221000000%22%2C%22scMinPostsIntervalMs%22%3A%2230%22%2C%22scMaxBufferedPosts%22%3A0%2C%22scStreamUpServerSecs%22%3A%220%22%2C%22serverMaxHeaderBytes%22%3A0%2C%22xmux%22%3A%7B%22maxConcurrency%22%3A%2216-32%22%2C%22maxConnections%22%3A%220%22%2C%22cMaxReuseTimes%22%3A%2264-128%22%2C%22hMaxRequestTimes%22%3A%220%22%2C%22hMaxReusableSecs%22%3A%220%22%2C%22hKeepAlivePeriod%22%3A0%7D%2C%22downloadSettings%22%3Anull%2C%22extra%22%3Anull%7D&host=dearsail.com&mode=auto&path=%2Fapi%2Fv1%2Fupload&security=tls&sni=dearsail.com&type=xhttp&fp=chrome##🇧🇬
+DROP duplicate :: vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@185.86.145.118:443?alpn=http%2F1.1%2Ch2&encryption=none&extra=%7B%22host%22%3A%22%22%2C%22path%22%3A%22%22%2C%22mode%22%3A%22%22%2C%22headers%22%3Anull%2C%22xPaddingBytes%22%3A%22100-1000%22%2C%22xPaddingObfsMode%22%3Afalse%2C%22xPaddingKey%22%3A%22%22%2C%22xPaddingHeader%22%3A%22%22%2C%22xPaddingPlacement%22%3A%22%22%2C%22xPaddingMethod%22%3A%22%22%2C%22uplinkHTTPMethod%22%3A%22%22%2C%22sessionIDPlacement%22%3A%22%22%2C%22sessionIDKey%22%3A%22%22%2C%22sessionIDTable%22%3A%22%22%2C%22sessionIDLength%22%3A%220%22%2C%22seqPlacement%22%3A%22%22%2C%22seqKey%22%3A%22%22%2C%22uplinkDataPlacement%22%3A%22%22%2C%22uplinkDataKey%22%3A%22%22%2C%22uplinkChunkSize%22%3A%220%22%2C%22noGRPCHeader%22%3Afalse%2C%22noSSEHeader%22%3Afalse%2C%22scMaxEachPostBytes%22%3A%221000000%22%2C%22scMinPostsIntervalMs%22%3A%2230%22%2C%22scMaxBufferedPosts%22%3A0%2C%22scStreamUpServerSecs%22%3A%220%22%2C%22serverMaxHeaderBytes%22%3A0%2C%22xmux%22%3A%7B%22maxConcurrency%22%3A%2216-32%22%2C%22maxConnections%22%3A%220%22%2C%22cMaxReuseTimes%22%3A%2264-128%22%2C%22hMaxRequestTimes%22%3A%220%22%2C%22hMaxReusableSecs%22%3A%220%22%2C%22hKeepAlivePeriod%22%3A0%7D%2C%22downloadSettings%22%3Anull%2C%22extra%22%3Anull%7D&host=dearsail.com&mode=auto&path=%2Fapi%2Fv1%2Fupload&security=tls&sni=dearsail.com&type=xhttp&fp=ios##🇧🇬
+DROP duplicate :: vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@185.86.145.118:443?encryption=none&extra=null&host=dearsail.com&mode=auto&path=%252Fapi%252Fv1%252Fupload&security=tls&sni=dearsail.com&type=xhttp&fp=safari##🇧🇬
+DROP duplicate :: vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@185.86.145.118:443?encryption=none&security=tls&sni=dearsail.com&type=xhttp&path=%2Fapi%2Fv1%2Fupload&host=dearsail.com&mode=auto&fp=firefox##🇧🇬
+DROP duplicate :: vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@185.86.145.118:443?encryption=none&security=tls&sni=dearsail.com&type=xhttp&path=%2Fapi%2Fv1%2Fupload&host=dearsail.com&mode=auto&fp=ios##🇧🇬
 DROP duplicate :: vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@185.86.145.118:443?encryption=none&security=tls&sni=dearsail.com&type=xhttp&path=%2Fapi%2Fv1%2Fupload&host=dearsail.com&mode=auto&fp=qq##🇧🇬
-DROP duplicate :: vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@slimelk.com:443?mode=auto&path=%2Fapi%2Fv1%2Fupload&security=tls&alpn=http%2F1.1%2Ch2&encryption=none&extra=%7B%22xmux%22%3A%7B%22cMaxReuseTimes%22%3A%2264-128%22%2C%22maxConcurrency%22%3A%2216-32%22%2C%22maxConnections%22%3A0%7D%2C%22xPaddingBytes%22%3A%22100-1000%22%2C%22scMaxEachPostBytes%22%3A1000000%2C%22scMinPostsIntervalMs%22%3A30%7D&insecure=0&host=dearsail.com&type=xhttp&allowInsecure=0&sni=dearsail.com&fp=qq##🇧🇬
-DROP duplicate :: vless://277dd0f2-2a43-43bd-b5f1-a5c5d44c3124@176.108.243.97:9881?mode=multi&pbk=Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0&security=reality&serviceName=grpc-tunnel&sid=aabb&sni=dl.google.com&type=grpc&fp=edge##🇳🇴
-DROP duplicate :: vless://277dd0f2-2a43-43bd-b5f1-a5c5d44c3124@176.108.243.97:9881?mode=multi&pbk=Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0&security=reality&serviceName=grpc-tunnel&sid=aabb&sni=dl.google.com&type=grpc&fp=ios##🇳🇴
-DROP duplicate :: vless://277dd0f2-2a43-43bd-b5f1-a5c5d44c3124@176.108.243.97:9881?mode=multi&pbk=Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0&security=reality&serviceName=grpc-tunnel&sid=aabb&sni=dl.google.com&type=grpc&fp=safari##🇳🇴
-DROP duplicate :: vless://277dd0f2-2a43-43bd-b5f1-a5c5d44c3124@176.108.243.97:9881?mode=multi&pbk=Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0&security=reality&serviceName=grpc-tunnel&sid=aabb&sni=dl.google.com&type=grpc&fp=chrome##🇳🇴
-DROP duplicate :: vless://277dd0f2-2a43-43bd-b5f1-a5c5d44c3124@176.108.243.97:9881?mode=multi&pbk=Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0&security=reality&serviceName=grpc-tunnel&sid=aabb&sni=dl.google.com&type=grpc&fp=qq##🇳🇴
-DROP duplicate :: vless://f00e12ff-78e6-4da6-8f4b-d07a47d67618@66.90.96.20:443?security=tls&sni=f00e12ff.wezen.download&alpn=h2&type=xhttp&path=%2F&mode=auto&fp=edge##🇳🇱
-DROP duplicate :: vless://f00e12ff-78e6-4da6-8f4b-d07a47d67618@66.90.96.20:443?type=xhttp&security=tls&sni=f00e12ff.wezen.download&mode=auto&fp=qq##🇳🇱
-DROP duplicate :: vless://f00e12ff-78e6-4da6-8f4b-d07a47d67618@66.90.96.20:443?security=tls&sni=f00e12ff.wezen.download&alpn=h2&type=xhttp&path=%2F&mode=auto&fp=chrome##🇳🇱
-DROP duplicate :: vless://f00e12ff-78e6-4da6-8f4b-d07a47d67618@66.90.96.20:443?security=tls&sni=f00e12ff.wezen.download&alpn=h2&type=xhttp&path=%2F&mode=auto&fp=ios##🇳🇱
-DROP duplicate :: vless://f00e12ff-78e6-4da6-8f4b-d07a47d67618@66.90.96.20:443?type=xhttp&security=tls&sni=f00e12ff.wezen.download&mode=auto&fp=ios##🇳🇱
-DROP duplicate :: vless://f00e12ff-78e6-4da6-8f4b-d07a47d67618@66.90.96.20:443?security=tls&sni=f00e12ff.wezen.download&alpn=h2&type=xhttp&path=%2F&mode=auto&fp=android##🇳🇱
-DROP duplicate :: vless://f00e12ff-78e6-4da6-8f4b-d07a47d67618@66.90.96.20:443?type=xhttp&security=tls&sni=f00e12ff.wezen.download&mode=auto&fp=android##🇳🇱
-DROP duplicate :: vless://f00e12ff-78e6-4da6-8f4b-d07a47d67618@66.90.96.20:443?type=xhttp&security=tls&sni=f00e12ff.wezen.download&mode=auto&fp=safari##🇳🇱
+DROP duplicate :: vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@slimelk.com:443?encryption=none&security=tls&sni=dearsail.com&type=xhttp&path=%2Fapi%2Fv1%2Fupload&host=dearsail.com&mode=auto&fp=firefox##🇧🇬
+DROP duplicate :: vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@slimelk.com:443?encryption=none&security=tls&sni=dearsail.com&type=xhttp&path=%2Fapi%2Fv1%2Fupload&host=dearsail.com&mode=auto&fp=qq##🇧🇬
+DROP duplicate :: vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@185.86.145.118:443?alpn=http%252F1.1%252Ch2&encryption=none&extra=%257B%2522host%2522%253A%2522%2522%252C%2522path%2522%253A%2522%2522%252C%2522mode%2522%253A%2522%2522%252C%2522headers%2522%253Anull%252C%2522xPaddingBytes%2522%253A%2522100-1000%2522%252C%2522xPaddingObfsMode%2522%253Afalse%252C%2522xPaddingKey%2522%253A%2522%2522%252C%2522xPaddingHeader%2522%253A%2522%2522%252C%2522xPaddingPlacement%2522%253A%2522%2522%252C%2522xPaddingMethod%2522%253A%2522%2522%252C%2522uplinkHTTPMethod%2522%253A%2522%2522%252C%2522sessionIDPlacement%2522%253A%2522%2522%252C%2522sessionIDKey%2522%253A%2522%2522%252C%2522sessionIDTable%2522%253A%2522%2522%252C%2522sessionIDLength%2522%253A%25220%2522%252C%2522seqPlacement%2522%253A%2522%2522%252C%2522seqKey%2522%253A%2522%2522%252C%2522uplinkDataPlacement%2522%253A%2522%2522%252C%2522uplinkDataKey%2522%253A%2522%2522%252C%2522uplinkChunkSize%2522%253A%25220%2522%252C%2522noGRPCHeader%2522%253Afalse%252C%2522noSSEHeader%2522%253Afalse%252C%2522scMaxEachPostBytes%2522%253A%25221000000%2522%252C%2522scMinPostsIntervalMs%2522%253A%252230%2522%252C%2522scMaxBufferedPosts%2522%253A0%252C%2522scStreamUpServerSecs%2522%253A%25220%2522%252C%2522serverMaxHeaderBytes%2522%253A0%252C%2522xmux%2522%253A%257B%2522maxConcurrency%2522%253A%252216-32%2522%252C%2522maxConnections%2522%253A%25220%2522%252C%2522cMaxReuseTimes%2522%253A%252264-128%2522%252C%2522hMaxRequestTimes%2522%253A%25220%2522%252C%2522hMaxReusableSecs%2522%253A%25220%2522%252C%2522hKeepAlivePeriod%2522%253A0%257D%252C%2522downloadSettings%2522%253Anull%252C%2522extra%2522%253Anull%257D&host=dearsail.com&mode=auto&path=%252Fapi%252Fv1%252Fupload&security=tls&sni=dearsail.com&type=xhttp&fp=ios##🇧🇬
+DROP duplicate :: vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@185.86.145.118:443?alpn=http%2F1.1%2Ch2&encryption=none&extra=%7B%22host%22%3A%22%22%2C%22path%22%3A%22%22%2C%22mode%22%3A%22%22%2C%22headers%22%3Anull%2C%22xPaddingBytes%22%3A%22100-1000%22%2C%22xPaddingObfsMode%22%3Afalse%2C%22xPaddingKey%22%3A%22%22%2C%22xPaddingHeader%22%3A%22%22%2C%22xPaddingPlacement%22%3A%22%22%2C%22xPaddingMethod%22%3A%22%22%2C%22uplinkHTTPMethod%22%3A%22%22%2C%22sessionIDPlacement%22%3A%22%22%2C%22sessionIDKey%22%3A%22%22%2C%22sessionIDTable%22%3A%22%22%2C%22sessionIDLength%22%3A%220%22%2C%22seqPlacement%22%3A%22%22%2C%22seqKey%22%3A%22%22%2C%22uplinkDataPlacement%22%3A%22%22%2C%22uplinkDataKey%22%3A%22%22%2C%22uplinkChunkSize%22%3A%220%22%2C%22noGRPCHeader%22%3Afalse%2C%22noSSEHeader%22%3Afalse%2C%22scMaxEachPostBytes%22%3A%221000000%22%2C%22scMinPostsIntervalMs%22%3A%2230%22%2C%22scMaxBufferedPosts%22%3A0%2C%22scStreamUpServerSecs%22%3A%220%22%2C%22serverMaxHeaderBytes%22%3A0%2C%22xmux%22%3A%7B%22maxConcurrency%22%3A%2216-32%22%2C%22maxConnections%22%3A%220%22%2C%22cMaxReuseTimes%22%3A%2264-128%22%2C%22hMaxRequestTimes%22%3A%220%22%2C%22hMaxReusableSecs%22%3A%220%22%2C%22hKeepAlivePeriod%22%3A0%7D%2C%22downloadSettings%22%3Anull%2C%22extra%22%3Anull%7D&host=dearsail.com&mode=auto&path=%2Fapi%2Fv1%2Fupload&security=tls&sni=dearsail.com&type=xhttp&fp=qq##🇧🇬
+DROP duplicate :: vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@185.86.145.118:443?encryption=none&extra=null&host=dearsail.com&mode=auto&path=%252Fapi%252Fv1%252Fupload&security=tls&sni=dearsail.com&type=xhttp&fp=chrome##🇧🇬
+DROP duplicate :: vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@185.86.145.118:443?encryption=none&extra=null&host=dearsail.com&mode=auto&path=%252Fapi%252Fv1%252Fupload&security=tls&sni=dearsail.com&type=xhttp&fp=firefox##🇧🇬
+DROP duplicate :: vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@185.86.145.118:443?encryption=none&security=tls&sni=dearsail.com&type=xhttp&path=%2Fapi%2Fv1%2Fupload&host=dearsail.com&mode=auto&fp=edge##🇧🇬
+DROP duplicate :: vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@slimelk.com:443?encryption=none&security=tls&sni=dearsail.com&type=xhttp&path=%2Fapi%2Fv1%2Fupload&host=dearsail.com&mode=auto&fp=ios##🇧🇬
+DROP duplicate :: vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@slimelk.com:443?encryption=none&type=xhttp&security=tls&sni=dearsail.com&alpn=http%2F1.1%2Ch2&path=%2Fapi%2Fv1%2Fupload&host=dearsail.com&mode=auto&extra=%7B%22xmux%22%3A%7B%22cMaxReuseTimes%22%3A%2264-128%22%2C%22maxConcurrency%22%3A%2216-32%22%2C%22maxConnections%22%3A0%7D%2C%22xPaddingBytes%22%3A%22100-1000%22%2C%22scMaxEachPostBytes%22%3A1000000%2C%22scMinPostsIntervalMs%22%3A30%7D&fp=firefox##🇧🇬
+DROP duplicate :: vless://bc91db10-1fa1-4af2-8210-19f289214eb1@176.108.248.3:443?flow=xtls-rprx-vision&security=reality&sni=no1.nfnpx.online&pbk=0umbNTMuKSeaTCDhINV7qSjDVagQtDcXMt1wXoz9TzQ&sid=80658c8c412c90a1&fp=chrome##🇳🇴
+DROP duplicate :: vless://bc91db10-1fa1-4af2-8210-19f289214eb1@176.108.248.3:443?flow=xtls-rprx-vision&security=reality&sni=no1.nfnpx.online&pbk=0umbNTMuKSeaTCDhINV7qSjDVagQtDcXMt1wXoz9TzQ&sid=80658c8c412c90a1&fp=firefox##🇳🇴
+DROP duplicate :: vless://bc91db10-1fa1-4af2-8210-19f289214eb1@176.108.248.3:443?flow=xtls-rprx-vision&security=reality&sni=no1.nfnpx.online&pbk=0umbNTMuKSeaTCDhINV7qSjDVagQtDcXMt1wXoz9TzQ&sid=80658c8c412c90a1&fp=qq##🇳🇴
+DROP duplicate :: vless://bc91db10-1fa1-4af2-8210-19f289214eb1@176.108.248.3:443?flow=xtls-rprx-vision&security=reality&sni=no1.nfnpx.online&pbk=0umbNTMuKSeaTCDhINV7qSjDVagQtDcXMt1wXoz9TzQ&sid=80658c8c412c90a1&fp=safari##🇳🇴
+DROP duplicate :: vless://aa7b9de8-b5c7-4835-a382-ae3e44f788e9@5.45.80.207:8443?security=reality&sni=www.samsung.com&pbk=cI2DaXzYswTm8NQVHgtzYgjMb7PHIvzTfE5Ac4UZkiA&sid=3e49dc6578160e8d&encryption=none&type=tcp&fp=android##🇸🇪
+DROP duplicate :: vless://aa7b9de8-b5c7-4835-a382-ae3e44f788e9@5.45.80.207:8443?security=reality&sni=www.samsung.com&pbk=cI2DaXzYswTm8NQVHgtzYgjMb7PHIvzTfE5Ac4UZkiA&sid=3e49dc6578160e8d&encryption=none&type=tcp&fp=firefox##🇸🇪
+DROP duplicate :: vless://aa7b9de8-b5c7-4835-a382-ae3e44f788e9@5.45.80.207:8443?security=reality&sni=www.samsung.com&pbk=cI2DaXzYswTm8NQVHgtzYgjMb7PHIvzTfE5Ac4UZkiA&sid=3e49dc6578160e8d&encryption=none&type=tcp&fp=ios##🇸🇪
+DROP duplicate :: vless://aa7b9de8-b5c7-4835-a382-ae3e44f788e9@5.45.80.207:8443?security=reality&sni=www.samsung.com&pbk=cI2DaXzYswTm8NQVHgtzYgjMb7PHIvzTfE5Ac4UZkiA&sid=3e49dc6578160e8d&encryption=none&type=tcp&fp=qq##🇸🇪
+DROP duplicate :: vless://5e491620-2c31-4b1e-81c7-f3e8bf2d557e@66.90.96.20:443?type=xhttp&security=tls&sni=5e491620.wezen.download&mode=auto&fp=android##🇳🇱
+DROP duplicate :: vless://5e491620-2c31-4b1e-81c7-f3e8bf2d557e@66.90.96.20:443?type=xhttp&security=tls&sni=5e491620.wezen.download&mode=auto&fp=chrome##🇳🇱
+DROP duplicate :: vless://5e491620-2c31-4b1e-81c7-f3e8bf2d557e@66.90.96.20:443?type=xhttp&security=tls&sni=5e491620.wezen.download&mode=auto&fp=edge##🇳🇱
+DROP duplicate :: vless://5e491620-2c31-4b1e-81c7-f3e8bf2d557e@66.90.96.20:443?type=xhttp&security=tls&sni=5e491620.wezen.download&mode=auto&fp=safari##🇳🇱
+DROP duplicate :: vless://317dcdbd-41cf-48b3-a5a0-70002e0fcd44@185.186.140.201:443?encryption=none&security=tls&sni=nl146.tcpdoor.net&type=xhttp&path=%2F5e06e48b-db4a-47ff-bbcc-a92c319693de&host=nl146.tcpdoor.net&mode=auto&fp=android##🇺🇸
+DROP duplicate :: vless://317dcdbd-41cf-48b3-a5a0-70002e0fcd44@185.186.140.201:443?encryption=none&security=tls&sni=nl146.tcpdoor.net&type=xhttp&path=%2F5e06e48b-db4a-47ff-bbcc-a92c319693de&host=nl146.tcpdoor.net&mode=auto&fp=firefox##🇺🇸
+DROP duplicate :: vless://317dcdbd-41cf-48b3-a5a0-70002e0fcd44@185.186.140.201:443?encryption=none&security=tls&sni=nl146.tcpdoor.net&type=xhttp&path=%2F5e06e48b-db4a-47ff-bbcc-a92c319693de&host=nl146.tcpdoor.net&mode=auto&fp=ios##🇺🇸
+DROP duplicate :: vless://317dcdbd-41cf-48b3-a5a0-70002e0fcd44@185.186.140.201:443?encryption=none&security=tls&sni=nl146.tcpdoor.net&type=xhttp&path=%2F5e06e48b-db4a-47ff-bbcc-a92c319693de&host=nl146.tcpdoor.net&mode=auto&fp=safari##🇺🇸
+DROP duplicate :: vless://317dcdbd-41cf-48b3-a5a0-70002e0fcd44@nl146.tcpdoor.net:443?mode=auto&path=5e06e48b-db4a-47ff-bbcc-a92c319693de&security=tls&alpn=h2&host=nl146.tcpdoor.net&type=xhttp&sni=nl146.tcpdoor.net&fp=chrome##🇺🇸
+DROP duplicate :: vless://317dcdbd-41cf-48b3-a5a0-70002e0fcd44@nl146.tcpdoor.net:443?mode=auto&path=5e06e48b-db4a-47ff-bbcc-a92c319693de&security=tls&alpn=h2&host=nl146.tcpdoor.net&type=xhttp&sni=nl146.tcpdoor.net&fp=firefox##🇺🇸
+DROP duplicate :: vless://317dcdbd-41cf-48b3-a5a0-70002e0fcd44@nl146.tcpdoor.net:443?mode=auto&path=5e06e48b-db4a-47ff-bbcc-a92c319693de&security=tls&alpn=h2&host=nl146.tcpdoor.net&type=xhttp&sni=nl146.tcpdoor.net&fp=qq##🇺🇸
+DROP duplicate :: vless://317dcdbd-41cf-48b3-a5a0-70002e0fcd44@nl146.tcpdoor.net:443?mode=auto&path=5e06e48b-db4a-47ff-bbcc-a92c319693de&security=tls&alpn=h2&host=nl146.tcpdoor.net&type=xhttp&sni=nl146.tcpdoor.net&fp=safari##🇺🇸
+DROP duplicate :: vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@185.86.145.118:2053?alpn=http%2F1.1&encryption=none&host=smallyak.com&path=%2Fapi%2Fv2%2Fevents&security=tls&sni=smallyak.com&type=ws&fp=android##🇷🇺
+DROP duplicate :: vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@185.86.145.118:2053?alpn=http%2F1.1&encryption=none&host=smallyak.com&path=%2Fapi%2Fv2%2Fevents&security=tls&sni=smallyak.com&type=ws&fp=firefox##🇷🇺
 DROP duplicate :: vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@185.86.145.118:2053?alpn=http%2F1.1&encryption=none&host=smallyak.com&path=%2Fapi%2Fv2%2Fevents&security=tls&sni=smallyak.com&type=ws&fp=qq##🇷🇺
+DROP duplicate :: vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@185.86.145.118:2053?alpn=http%2F1.1&encryption=none&host=smallyak.com&path=%2Fapi%2Fv2%2Fevents&security=tls&sni=smallyak.com&type=ws&fp=safari##🇷🇺
 DROP duplicate :: vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@smallyak.com:2053?type=ws&security=tls&path=%2Fapi%2Fv2%2Fevents&sni=smallyak.com&fp=android##🇷🇺
 DROP duplicate :: vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@smallyak.com:2053?type=ws&security=tls&path=%2Fapi%2Fv2%2Fevents&sni=smallyak.com&fp=chrome##🇷🇺
 DROP duplicate :: vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@smallyak.com:2053?type=ws&security=tls&path=%2Fapi%2Fv2%2Fevents&sni=smallyak.com&fp=edge##🇷🇺
@@ -604,20 +636,8 @@ DROP duplicate :: vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@smallyak.com:2053
 DROP duplicate :: vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@smallyak.com:2053?type=ws&security=tls&sni=smallyak.com&alpn=http%2F1.1&path=%2Fapi%2Fv2%2Fevents&host=smallyak.com&fp=ios##🇷🇺
 DROP duplicate :: vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@smallyak.com:2053?type=ws&security=tls&sni=smallyak.com&alpn=http%2F1.1&path=%2Fapi%2Fv2%2Fevents&host=smallyak.com&fp=qq##🇷🇺
 DROP duplicate :: vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@smallyak.com:2053?type=ws&security=tls&sni=smallyak.com&alpn=http%2F1.1&path=%2Fapi%2Fv2%2Fevents&host=smallyak.com&fp=safari##🇷🇺
-DROP duplicate :: vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@185.86.145.118:2053?alpn=http%2F1.1&encryption=none&host=smallyak.com&path=%2Fapi%2Fv2%2Fevents&security=tls&sni=smallyak.com&type=ws&fp=android##🇷🇺
-DROP duplicate :: vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@185.86.145.118:2053?alpn=http%2F1.1&encryption=none&host=smallyak.com&path=%2Fapi%2Fv2%2Fevents&security=tls&sni=smallyak.com&type=ws&fp=chrome##🇷🇺
 DROP duplicate :: vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@185.86.145.118:2053?alpn=http%2F1.1&encryption=none&host=smallyak.com&path=%2Fapi%2Fv2%2Fevents&security=tls&sni=smallyak.com&type=ws&fp=edge##🇷🇺
-DROP duplicate :: vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@185.86.145.118:2053?alpn=http%2F1.1&encryption=none&host=smallyak.com&path=%2Fapi%2Fv2%2Fevents&security=tls&sni=smallyak.com&type=ws&fp=firefox##🇷🇺
 DROP duplicate :: vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@185.86.145.118:2053?alpn=http%2F1.1&encryption=none&host=smallyak.com&path=%2Fapi%2Fv2%2Fevents&security=tls&sni=smallyak.com&type=ws&fp=ios##🇷🇺
-DROP duplicate :: vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@185.86.145.118:2053?alpn=http%2F1.1&encryption=none&host=smallyak.com&path=%2Fapi%2Fv2%2Fevents&security=tls&sni=smallyak.com&type=ws&fp=safari##🇷🇺
-DROP duplicate :: vless://bf14dc50-e9f2-49fd-8642-620446edeafb@185.105.91.243:443?encryption=none&security=tls&sni=v9-eim.pages.dev&type=ws&path=%2F&host=v9-eim.pages.dev&fp=firefox##🌐
-DROP duplicate :: vless://bf14dc50-e9f2-49fd-8642-620446edeafb@185.105.91.243:443?encryption=none&security=tls&sni=v9-eim.pages.dev&type=ws&path=%2F&host=v9-eim.pages.dev&fp=safari##🌐
-DROP duplicate :: vless://0c492b73-98de-4ad2-bbe9-eb25661d17ac@185.105.91.243:443?encryption=none&security=tls&sni=byyzz.pages.dev&type=ws&path=%2F%3Fproxyip%3Dproxyip.oracle.cmliussss.net&host=byyzz.pages.dev&fp=android##🌐
-DROP duplicate :: vless://0c492b73-98de-4ad2-bbe9-eb25661d17ac@185.105.91.243:443?encryption=none&security=tls&sni=byyzz.pages.dev&type=ws&path=%2F%3Fproxyip%3Dproxyip.oracle.cmliussss.net&host=byyzz.pages.dev&fp=chrome##🌐
-DROP duplicate :: vless://0c492b73-98de-4ad2-bbe9-eb25661d17ac@185.105.91.243:443?encryption=none&security=tls&sni=byyzz.pages.dev&type=ws&path=%2F%3Fproxyip%3Dproxyip.oracle.cmliussss.net&host=byyzz.pages.dev&fp=edge##🌐
-DROP duplicate :: vless://0c492b73-98de-4ad2-bbe9-eb25661d17ac@185.105.91.243:443?encryption=none&security=tls&sni=byyzz.pages.dev&type=ws&path=%2F%3Fproxyip%3Dproxyip.oracle.cmliussss.net&host=byyzz.pages.dev&fp=qq##🌐
-DROP duplicate :: vless://bf14dc50-e9f2-49fd-8642-620446edeafb@185.105.91.243:443?encryption=none&security=tls&sni=v9-eim.pages.dev&type=ws&path=%2F&host=v9-eim.pages.dev&fp=edge##🌐
-DROP duplicate :: vless://bf14dc50-e9f2-49fd-8642-620446edeafb@185.105.91.243:443?encryption=none&security=tls&sni=v9-eim.pages.dev&type=ws&path=%2F&host=v9-eim.pages.dev&fp=ios##🌐
 DROP unsupported/blocked :: https://pozor.bond/sub/hocyo2cp32gb
 DROP unsupported/blocked :: https://pozor.bond/sub/hocyo2cp32gb
 DROP unsupported/blocked :: #profile-title:🍏 CID VPN 🍏
@@ -1091,16 +1111,16 @@ DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp1c09qQVFYbXlScWN
 DROP unsupported/blocked :: #profile-title: WL RUS (wl.txt)
 DROP unsupported/blocked :: #profile-update-interval: 24
 DROP unsupported/blocked :: #announce: Сервера из подписки должны использоваться ТОЛЬКО при белых списках!
-DROP unsupported/blocked :: # Обновлено: 02:27 | 19.12.2026
-DROP unsupported/blocked :: # Всего конфигов: 419
+DROP unsupported/blocked :: # Обновлено: 14:43 | 19.12.2026
+DROP unsupported/blocked :: # Всего конфигов: 413
 DROP unsupported/blocked :: ##################################################
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1jZmI6QndjQVVaazhoVUZBa0RHTg==@5.188.181.201:9031#88.%20SS%20%7C%20CIDR%3A%20VK%20%7C%20TG%3A%20%40wlrustg
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@45.129.133.9:19999#195.%20%F0%9F%87%BA%F0%9F%87%B8%20SS%20%7C%20CIDR%3A%20%3F%20%7C%20TG%3A%20%40wlrustg
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp1c09qQVFYbXlScWNZOGFSQUZGZ2hueVJS@83.166.250.6:51287#297.%20%F0%9F%87%B7%F0%9F%87%BA%20SS%20%7C%20CIDR%3A%20VK%20%7C%20TG%3A%20%40wlrustg
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1jZmI6QndjQVVaazhoVUZBa0RHTg==@5.188.181.201:9031#78.%20SS%20%7C%20CIDR%3A%20VK%20%7C%20TG%3A%20%40wlrustg
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@45.129.133.9:19999#189.%20%F0%9F%87%BA%F0%9F%87%B8%20SS%20%7C%20CIDR%3A%20%3F%20%7C%20TG%3A%20%40wlrustg
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp1c09qQVFYbXlScWNZOGFSQUZGZ2hueVJS@83.166.250.6:51287#291.%20%F0%9F%87%B7%F0%9F%87%BA%20SS%20%7C%20CIDR%3A%20VK%20%7C%20TG%3A%20%40wlrustg
 DROP unsupported/blocked :: # profile-title: 🏳️ БЕЛЫЕ СПИСКИ 🏳️ WHITE LISTS | CIDR | Mobile-150-(1)
 DROP unsupported/blocked :: # profile-update-interval: 1
-DROP unsupported/blocked :: # Date/Time: 2026-12-19 / 06:10 (Moscow)
-DROP unsupported/blocked :: # Количество: 45
+DROP unsupported/blocked :: # Date/Time: 2026-12-19 / 18:35 (Moscow)
+DROP unsupported/blocked :: # Количество: 57
 DROP unsupported/blocked :: # For more info and VPN-configs - visit: www.github.com/igareck/vpn-configs-for-russia
 DROP dead endpoint :: 184.170.131.163:443
 DROP dead endpoint :: 85.239.49.68:4443
@@ -1235,7 +1255,6 @@ DROP dead endpoint :: dl-google.hopto.org:443
 DROP dead endpoint :: 158.160.105.121:51102
 DROP dead endpoint :: 158.160.221.132:443
 DROP dead endpoint :: 212.113.119.31:443
-DROP dead endpoint :: 85.192.40.51:443
 DROP dead endpoint :: 103.192.179.132:443
 DROP dead endpoint :: 219.76.13.183:443
 DROP dead endpoint :: 219.76.13.183:443
@@ -1314,6 +1333,7 @@ DROP dead endpoint :: 104.234.239.201:8880
 DROP dead endpoint :: 104.234.239.201:8880
 DROP dead endpoint :: 106.248.211.16:30075
 DROP dead endpoint :: 106.248.211.16:30075
+DROP dead endpoint :: 123.111.169.70:443
 DROP dead endpoint :: 138.124.30.8:443
 DROP dead endpoint :: 138.124.32.78:443
 DROP dead endpoint :: 138.124.32.78:443
@@ -1350,6 +1370,7 @@ DROP dead endpoint :: 188.241.241.28:2053
 DROP dead endpoint :: 188.241.241.29:2053
 DROP dead endpoint :: 188.253.19.248:2053
 DROP dead endpoint :: 188.253.23.30:443
+DROP dead endpoint :: 188.253.25.51:443
 DROP dead endpoint :: 193.124.190.14:443
 DROP dead endpoint :: 194.36.179.17:2053
 DROP dead endpoint :: 194.87.71.102:443
@@ -1504,6 +1525,10 @@ DROP dead endpoint :: nl-3.bexum.fun:443
 DROP dead endpoint :: nl-3.bexum.fun:443
 DROP dead endpoint :: nl-bex-1.bexum.fun:443
 DROP dead endpoint :: sw-1.bexum.fun:443
+DROP dead endpoint :: 04535dt.us8.h1clayd.click:443
+DROP dead endpoint :: 04535dt.us8.h1clayd.click:443
+DROP dead endpoint :: 04535dt.us8.h1clayd.click:443
+DROP dead endpoint :: 04535dt.us8.h1clayd.click:443
 DROP dead endpoint :: 0592efg.us8.h1clayd.click:443
 DROP dead endpoint :: 0592efg.us8.h1clayd.click:443
 DROP dead endpoint :: 112.171.78.221:13579
@@ -1564,41 +1589,68 @@ DROP dead endpoint :: 0.0.0.0:1
 DROP dead endpoint :: 0.0.0.0:2
 DROP dead endpoint :: 0.0.0.0:3
 DROP dead endpoint :: 0.0.0.0:4
+DROP dead endpoint :: 46.28.71.247:443
+DROP dead endpoint :: 46.28.71.247:443
+DROP dead endpoint :: 46.28.71.247:443
+DROP dead endpoint :: 37.9.4.238:8443
 DROP dead endpoint :: 185.248.143.193:443
 DROP dead endpoint :: 132.226.226.189:50160
+DROP dead endpoint :: 169.40.37.218:25330
+DROP dead endpoint :: 151.115.101.137:443
 DROP dead endpoint :: 212.227.235.66:8445
 DROP dead endpoint :: 109.66.98.201:443
 DROP dead endpoint :: 2.27.26.145:443
+DROP dead endpoint :: 153.52.85.142:8443
 DROP dead endpoint :: 196.245.52.183:443
 DROP dead endpoint :: 196.245.52.183:443
+DROP dead endpoint :: 35752dr.es1.hopnode.icu:25330
 DROP dead endpoint :: 188.225.25.96:443
 DROP dead endpoint :: 84.75.64.92:25330
+DROP dead endpoint :: 169.40.37.218:25330
 DROP dead endpoint :: 79.182.39.131:443
+DROP dead endpoint :: 35752dr.es1.hopnode.icu:25330
 DROP dead endpoint :: 143.246.41.217:443
 DROP dead endpoint :: 45.133.149.212:25323
+DROP dead endpoint :: 153.52.85.142:8443
 DROP dead endpoint :: 193.122.106.29:20000
 DROP dead endpoint :: 196.245.52.178:443
 DROP dead endpoint :: vpn-tw-002.fastervpn.world:443
+DROP dead endpoint :: 164.37.224.51:443
 DROP dead endpoint :: 89.169.54.244:443
+DROP dead endpoint :: 151.115.101.137:443
 DROP dead endpoint :: 171.22.183.158:42848
 DROP dead endpoint :: 31.77.126.2:443
 DROP dead endpoint :: 185.81.164.139:443
 DROP dead endpoint :: 45.133.149.214:443
-DROP dead endpoint :: 144.31.171.1:443
+DROP dead endpoint :: 15b171g.nl7.h1clayd.click:443
+DROP dead endpoint :: 15b171g.nl7.h1clayd.click:443
 DROP dead endpoint :: 152.32.254.68:5010
 DROP dead endpoint :: 144.31.217.217:443
+DROP dead endpoint :: 164.37.224.51:443
+DROP dead endpoint :: 13.143.239.6:443
 DROP dead endpoint :: 128.254.186.146:13337
+DROP dead endpoint :: 153.52.85.142:8443
 DROP dead endpoint :: 144.31.217.217:443
+DROP dead endpoint :: 9a7c6ct.msk5.hopnode.icu:443
 DROP dead endpoint :: 89.169.54.244:443
+DROP dead endpoint :: 196.196.148.85:443
 DROP dead endpoint :: 89.169.54.244:443
 DROP dead endpoint :: 188.225.25.96:443
 DROP dead endpoint :: vpn-tw-002.fastervpn.world:443
+DROP dead endpoint :: 15b171g.nl7.h1clayd.click:443
+DROP dead endpoint :: cdn-usa.peregrine-sub.net:25323
 DROP dead endpoint :: 179.254.94.184:8443
 DROP dead endpoint :: 179.254.115.194:8443
+DROP dead endpoint :: 151.115.101.137:443
 DROP dead endpoint :: 43.249.172.27:443
+DROP dead endpoint :: cdn-usa.peregrine-sub.net:25323
 DROP dead endpoint :: 160.187.100.109:443
+DROP dead endpoint :: 15b171g.nl7.h1clayd.click:443
 DROP dead endpoint :: lt-tcp.h1.vpnprime.ru:443
+DROP dead endpoint :: ee1.nngo.cc:443
+DROP dead endpoint :: cdn-usa.peregrine-sub.net:25323
 DROP dead endpoint :: 132.243.67.224:443
+DROP dead endpoint :: 164.37.224.51:443
 DROP dead endpoint :: 138.2.73.238:50160
 DROP dead endpoint :: 50.7.38.243:443
 DROP dead endpoint :: 31.77.126.2:443
@@ -1780,7 +1832,6 @@ DROP dead endpoint :: 72.56.34.155:9443
 DROP dead endpoint :: 218.152.227.25:12000
 DROP dead endpoint :: 55661dt.nl26.hopnode.icu:443
 DROP dead endpoint :: 55661dt.nl26.hopnode.icu:443
-DROP dead endpoint :: 55661dt.nl26.hopnode.icu:443
 DROP dead endpoint :: 55661dt.nl9.hopnode.icu:443
 DROP dead endpoint :: 55661dt.nl9.hopnode.icu:443
 DROP dead endpoint :: 55661dt.nl9.hopnode.icu:443
@@ -1797,7 +1848,7 @@ DROP dead endpoint :: ba59b8x.nl9.hopnode.icu:443
 DROP dead endpoint :: ba59b8x.nl9.hopnode.icu:443
 DROP dead endpoint :: ba59b8x.nl9.hopnode.icu:443
 DROP dead endpoint :: ba59b8x.nl9.hopnode.icu:443
-DROP dead endpoint :: ddddddd.r0-6.cc.cd:443
+DROP dead endpoint :: www.fervian.ir:443
 DROP dead endpoint :: 84.252.149.198:4436
 DROP dead endpoint :: 176.114.122.24:4436
 DROP dead endpoint :: 217.16.21.98:27472
@@ -2042,7 +2093,6 @@ DROP dead endpoint :: 91.219.227.200:7443
 DROP dead endpoint :: 79.174.95.135:5447
 DROP dead endpoint :: 79.174.95.135:5443
 DROP dead endpoint :: 79.174.95.135:5447
-DROP dead endpoint :: 158.160.143.248:7777
 DROP dead endpoint :: 51.250.64.186:443
 DROP dead endpoint :: 84.201.131.144:443
 DROP dead endpoint :: 158.160.105.121:51102
@@ -2118,15 +2168,8 @@ DROP dead endpoint :: 37.139.34.145:443
 DROP dead endpoint :: 37.139.34.145:8443
 DROP dead endpoint :: 95.163.212.112:443
 DROP dead endpoint :: 217.16.27.216:8443
-DROP dead endpoint :: 176.108.243.97:9881
-DROP dead endpoint :: 176.108.243.97:9881
-DROP dead endpoint :: 176.108.243.97:9881
-DROP dead endpoint :: 176.108.243.97:9881
-DROP dead endpoint :: 176.108.243.97:9881
-DROP dead endpoint :: 176.108.243.97:9881
-DROP dead endpoint :: 176.108.243.97:9881
-DROP dead endpoint :: 176.108.243.97:9881
 DROP dead endpoint :: 109.120.132.6:443
+DROP dead endpoint :: 109.120.179.99:443
 DROP dead endpoint :: 89.208.230.173:443
 DROP dead endpoint :: 185.241.195.144:443
 DROP dead endpoint :: 89.208.231.102:1488
@@ -2232,6 +2275,8 @@ DROP dead endpoint :: 5.188.142.9:443
 DROP dead endpoint :: 176.108.243.192:9880
 DROP dead endpoint :: 176.108.245.73:443
 DROP dead endpoint :: 78.159.245.75:9002
+DROP dead endpoint :: 78.159.240.11:445
+DROP dead endpoint :: 78.159.246.83:445
 DROP dead endpoint :: 78.159.250.155:8443
 DROP dead endpoint :: 5.188.72.87:443
 DROP dead endpoint :: 176.108.246.58:9881
@@ -2448,6 +2493,7 @@ DROP dead endpoint :: 78.159.250.214:443
 DROP dead endpoint :: 78.159.250.214:443
 DROP dead endpoint :: 163.245.42.48:443
 DROP dead endpoint :: 84.32.100.149:443
+DROP dead endpoint :: randomquaint.net:2053
 DROP dead endpoint :: freetg.ghost-service.cc:443
 DROP dead endpoint :: 78.159.246.85:2053
 DROP dead endpoint :: 78.159.250.214:443
@@ -2459,6 +2505,7 @@ DROP dead endpoint :: fitindoor.net:2053
 DROP dead endpoint :: 84.32.100.149:443
 DROP dead endpoint :: fitindoor.net:2053
 DROP dead endpoint :: 45.9.156.42:443
+DROP dead endpoint :: 78.159.246.179:2053
 DROP dead endpoint :: 45.9.156.24:443
 DROP dead endpoint :: 78.159.250.214:443
 DROP dead endpoint :: 78.159.250.214:443
@@ -2507,6 +2554,7 @@ DROP dead endpoint :: finkawwwbroy5.qcloud.surf:20324
 DROP dead endpoint :: tg1.cdnphotos.org:443
 DROP dead endpoint :: finkawwwbroy5.qcloud.surf:20324
 DROP dead endpoint :: dismissaltree.net:2053
+DROP dead endpoint :: 78.159.246.179:2053
 DROP dead endpoint :: 185.141.227.180:2053
 DROP dead endpoint :: 78.159.246.85:2053
 DROP dead endpoint :: finkawwwbroy5.qcloud.surf:20324
@@ -2592,7 +2640,6 @@ DROP dead endpoint :: 185.141.227.180:2053
 DROP dead endpoint :: 47.237.74.17:16263
 DROP dead endpoint :: 146.56.45.96:443
 DROP dead endpoint :: 134.185.100.238:8443
-DROP dead endpoint :: 89.35.14.34:443
 DROP dead endpoint :: 47.237.74.17:16263
 DROP dead endpoint :: 154.21.203.106:51279
 DROP dead endpoint :: 154.21.203.106:51279
@@ -2601,8 +2648,6 @@ DROP dead endpoint :: 140.225.199.234:443
 DROP dead endpoint :: 154.21.203.106:21033
 DROP dead endpoint :: 213.165.56.102:443
 DROP dead endpoint :: 47.237.74.17:16263
-DROP dead endpoint :: 89.35.14.31:443
-DROP dead endpoint :: md2.univesalsrv.com:443
 DROP dead endpoint :: 154.21.203.106:21033
 DROP dead endpoint :: du-rov.secureservice.top:8443
 DROP dead endpoint :: milo.rubinaz.xyz:8080
@@ -2681,6 +2726,7 @@ DROP dead endpoint :: 51.250.83.190:5555
 DROP dead endpoint :: lol-sgp-0001.api.neuralrelay.stream:443
 DROP dead endpoint :: srv174.towersflowerss.com:65000
 DROP dead endpoint :: 104.224.157.40:443
+DROP dead endpoint :: 38.147.187.14:443
 DROP dead endpoint :: test.soft-blade.test-cdn-kkk.com:443
 DROP dead endpoint :: ch-gt-01.com:8443
 DROP dead endpoint :: flp.musicperec.ru:443
@@ -2708,23 +2754,14 @@ DROP dead endpoint :: slimelk.com:443
 DROP dead endpoint :: slimelk.com:443
 DROP dead endpoint :: slimelk.com:443
 DROP dead endpoint :: slimelk.com:443
-DROP dead endpoint :: 176.108.243.97:9881
-DROP dead endpoint :: 176.108.243.97:9881
-DROP dead endpoint :: 176.108.243.97:9881
-DROP dead endpoint :: 176.108.243.97:9881
-DROP dead endpoint :: 176.108.243.97:9881
-DROP dead endpoint :: 176.108.243.97:9881
-DROP dead endpoint :: 176.108.243.97:9881
-DROP dead endpoint :: 176.108.243.97:9881
-DROP dead endpoint :: 176.108.243.97:9881
+DROP dead endpoint :: slimelk.com:443
+DROP dead endpoint :: slimelk.com:443
+DROP dead endpoint :: slimelk.com:443
+DROP dead endpoint :: slimelk.com:443
 DROP dead endpoint :: 85.136.80.77:443
 DROP dead endpoint :: ru.fatvenv.space:8443
 DROP dead endpoint :: 85.136.81.101:8443
 DROP dead endpoint :: nld.pink-service.ru:443
-DROP dead endpoint :: 176.108.243.97:9881
-DROP dead endpoint :: 176.108.243.97:9881
-DROP dead endpoint :: 176.108.243.97:9881
-DROP dead endpoint :: 176.108.243.97:9881
 DROP dead endpoint :: fr.safepass.click:443
 DROP dead endpoint :: kz.keepsecurevpn.com:443
 DROP dead endpoint :: tr.safepass.click:443
@@ -2902,39 +2939,62 @@ DROP dead endpoint :: 72.56.34.155:9443
 DROP dead endpoint :: 218.152.227.25:12000
 DROP dead endpoint :: 185.248.143.193:443
 DROP dead endpoint :: 132.226.226.189:50160
+DROP dead endpoint :: 169.40.37.218:25330
+DROP dead endpoint :: 151.115.101.137:443
 DROP dead endpoint :: 212.227.235.66:8445
 DROP dead endpoint :: 109.66.98.201:443
 DROP dead endpoint :: 2.27.26.145:443
+DROP dead endpoint :: 153.52.85.142:8443
 DROP dead endpoint :: 196.245.52.183:443
 DROP dead endpoint :: 196.245.52.183:443
+DROP dead endpoint :: 35752dr.es1.hopnode.icu:25330
 DROP dead endpoint :: 188.225.25.96:443
 DROP dead endpoint :: 84.75.64.92:25330
+DROP dead endpoint :: 169.40.37.218:25330
 DROP dead endpoint :: 79.182.39.131:443
+DROP dead endpoint :: 35752dr.es1.hopnode.icu:25330
 DROP dead endpoint :: 143.246.41.217:443
 DROP dead endpoint :: 45.133.149.212:25323
+DROP dead endpoint :: 153.52.85.142:8443
 DROP dead endpoint :: 193.122.106.29:20000
 DROP dead endpoint :: 196.245.52.178:443
 DROP dead endpoint :: vpn-tw-002.fastervpn.world:443
+DROP dead endpoint :: 164.37.224.51:443
 DROP dead endpoint :: 89.169.54.244:443
+DROP dead endpoint :: 151.115.101.137:443
 DROP dead endpoint :: 171.22.183.158:42848
 DROP dead endpoint :: 31.77.126.2:443
 DROP dead endpoint :: 185.81.164.139:443
 DROP dead endpoint :: 45.133.149.214:443
-DROP dead endpoint :: 144.31.171.1:443
+DROP dead endpoint :: 15b171g.nl7.h1clayd.click:443
+DROP dead endpoint :: 15b171g.nl7.h1clayd.click:443
 DROP dead endpoint :: 152.32.254.68:5010
 DROP dead endpoint :: 144.31.217.217:443
+DROP dead endpoint :: 164.37.224.51:443
+DROP dead endpoint :: 13.143.239.6:443
 DROP dead endpoint :: 128.254.186.146:13337
+DROP dead endpoint :: 153.52.85.142:8443
 DROP dead endpoint :: 144.31.217.217:443
+DROP dead endpoint :: 9a7c6ct.msk5.hopnode.icu:443
 DROP dead endpoint :: 89.169.54.244:443
+DROP dead endpoint :: 196.196.148.85:443
 DROP dead endpoint :: 89.169.54.244:443
 DROP dead endpoint :: 188.225.25.96:443
 DROP dead endpoint :: vpn-tw-002.fastervpn.world:443
+DROP dead endpoint :: 15b171g.nl7.h1clayd.click:443
+DROP dead endpoint :: cdn-usa.peregrine-sub.net:25323
 DROP dead endpoint :: 179.254.94.184:8443
 DROP dead endpoint :: 179.254.115.194:8443
+DROP dead endpoint :: 151.115.101.137:443
 DROP dead endpoint :: 43.249.172.27:443
+DROP dead endpoint :: cdn-usa.peregrine-sub.net:25323
 DROP dead endpoint :: 160.187.100.109:443
+DROP dead endpoint :: 15b171g.nl7.h1clayd.click:443
 DROP dead endpoint :: lt-tcp.h1.vpnprime.ru:443
+DROP dead endpoint :: ee1.nngo.cc:443
+DROP dead endpoint :: cdn-usa.peregrine-sub.net:25323
 DROP dead endpoint :: 132.243.67.224:443
+DROP dead endpoint :: 164.37.224.51:443
 DROP dead endpoint :: 138.2.73.238:50160
 DROP dead endpoint :: 50.7.38.243:443
 DROP dead endpoint :: 31.77.126.2:443
@@ -3183,7 +3243,6 @@ DROP dead endpoint :: 91.219.227.200:7443
 DROP dead endpoint :: 79.174.95.135:5447
 DROP dead endpoint :: 79.174.95.135:5443
 DROP dead endpoint :: 79.174.95.135:5447
-DROP dead endpoint :: 158.160.143.248:7777
 DROP dead endpoint :: 51.250.64.186:443
 DROP dead endpoint :: 84.201.131.144:443
 DROP dead endpoint :: 158.160.105.121:51102
@@ -3259,15 +3318,8 @@ DROP dead endpoint :: 37.139.34.145:443
 DROP dead endpoint :: 37.139.34.145:8443
 DROP dead endpoint :: 95.163.212.112:443
 DROP dead endpoint :: 217.16.27.216:8443
-DROP dead endpoint :: 176.108.243.97:9881
-DROP dead endpoint :: 176.108.243.97:9881
-DROP dead endpoint :: 176.108.243.97:9881
-DROP dead endpoint :: 176.108.243.97:9881
-DROP dead endpoint :: 176.108.243.97:9881
-DROP dead endpoint :: 176.108.243.97:9881
-DROP dead endpoint :: 176.108.243.97:9881
-DROP dead endpoint :: 176.108.243.97:9881
 DROP dead endpoint :: 109.120.132.6:443
+DROP dead endpoint :: 109.120.179.99:443
 DROP dead endpoint :: 89.208.230.173:443
 DROP dead endpoint :: 185.241.195.144:443
 DROP dead endpoint :: 89.208.231.102:1488
@@ -3373,6 +3425,8 @@ DROP dead endpoint :: 5.188.142.9:443
 DROP dead endpoint :: 176.108.243.192:9880
 DROP dead endpoint :: 176.108.245.73:443
 DROP dead endpoint :: 78.159.245.75:9002
+DROP dead endpoint :: 78.159.240.11:445
+DROP dead endpoint :: 78.159.246.83:445
 DROP dead endpoint :: 78.159.250.155:8443
 DROP dead endpoint :: 5.188.72.87:443
 DROP dead endpoint :: 176.108.246.58:9881
@@ -3579,12 +3633,7 @@ DROP dead endpoint :: slimelk.com:443
 DROP dead endpoint :: slimelk.com:443
 DROP dead endpoint :: slimelk.com:443
 DROP dead endpoint :: slimelk.com:443
-DROP dead endpoint :: 176.108.243.97:9881
-DROP dead endpoint :: 176.108.243.97:9881
-DROP dead endpoint :: 176.108.243.97:9881
-DROP dead endpoint :: 176.108.243.97:9881
-DROP dead endpoint :: 176.108.243.97:9881
-DROP dead endpoint :: 176.108.243.97:9881
-DROP dead endpoint :: 176.108.243.97:9881
-DROP dead endpoint :: 176.108.243.97:9881
-DROP dead endpoint :: 176.108.243.97:9881
+DROP dead endpoint :: slimelk.com:443
+DROP dead endpoint :: slimelk.com:443
+DROP dead endpoint :: slimelk.com:443
+DROP dead endpoint :: slimelk.com:443
