@@ -501,15 +501,16 @@ DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp1c09qQVFYbXlScWN
 DROP unsupported/blocked :: #profile-title: WL RUS (wl.txt)
 DROP unsupported/blocked :: #profile-update-interval: 24
 DROP unsupported/blocked :: #announce: Сервера из подписки должны использоваться ТОЛЬКО при белых списках!
-DROP unsupported/blocked :: # Обновлено: 01:53 | 22.12.2026
-DROP unsupported/blocked :: # Всего конфигов: 434
+DROP unsupported/blocked :: # Обновлено: 09:03 | 22.12.2026
+DROP unsupported/blocked :: # Всего конфигов: 437
 DROP unsupported/blocked :: ##################################################
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1jZmI6R2VyZWdldFI4Y3ZRSHpZcg==@5.188.181.201:9030#69.%20SS%20%7C%20CIDR%3A%20VK%20%7C%20TG%3A%20%40wlrustg
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1jZmI6Qk5tQVhYeEFIWXBUUmR6dQ==@5.188.181.201:9020#70.%20SS%20%7C%20CIDR%3A%20VK%20%7C%20TG%3A%20%40wlrustg
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1jZmI6UzdLd1V1N3lCeTU4UzNHYQ==@5.188.181.201:9042#72.%20SS%20%7C%20CIDR%3A%20VK%20%7C%20TG%3A%20%40wlrustg
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1jZmI6YTNHRll0MzZTbTgyVnlzOQ==@5.188.181.201:9000#74.%20SS%20%7C%20CIDR%3A%20VK%20%7C%20TG%3A%20%40wlrustg
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@45.129.133.9:19999#98.%20SS%20%7C%20CIDR%3A%20%3F%20%7C%20TG%3A%20%40wlrustg
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp1c09qQVFYbXlScWNZOGFSQUZGZ2hueVJS@83.166.250.6:51287#312.%20%F0%9F%87%B7%F0%9F%87%BA%20SS%20%7C%20CIDR%3A%20VK%20%7C%20TG%3A%20%40wlrustg
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1jZmI6R2VyZWdldFI4Y3ZRSHpZcg==@5.188.181.201:9030#1.%20SS%20%7C%20CIDR%3A%20VK%20%7C%20TG%3A%20%40wlrustg
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1jZmI6Qk5tQVhYeEFIWXBUUmR6dQ==@5.188.181.201:9020#2.%20SS%20%7C%20CIDR%3A%20VK%20%7C%20TG%3A%20%40wlrustg
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1jZmI6UzdLd1V1N3lCeTU4UzNHYQ==@5.188.181.201:9042#4.%20SS%20%7C%20CIDR%3A%20VK%20%7C%20TG%3A%20%40wlrustg
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1jZmI6YTNHRll0MzZTbTgyVnlzOQ==@5.188.181.201:9000#6.%20SS%20%7C%20CIDR%3A%20VK%20%7C%20TG%3A%20%40wlrustg
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@91.219.212.162:19999?udp=1#206.%20%F0%9F%87%BA%F0%9F%87%B8%20SS%20%7C%20CIDR%3A%20%3F%20%7C%20TG%3A%20%40wlrustg
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@45.129.133.9:19999#207.%20SS%20%7C%20CIDR%3A%20%3F%20%7C%20TG%3A%20%40wlrustg
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp1c09qQVFYbXlScWNZOGFSQUZGZ2hueVJS@83.166.250.6:51287#315.%20%F0%9F%87%B7%F0%9F%87%BA%20SS%20%7C%20CIDR%3A%20VK%20%7C%20TG%3A%20%40wlrustg
 DROP unsupported/blocked :: #announce: Обновлено: 2026-10-18 14:05:51
 DROP unsupported/blocked :: #profile-web-page-url: https://github.com/terik21/HiddifySubs-VlessKeys
 DROP unsupported/blocked :: #profile-title: WhiteKeys
@@ -522,13 +523,13 @@ DROP unsupported/blocked :: #profile-web-page-url:https://t.me/CID_VPN
 DROP unsupported/blocked :: #subscription-userinfo: upload=0; download=0; total=0; expire=0
 DROP unsupported/blocked :: # profile-title: 🏳️ БЕЛЫЕ СПИСКИ 🏳️ WHITE LISTS | CIDR | Только VK, Yandex, CDNvideo, Beeline
 DROP unsupported/blocked :: # profile-update-interval: 1
-DROP unsupported/blocked :: # Date/Time: 2026-12-22 / 06:39 (Moscow)
+DROP unsupported/blocked :: # Date/Time: 2026-12-22 / 18:15 (Moscow)
 DROP unsupported/blocked :: # Количество: 0
 DROP unsupported/blocked :: # For more info and VPN-configs - visit: www.github.com/igareck/vpn-configs-for-russia
 DROP unsupported/blocked :: # profile-title: 🏳️ БЕЛЫЕ СПИСКИ 🏳️ WHITE LISTS | CIDR | Mobile-150-(1)
 DROP unsupported/blocked :: # profile-update-interval: 1
-DROP unsupported/blocked :: # Date/Time: 2026-12-22 / 06:39 (Moscow)
-DROP unsupported/blocked :: # Количество: 78
+DROP unsupported/blocked :: # Date/Time: 2026-12-22 / 18:15 (Moscow)
+DROP unsupported/blocked :: # Количество: 36
 DROP unsupported/blocked :: # For more info and VPN-configs - visit: www.github.com/igareck/vpn-configs-for-russia
 DROP unsupported/blocked :: #profile-update-interval: 1
 DROP unsupported/blocked :: #profile-title: 👻GhostVPN
@@ -537,83 +538,45 @@ DROP unsupported/blocked :: #profile-web-page-url: https://t.me/GhostVpn_net
 DROP unsupported/blocked :: #announce: base64:8J+RuyBHaG9zdFZQTiAtINCR0YvRgdGC0YDRi9C5INC4INCd0LDQtNGR0LbQvdGL0Lkg0JLQn9CdCuKciO+4jyDQotC10LvQtdCz0YDQsNC8OiBAR2hvc3RWcG5fbmV0
 DROP unsupported/blocked :: # profile-title: 🏳️ БЕЛЫЕ СПИСКИ 🏳️ WHITE LISTS | CIDR | Полная • Full
 DROP unsupported/blocked :: # profile-update-interval: 1
-DROP unsupported/blocked :: # Date/Time: 2026-12-22 / 06:39 (Moscow)
-DROP unsupported/blocked :: # Количество: 82
+DROP unsupported/blocked :: # Date/Time: 2026-12-22 / 18:15 (Moscow)
+DROP unsupported/blocked :: # Количество: 41
 DROP unsupported/blocked :: # For more info and VPN-configs - visit: www.github.com/igareck/vpn-configs-for-russia
-DROP duplicate :: vless://277dd0f2-2a43-43bd-b5f1-a5c5d44c3124@176.108.243.97:9881?mode=multi&pbk=Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0&security=reality&serviceName=grpc-tunnel&sid=aabb&sni=dl.google.com&type=grpc&fp=firefox##.𖥔
-DROP duplicate :: vless://277dd0f2-2a43-43bd-b5f1-a5c5d44c3124@176.108.243.97:9881?mode=multi&pbk=Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0&security=reality&serviceName=grpc-tunnel&sid=aabb&sni=dl.google.com&type=grpc&fp=ios##.𖥔
-DROP duplicate :: vless://20d2adff-924f-42be-a966-4a55d44a2db9@189.74.118.18:443?security=tls&sni=api.visteno.site&alpn=h2&type=grpc&serviceName=r7Kp4mN9tQ2v&mode=gun&fp=chrome##🇨🇿
-DROP duplicate :: vless://20d2adff-924f-42be-a966-4a55d44a2db9@189.74.118.18:443?security=tls&sni=api.visteno.site&alpn=h2&type=grpc&serviceName=r7Kp4mN9tQ2v&mode=gun&fp=edge##🇨🇿
-DROP duplicate :: vless://20d2adff-924f-42be-a966-4a55d44a2db9@189.74.118.18:443?security=tls&sni=api.visteno.site&alpn=h2&type=grpc&serviceName=r7Kp4mN9tQ2v&mode=gun&fp=firefox##🇨🇿
-DROP duplicate :: vless://20d2adff-924f-42be-a966-4a55d44a2db9@189.74.118.18:443?security=tls&sni=api.visteno.site&alpn=h2&type=grpc&serviceName=r7Kp4mN9tQ2v&mode=gun&fp=safari##🇨🇿
-DROP duplicate :: vless://bacb25df-d1fe-435f-a323-a95f3760a4d8@eg-cai-2-5qztqi1k.blook.network:443?alpn=h2%2Chttp%2F1.1&extra=%7B%22noGRPCHeader%22%3Atrue%2C%22scMaxEachPostBytes%22%3A1000000%2C%22scMinPostsIntervalMs%22%3A30%2C%22xPaddingBytes%22%3A%22100-1000%22%2C%22xmux%22%3A%7B%22cMaxReuseTimes%22%3A%2264-128%22%2C%22hMaxRequestTimes%22%3A%22600-900%22%2C%22hMaxReusableSecs%22%3A%22300-900%22%2C%22maxConnections%22%3A%223-3%22%7D%7D&headerType=&mode=stream-one&path=%2FVLSpdG9k&security=tls&sni=eg-cai-2.blook.network&type=xhttp&host=eg-cai-2.blook.network&allowInsecure=0&fp=chrome##🇪🇬
-DROP duplicate :: vless://bacb25df-d1fe-435f-a323-a95f3760a4d8@eg-cai-2-5qztqi1k.blook.network:443?alpn=h2%2Chttp%2F1.1&extra=%7B%22noGRPCHeader%22%3Atrue%2C%22scMaxEachPostBytes%22%3A1000000%2C%22scMinPostsIntervalMs%22%3A30%2C%22xPaddingBytes%22%3A%22100-1000%22%2C%22xmux%22%3A%7B%22cMaxReuseTimes%22%3A%2264-128%22%2C%22hMaxRequestTimes%22%3A%22600-900%22%2C%22hMaxReusableSecs%22%3A%22300-900%22%2C%22maxConnections%22%3A%223-3%22%7D%7D&headerType=&mode=stream-one&path=%2FVLSpdG9k&security=tls&sni=eg-cai-2.blook.network&type=xhttp&host=eg-cai-2.blook.network&allowInsecure=0&fp=edge##🇪🇬
-DROP duplicate :: vless://bacb25df-d1fe-435f-a323-a95f3760a4d8@eg-cai-2-5qztqi1k.blook.network:443?alpn=h2%2Chttp%2F1.1&extra=%7B%22noGRPCHeader%22%3Atrue%2C%22scMaxEachPostBytes%22%3A1000000%2C%22scMinPostsIntervalMs%22%3A30%2C%22xPaddingBytes%22%3A%22100-1000%22%2C%22xmux%22%3A%7B%22cMaxReuseTimes%22%3A%2264-128%22%2C%22hMaxRequestTimes%22%3A%22600-900%22%2C%22hMaxReusableSecs%22%3A%22300-900%22%2C%22maxConnections%22%3A%223-3%22%7D%7D&headerType=&mode=stream-one&path=%2FVLSpdG9k&security=tls&sni=eg-cai-2.blook.network&type=xhttp&host=eg-cai-2.blook.network&allowInsecure=0&fp=qq##🇪🇬
-DROP duplicate :: vless://bacb25df-d1fe-435f-a323-a95f3760a4d8@eg-cai-2-5qztqi1k.blook.network:443?alpn=h2%2Chttp%2F1.1&extra=%7B%22noGRPCHeader%22%3Atrue%2C%22scMaxEachPostBytes%22%3A1000000%2C%22scMinPostsIntervalMs%22%3A30%2C%22xPaddingBytes%22%3A%22100-1000%22%2C%22xmux%22%3A%7B%22cMaxReuseTimes%22%3A%2264-128%22%2C%22hMaxRequestTimes%22%3A%22600-900%22%2C%22hMaxReusableSecs%22%3A%22300-900%22%2C%22maxConnections%22%3A%223-3%22%7D%7D&headerType=&mode=stream-one&path=%2FVLSpdG9k&security=tls&sni=eg-cai-2.blook.network&type=xhttp&host=eg-cai-2.blook.network&allowInsecure=0&fp=safari##🇪🇬
-DROP duplicate :: vless://20d2adff-924f-42be-a966-4a55d44a2db9@189.74.117.41:443?flow=xtls-rprx-vision&security=reality&sni=riveloire.top&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8&fp=edge##🇫🇷
-DROP duplicate :: vless://20d2adff-924f-42be-a966-4a55d44a2db9@189.74.117.41:443?flow=xtls-rprx-vision&security=reality&sni=riveloire.top&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8&fp=firefox##🇫🇷
-DROP duplicate :: vless://20d2adff-924f-42be-a966-4a55d44a2db9@189.74.117.41:443?flow=xtls-rprx-vision&security=reality&sni=riveloire.top&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8&fp=ios##🇫🇷
-DROP duplicate :: vless://20d2adff-924f-42be-a966-4a55d44a2db9@189.74.117.41:443?flow=xtls-rprx-vision&security=reality&sni=riveloire.top&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8&fp=qq##🇫🇷
-DROP duplicate :: vless://3736a333-65ab-4d59-a7c8-6f2023b4c930@87.228.33.106:443?alpn=http%2F1.1&encryption=none&host=rmjadz.tffee.com&path=%2Fcdn%2Fchunks%2F9SkueXpRPtSP&security=tls&sni=rmjadz.tffee.com&type=ws&fp=ios##🇩🇪
-DROP duplicate :: vless://3736a333-65ab-4d59-a7c8-6f2023b4c930@rmjadz.tffee.com:443?type=ws&security=tls&encryption=none&sni=rmjadz.tffee.com&alpn=http%2F1.1&path=%2Fcdn%2Fchunks%2F9SkueXpRPtSP&host=rmjadz.tffee.com&fp=android##🇩🇪
-DROP duplicate :: vless://3736a333-65ab-4d59-a7c8-6f2023b4c930@rmjadz.tffee.com:443?type=ws&security=tls&encryption=none&sni=rmjadz.tffee.com&alpn=http%2F1.1&path=%2Fcdn%2Fchunks%2F9SkueXpRPtSP&host=rmjadz.tffee.com&fp=ios##🇩🇪
-DROP duplicate :: vless://3736a333-65ab-4d59-a7c8-6f2023b4c930@rmjadz.tffee.com:443?type=ws&security=tls&encryption=none&sni=rmjadz.tffee.com&alpn=http%2F1.1&path=%2Fcdn%2Fchunks%2F9SkueXpRPtSP&host=rmjadz.tffee.com&fp=qq##🇩🇪
-DROP duplicate :: vless://0b30b3e7-3732-4920-9bb1-a0c214b9eb4c@in.onespring.site:443?flow=xtls-rprx-vision&type=raw&security=reality&sni=in.onespring.site&pbk=meO9OFKCOtBeGRyE0dUW-GngmC8o7w8mM0At4EO2sjY&sid=ae6fd740d72b&spx=%2F&fp=chrome##🇩🇪
-DROP duplicate :: vless://0b30b3e7-3732-4920-9bb1-a0c214b9eb4c@in.onespring.site:443?flow=xtls-rprx-vision&type=raw&security=reality&sni=in.onespring.site&pbk=meO9OFKCOtBeGRyE0dUW-GngmC8o7w8mM0At4EO2sjY&sid=ae6fd740d72b&spx=%2F&fp=ios##🇩🇪
-DROP duplicate :: vless://0b30b3e7-3732-4920-9bb1-a0c214b9eb4c@in.onespring.site:443?flow=xtls-rprx-vision&type=raw&security=reality&sni=in.onespring.site&pbk=meO9OFKCOtBeGRyE0dUW-GngmC8o7w8mM0At4EO2sjY&sid=ae6fd740d72b&spx=%2F&fp=qq##🇩🇪
-DROP duplicate :: vless://0b30b3e7-3732-4920-9bb1-a0c214b9eb4c@in.onespring.site:443?flow=xtls-rprx-vision&type=raw&security=reality&sni=in.onespring.site&pbk=meO9OFKCOtBeGRyE0dUW-GngmC8o7w8mM0At4EO2sjY&sid=ae6fd740d72b&spx=%2F&fp=safari##🇩🇪
-DROP duplicate :: vless://3736a333-65ab-4d59-a7c8-6f2023b4c930@87.228.33.106:443?alpn=http%2F1.1&encryption=none&host=rmjadz.tffee.com&path=%2Fcdn%2Fchunks%2F9SkueXpRPtSP&security=tls&sni=rmjadz.tffee.com&type=ws&fp=android##🇩🇪
-DROP duplicate :: vless://3736a333-65ab-4d59-a7c8-6f2023b4c930@87.228.33.106:443?alpn=http%2F1.1&encryption=none&host=rmjadz.tffee.com&path=%2Fcdn%2Fchunks%2F9SkueXpRPtSP&security=tls&sni=rmjadz.tffee.com&type=ws&fp=chrome##🇩🇪
-DROP duplicate :: vless://3736a333-65ab-4d59-a7c8-6f2023b4c930@87.228.33.106:443?alpn=http%2F1.1&encryption=none&host=rmjadz.tffee.com&path=%2Fcdn%2Fchunks%2F9SkueXpRPtSP&security=tls&sni=rmjadz.tffee.com&type=ws&fp=qq##🇩🇪
-DROP duplicate :: vless://3736a333-65ab-4d59-a7c8-6f2023b4c930@rmjadz.tffee.com:443?type=ws&security=tls&encryption=none&sni=rmjadz.tffee.com&alpn=http%2F1.1&path=%2Fcdn%2Fchunks%2F9SkueXpRPtSP&host=rmjadz.tffee.com&fp=chrome##🇩🇪
-DROP duplicate :: vless://277dd0f2-2a43-43bd-b5f1-a5c5d44c3124@176.108.243.97:9881?encryption=none&security=reality&sni=dl.google.com&pbk=Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0&sid=aabb&type=grpc&authority=&serviceName=grpc-tunnel&mode=gun&fp=chrome##🇳🇴
-DROP duplicate :: vless://277dd0f2-2a43-43bd-b5f1-a5c5d44c3124@176.108.243.97:9881?encryption=none&security=reality&sni=dl.google.com&pbk=Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0&sid=aabb&type=grpc&authority=&serviceName=grpc-tunnel&mode=gun&fp=edge##🇳🇴
-DROP duplicate :: vless://277dd0f2-2a43-43bd-b5f1-a5c5d44c3124@176.108.243.97:9881?encryption=none&security=reality&sni=dl.google.com&pbk=Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0&sid=aabb&type=grpc&authority=&serviceName=grpc-tunnel&mode=gun&fp=firefox##🇳🇴
-DROP duplicate :: vless://277dd0f2-2a43-43bd-b5f1-a5c5d44c3124@176.108.243.97:9881?mode=multi&pbk=Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0&security=reality&serviceName=grpc-tunnel&sid=aabb&sni=dl.google.com&type=grpc&fp=edge##🇳🇴
-DROP duplicate :: vless://277dd0f2-2a43-43bd-b5f1-a5c5d44c3124@176.108.243.97:9881?mode=multi&pbk=Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0&security=reality&serviceName=grpc-tunnel&sid=aabb&sni=dl.google.com&type=grpc&fp=qq##🇳🇴
-DROP duplicate :: vless://277dd0f2-2a43-43bd-b5f1-a5c5d44c3124@176.108.243.97:9881?mode=multi&pbk=Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0&security=reality&serviceName=grpc-tunnel&sid=aabb&sni=dl.google.com&type=grpc&fp=safari##🇳🇴
-DROP duplicate :: vless://277dd0f2-2a43-43bd-b5f1-a5c5d44c3124@176.108.243.97:9881?encryption=none&security=reality&sni=dl.google.com&pbk=Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0&sid=aabb&type=grpc&authority=&serviceName=grpc-tunnel&mode=gun&fp=qq##🇳🇴
+DROP duplicate :: vless://910f9c9d-a631-4227-bfca-f5cb65501c48@189.74.118.18:443?security=tls&sni=api.visteno.site&alpn=h2&type=grpc&serviceName=r7Kp4mN9tQ2v&mode=gun&fp=chrome##🇨🇿
+DROP duplicate :: vless://910f9c9d-a631-4227-bfca-f5cb65501c48@189.74.118.18:443?security=tls&sni=api.visteno.site&alpn=h2&type=grpc&serviceName=r7Kp4mN9tQ2v&mode=gun&fp=edge##🇨🇿
+DROP duplicate :: vless://910f9c9d-a631-4227-bfca-f5cb65501c48@189.74.118.18:443?security=tls&sni=api.visteno.site&alpn=h2&type=grpc&serviceName=r7Kp4mN9tQ2v&mode=gun&fp=firefox##🇨🇿
+DROP duplicate :: vless://910f9c9d-a631-4227-bfca-f5cb65501c48@189.74.118.18:443?security=tls&sni=api.visteno.site&alpn=h2&type=grpc&serviceName=r7Kp4mN9tQ2v&mode=gun&fp=ios##🇨🇿
+DROP duplicate :: vless://910f9c9d-a631-4227-bfca-f5cb65501c48@189.74.118.18:443?security=tls&sni=api.visteno.site&alpn=h2&type=grpc&serviceName=r7Kp4mN9tQ2v&mode=gun&fp=qq##🇨🇿
+DROP duplicate :: vless://1ca6edef-a703-486f-9ebc-e4dbd09d0e64@87.242.95.201:6003?type=xhttp&security=tls&encryption=none&sni=finn.centermass.net&alpn=h2&path=%2Fmedia%2Fplayback%2Fv1%2FSessionGateway&mode=packet-up&extra=%7B%22xmux%22%3A&fp=android##🇫🇮
+DROP duplicate :: vless://1ca6edef-a703-486f-9ebc-e4dbd09d0e64@87.242.95.201:6003?type=xhttp&security=tls&encryption=none&sni=finn.centermass.net&alpn=h2&path=%2Fmedia%2Fplayback%2Fv1%2FSessionGateway&mode=packet-up&extra=%7B%22xmux%22%3A&fp=chrome##🇫🇮
+DROP duplicate :: vless://1ca6edef-a703-486f-9ebc-e4dbd09d0e64@87.242.95.201:6003?type=xhttp&security=tls&encryption=none&sni=finn.centermass.net&alpn=h2&path=%2Fmedia%2Fplayback%2Fv1%2FSessionGateway&mode=packet-up&extra=%7B%22xmux%22%3A&fp=edge##🇫🇮
+DROP duplicate :: vless://1ca6edef-a703-486f-9ebc-e4dbd09d0e64@87.242.95.201:6003?type=xhttp&security=tls&encryption=none&sni=finn.centermass.net&alpn=h2&path=%2Fmedia%2Fplayback%2Fv1%2FSessionGateway&mode=packet-up&extra=%7B%22xmux%22%3A&fp=firefox##🇫🇮
+DROP duplicate :: vless://1ca6edef-a703-486f-9ebc-e4dbd09d0e64@87.242.95.201:6003?type=xhttp&security=tls&encryption=none&sni=finn.centermass.net&alpn=h2&path=%2Fmedia%2Fplayback%2Fv1%2FSessionGateway&mode=packet-up&extra=%7B%22xmux%22%3A&fp=qq##🇫🇮
+DROP duplicate :: vless://910f9c9d-a631-4227-bfca-f5cb65501c48@189.74.117.42:443?flow=xtls-rprx-vision&security=reality&sni=riveloire.top&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8&fp=android##🇫🇷
+DROP duplicate :: vless://910f9c9d-a631-4227-bfca-f5cb65501c48@189.74.117.42:443?flow=xtls-rprx-vision&security=reality&sni=riveloire.top&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8&fp=chrome##🇫🇷
+DROP duplicate :: vless://910f9c9d-a631-4227-bfca-f5cb65501c48@189.74.117.42:443?flow=xtls-rprx-vision&security=reality&sni=riveloire.top&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8&fp=firefox##🇫🇷
+DROP duplicate :: vless://910f9c9d-a631-4227-bfca-f5cb65501c48@189.74.117.42:443?flow=xtls-rprx-vision&security=reality&sni=riveloire.top&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8&fp=ios##🇫🇷
+DROP duplicate :: vless://910f9c9d-a631-4227-bfca-f5cb65501c48@189.74.117.42:443?flow=xtls-rprx-vision&security=reality&sni=riveloire.top&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8&fp=safari##🇫🇷
+DROP duplicate :: vless://f0797a52-285f-4ef0-98fe-4f24da9cd2d4@renderer-bridge-1-707.mirra.now:443?sni=renderer-bridge-1-707.mirra.now&alpn=h2&type=grpc&serviceName=VideoRenderer&security=tls&fp=chrome##🇳🇱
+DROP duplicate :: vless://f0797a52-285f-4ef0-98fe-4f24da9cd2d4@renderer-bridge-1-707.mirra.now:443?sni=renderer-bridge-1-707.mirra.now&alpn=h2&type=grpc&serviceName=VideoRenderer&security=tls&fp=edge##🇳🇱
+DROP duplicate :: vless://f0797a52-285f-4ef0-98fe-4f24da9cd2d4@renderer-bridge-1-707.mirra.now:443?sni=renderer-bridge-1-707.mirra.now&alpn=h2&type=grpc&serviceName=VideoRenderer&security=tls&fp=ios##🇳🇱
+DROP duplicate :: vless://f0797a52-285f-4ef0-98fe-4f24da9cd2d4@renderer-bridge-1-707.mirra.now:443?sni=renderer-bridge-1-707.mirra.now&alpn=h2&type=grpc&serviceName=VideoRenderer&security=tls&fp=safari##🇳🇱
 DROP duplicate :: vless://f0797a52-285f-4ef0-98fe-4f24da9cd2d4@renderer-bridge-1-707.mirra.now:443?type=grpc&security=tls&sni=renderer-bridge-1-707.mirra.now&mode=gun&serviceName=VideoRenderer&fp=chrome##🇳🇱
-DROP duplicate :: vless://f0797a52-285f-4ef0-98fe-4f24da9cd2d4@renderer-bridge-1-707.mirra.now:443?type=grpc&security=tls&sni=renderer-bridge-1-707.mirra.now&mode=gun&serviceName=VideoRenderer&fp=qq##🇳🇱
 DROP duplicate :: vless://f0797a52-285f-4ef0-98fe-4f24da9cd2d4@renderer-bridge-1-707.mirra.now:443?type=grpc&security=tls&sni=renderer-bridge-1-707.mirra.now&mode=gun&serviceName=VideoRenderer&fp=firefox##🇳🇱
-DROP duplicate :: vless://f0797a52-285f-4ef0-98fe-4f24da9cd2d4@renderer-bridge-1-707.mirra.now:443?type=grpc&security=tls&sni=renderer-bridge-1-707.mirra.now&mode=gun&serviceName=VideoRenderer&fp=safari##🇳🇱
-DROP duplicate :: vless://81b0ed77-97dd-4358-949f-f0db0c18920a@tr-ist-11-5qztqi1k.blook.network:443?type=xhttp&security=tls&sni=tr-ist-11.blook.network&path=%2FVLSpdG9k&host=tr-ist-11.blook.network&mode=stream-one&fp=edge##🇹🇷
-DROP duplicate :: vless://81b0ed77-97dd-4358-949f-f0db0c18920a@tr-ist-11-5qztqi1k.blook.network:443?type=xhttp&security=tls&sni=tr-ist-11.blook.network&path=%2FVLSpdG9k&host=tr-ist-11.blook.network&mode=stream-one&fp=ios##🇹🇷
-DROP duplicate :: vless://81b0ed77-97dd-4358-949f-f0db0c18920a@tr-ist-11-5qztqi1k.blook.network:443?type=xhttp&security=tls&sni=tr-ist-11.blook.network&path=%2FVLSpdG9k&host=tr-ist-11.blook.network&mode=stream-one&fp=qq##🇹🇷
-DROP duplicate :: vless://81b0ed77-97dd-4358-949f-f0db0c18920a@tr-ist-11-5qztqi1k.blook.network:443?type=xhttp&security=tls&sni=tr-ist-11.blook.network&path=%2FVLSpdG9k&host=tr-ist-11.blook.network&mode=stream-one&fp=safari##🇹🇷
-DROP duplicate :: vless://81b0ed77-97dd-4358-949f-f0db0c18920a@tr-ist-11-5qztqi1k.blook.network:443?type=xhttp&security=tls&sni=tr-ist-11.blook.network&path=%2FVLSpdG9k&host=tr-ist-11.blook.network&mode=stream-one&fp=chrome##🇹🇷
-DROP duplicate :: vless://5a193882-3672-41cc-aef9-bb69bf6fa353@153.80.254.27:22260?security=reality&encryption=none&sni=39fa1bx.nl28.kettlemoor.icu&pbk=TpvcD7s9psFISYPRU0Psy66p2N5tOz1R6cQfjOGWm0k&sid=a4c729a66fc5a530&spx=%2F&type=xhttp&path=%2Fc8a61dbaeaf6&host=39fa1bx.nl28.kettlemoor.icu&mode=auto&fp=firefox##🇺🇸
-DROP duplicate :: vless://5a193882-3672-41cc-aef9-bb69bf6fa353@153.80.254.27:22260?security=reality&encryption=none&sni=39fa1bx.nl28.kettlemoor.icu&pbk=TpvcD7s9psFISYPRU0Psy66p2N5tOz1R6cQfjOGWm0k&sid=a4c729a66fc5a530&spx=%2F&type=xhttp&path=%2Fc8a61dbaeaf6&host=39fa1bx.nl28.kettlemoor.icu&mode=auto&fp=ios##🇺🇸
-DROP duplicate :: vless://5a193882-3672-41cc-aef9-bb69bf6fa353@153.80.254.27:22260?security=reality&encryption=none&sni=39fa1bx.nl28.kettlemoor.icu&pbk=TpvcD7s9psFISYPRU0Psy66p2N5tOz1R6cQfjOGWm0k&sid=a4c729a66fc5a530&spx=%2F&type=xhttp&path=%2Fc8a61dbaeaf6&host=39fa1bx.nl28.kettlemoor.icu&mode=auto&fp=qq##🇺🇸
-DROP duplicate :: vless://5a193882-3672-41cc-aef9-bb69bf6fa353@153.80.254.27:22260?security=reality&encryption=none&sni=39fa1bx.nl28.kettlemoor.icu&pbk=TpvcD7s9psFISYPRU0Psy66p2N5tOz1R6cQfjOGWm0k&sid=a4c729a66fc5a530&spx=%2F&type=xhttp&path=%2Fc8a61dbaeaf6&host=39fa1bx.nl28.kettlemoor.icu&mode=auto&fp=safari##🇺🇸
-DROP duplicate :: vless://bc91db10-1fa1-4af2-8210-19f289214eb1@176.108.244.50:443?flow=xtls-rprx-vision&security=reality&sni=usa1.nfnpx.online&pbk=LsesLwq7kI3X91a5oygEXLOyWQwEDSSHltrCppMWCH4&sid=c47eebaddf019503&encryption=none&type=tcp&fp=chrome##🇺🇸
-DROP duplicate :: vless://bc91db10-1fa1-4af2-8210-19f289214eb1@176.108.244.50:443?flow=xtls-rprx-vision&security=reality&sni=usa1.nfnpx.online&pbk=LsesLwq7kI3X91a5oygEXLOyWQwEDSSHltrCppMWCH4&sid=c47eebaddf019503&encryption=none&type=tcp&fp=firefox##🇺🇸
-DROP duplicate :: vless://bc91db10-1fa1-4af2-8210-19f289214eb1@176.108.244.50:443?flow=xtls-rprx-vision&security=reality&sni=usa1.nfnpx.online&pbk=LsesLwq7kI3X91a5oygEXLOyWQwEDSSHltrCppMWCH4&sid=c47eebaddf019503&encryption=none&type=tcp&fp=safari##🇺🇸
-DROP duplicate :: vless://20d2adff-924f-42be-a966-4a55d44a2db9@45.128.131.23:443?flow=xtls-rprx-vision&security=reality&sni=blueridgelink.top&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8&fp=android##🇺🇸
-DROP duplicate :: vless://20d2adff-924f-42be-a966-4a55d44a2db9@45.128.131.23:443?flow=xtls-rprx-vision&security=reality&sni=blueridgelink.top&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8&fp=chrome##🇺🇸
-DROP duplicate :: vless://20d2adff-924f-42be-a966-4a55d44a2db9@45.128.131.23:443?flow=xtls-rprx-vision&security=reality&sni=blueridgelink.top&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8&fp=edge##🇺🇸
-DROP duplicate :: vless://20d2adff-924f-42be-a966-4a55d44a2db9@45.128.131.23:443?flow=xtls-rprx-vision&security=reality&sni=blueridgelink.top&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8&fp=firefox##🇺🇸
-DROP duplicate :: vless://5a193882-3672-41cc-aef9-bb69bf6fa353@87.228.92.105:22981?security=reality&sni=494bbfx.de38.lindqvist.icu&pbk=H_r7ruK_12dbMtb-L18XxE91kxSIeXsNsg6HQBJSNl8&sid=3c339eb4b445bd10&spx=%2F&type=xhttp&path=%2Fd93a7e7df7f1&host=494bbfx.de38.lindqvist.icu&mode=auto&fp=android##🇺🇸
-DROP duplicate :: vless://5a193882-3672-41cc-aef9-bb69bf6fa353@87.228.92.105:22981?security=reality&sni=494bbfx.de38.lindqvist.icu&pbk=H_r7ruK_12dbMtb-L18XxE91kxSIeXsNsg6HQBJSNl8&sid=3c339eb4b445bd10&spx=%2F&type=xhttp&path=%2Fd93a7e7df7f1&host=494bbfx.de38.lindqvist.icu&mode=auto&fp=firefox##🇺🇸
-DROP duplicate :: vless://5a193882-3672-41cc-aef9-bb69bf6fa353@87.228.92.105:22981?security=reality&sni=494bbfx.de38.lindqvist.icu&pbk=H_r7ruK_12dbMtb-L18XxE91kxSIeXsNsg6HQBJSNl8&sid=3c339eb4b445bd10&spx=%2F&type=xhttp&path=%2Fd93a7e7df7f1&host=494bbfx.de38.lindqvist.icu&mode=auto&fp=ios##🇺🇸
-DROP duplicate :: vless://5a193882-3672-41cc-aef9-bb69bf6fa353@87.228.92.105:22981?security=reality&sni=494bbfx.de38.lindqvist.icu&pbk=H_r7ruK_12dbMtb-L18XxE91kxSIeXsNsg6HQBJSNl8&sid=3c339eb4b445bd10&spx=%2F&type=xhttp&path=%2Fd93a7e7df7f1&host=494bbfx.de38.lindqvist.icu&mode=auto&fp=qq##🇺🇸
-DROP duplicate :: vless://5a193882-3672-41cc-aef9-bb69bf6fa353@87.228.92.105:22981?security=reality&sni=d3c3bdt.de38.lindqvist.icu&pbk=OtP0U-z9Pa8Df-wv-ssTr_kL3w47DZmGvxJvM3EPgkg&sid=9c2e0554927f104f&fp=android##🇺🇸
-DROP duplicate :: vless://5a193882-3672-41cc-aef9-bb69bf6fa353@87.228.92.105:22981?security=reality&sni=d3c3bdt.de38.lindqvist.icu&pbk=OtP0U-z9Pa8Df-wv-ssTr_kL3w47DZmGvxJvM3EPgkg&sid=9c2e0554927f104f&fp=chrome##🇺🇸
-DROP duplicate :: vless://5a193882-3672-41cc-aef9-bb69bf6fa353@87.228.92.105:22981?security=reality&sni=d3c3bdt.de38.lindqvist.icu&pbk=OtP0U-z9Pa8Df-wv-ssTr_kL3w47DZmGvxJvM3EPgkg&sid=9c2e0554927f104f&fp=firefox##🇺🇸
-DROP duplicate :: vless://5a193882-3672-41cc-aef9-bb69bf6fa353@87.228.92.105:22981?security=reality&sni=d3c3bdt.de38.lindqvist.icu&pbk=OtP0U-z9Pa8Df-wv-ssTr_kL3w47DZmGvxJvM3EPgkg&sid=9c2e0554927f104f&fp=ios##🇺🇸
-DROP duplicate :: vless://bc91db10-1fa1-4af2-8210-19f289214eb1@176.108.244.50:443?flow=xtls-rprx-vision&security=reality&sni=usa1.nfnpx.online&pbk=LsesLwq7kI3X91a5oygEXLOyWQwEDSSHltrCppMWCH4&sid=c47eebaddf019503&encryption=none&type=tcp&fp=ios##🇺🇸
-DROP duplicate :: vless://0c492b73-98de-4ad2-bbe9-eb25661d17ac@185.105.91.243:443?encryption=none&security=tls&sni=byyzz.pages.dev&type=ws&path=%2F%3Fproxyip%3Dproxyip.oracle.cmliussss.net&host=byyzz.pages.dev&fp=android##🌐
-DROP duplicate :: vless://0c492b73-98de-4ad2-bbe9-eb25661d17ac@185.105.91.243:443?encryption=none&security=tls&sni=byyzz.pages.dev&type=ws&path=%2F%3Fproxyip%3Dproxyip.oracle.cmliussss.net&host=byyzz.pages.dev&fp=chrome##🌐
-DROP duplicate :: vless://0c492b73-98de-4ad2-bbe9-eb25661d17ac@185.105.91.243:443?encryption=none&security=tls&sni=byyzz.pages.dev&type=ws&path=%2F%3Fproxyip%3Dproxyip.oracle.cmliussss.net&host=byyzz.pages.dev&fp=edge##🌐
-DROP duplicate :: vless://0c492b73-98de-4ad2-bbe9-eb25661d17ac@185.105.91.243:443?encryption=none&security=tls&sni=byyzz.pages.dev&type=ws&path=%2F%3Fproxyip%3Dproxyip.oracle.cmliussss.net&host=byyzz.pages.dev&fp=firefox##🌐
-DROP duplicate :: vless://0c492b73-98de-4ad2-bbe9-eb25661d17ac@185.105.91.243:443?encryption=none&security=tls&sni=byyzz.pages.dev&type=ws&path=%2F%3Fproxyip%3Dproxyip.oracle.cmliussss.net&host=byyzz.pages.dev&fp=qq##🌐
-DROP duplicate :: vless://0c492b73-98de-4ad2-bbe9-eb25661d17ac@185.105.91.243:443?encryption=none&security=tls&sni=byyzz.pages.dev&type=ws&path=%2F%3Fproxyip%3Dproxyip.oracle.cmliussss.net&host=byyzz.pages.dev&fp=safari##🌐
-DROP duplicate :: vless://1f8fcf63-0409-457a-ab8c-7d128314e96c@138.16.205.99:443?flow=xtls-rprx-vision&security=tls&sni=app.streamru38.net&fp=edge##🌐
-DROP duplicate :: vless://1f8fcf63-0409-457a-ab8c-7d128314e96c@138.16.205.99:443?flow=xtls-rprx-vision&security=tls&sni=app.streamru38.net&fp=firefox##🌐
-DROP duplicate :: vless://1f8fcf63-0409-457a-ab8c-7d128314e96c@138.16.205.99:443?flow=xtls-rprx-vision&security=tls&sni=app.streamru38.net&fp=ios##🌐
-DROP duplicate :: vless://1f8fcf63-0409-457a-ab8c-7d128314e96c@138.16.205.99:443?flow=xtls-rprx-vision&security=tls&sni=app.streamru38.net&fp=chrome##🌐
-DROP duplicate :: hysteria2://20d2adff-924f-42be-a966-4a55d44a2db9@edge.rivenelo.top:54183/?sni=edge.rivenelo.top##🇧🇬
-DROP duplicate :: hysteria2://20d2adff-924f-42be-a966-4a55d44a2db9@189.74.114.215:54183?sni=edge.rivenelo.top##🇳🇱
+DROP duplicate :: vless://ad002f6c-5290-4545-8384-219375a33fcf@168.113.137.224:30005?security=tls&sni=bridge1.volkswagenman.ru&type=grpc&serviceName=brnl&fp=android##🇳🇱
+DROP duplicate :: vless://ad002f6c-5290-4545-8384-219375a33fcf@168.113.137.224:30005?security=tls&sni=bridge1.volkswagenman.ru&type=grpc&serviceName=brnl&fp=chrome##🇳🇱
+DROP duplicate :: vless://ad002f6c-5290-4545-8384-219375a33fcf@168.113.137.224:30005?security=tls&sni=bridge1.volkswagenman.ru&type=grpc&serviceName=brnl&fp=firefox##🇳🇱
+DROP duplicate :: vless://ad002f6c-5290-4545-8384-219375a33fcf@168.113.137.224:30005?security=tls&sni=bridge1.volkswagenman.ru&type=grpc&serviceName=brnl&fp=ios##🇳🇱
+DROP duplicate :: vless://ad002f6c-5290-4545-8384-219375a33fcf@168.113.137.224:30005?security=tls&sni=bridge1.volkswagenman.ru&type=grpc&serviceName=brnl&fp=qq##🇳🇱
+DROP duplicate :: vless://f0797a52-285f-4ef0-98fe-4f24da9cd2d4@renderer-bridge-1-707.mirra.now:443?sni=renderer-bridge-1-707.mirra.now&alpn=h2&type=grpc&serviceName=VideoRenderer&security=tls&fp=qq##🇳🇱
+DROP duplicate :: vless://f0797a52-285f-4ef0-98fe-4f24da9cd2d4@renderer-bridge-1-707.mirra.now:443?type=grpc&security=tls&sni=renderer-bridge-1-707.mirra.now&mode=gun&serviceName=VideoRenderer&fp=android##🇳🇱
+DROP duplicate :: vless://f0797a52-285f-4ef0-98fe-4f24da9cd2d4@renderer-bridge-1-707.mirra.now:443?type=grpc&security=tls&sni=renderer-bridge-1-707.mirra.now&mode=gun&serviceName=VideoRenderer&fp=ios##🇳🇱
+DROP duplicate :: vless://f0797a52-285f-4ef0-98fe-4f24da9cd2d4@renderer-bridge-1-707.mirra.now:443?type=grpc&security=tls&sni=renderer-bridge-1-707.mirra.now&mode=gun&serviceName=VideoRenderer&fp=qq##🇳🇱
+DROP duplicate :: vless://910f9c9d-a631-4227-bfca-f5cb65501c48@45.128.131.24:443?flow=xtls-rprx-vision&security=reality&sni=blueridgelink.top&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8&fp=android##🇺🇸
+DROP duplicate :: vless://910f9c9d-a631-4227-bfca-f5cb65501c48@45.128.131.24:443?flow=xtls-rprx-vision&security=reality&sni=blueridgelink.top&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8&fp=chrome##🇺🇸
+DROP duplicate :: vless://910f9c9d-a631-4227-bfca-f5cb65501c48@45.128.131.24:443?flow=xtls-rprx-vision&security=reality&sni=blueridgelink.top&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8&fp=firefox##🇺🇸
+DROP duplicate :: vless://910f9c9d-a631-4227-bfca-f5cb65501c48@45.128.131.24:443?flow=xtls-rprx-vision&security=reality&sni=blueridgelink.top&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8&fp=qq##🇺🇸
+DROP duplicate :: vless://910f9c9d-a631-4227-bfca-f5cb65501c48@45.128.131.24:443?flow=xtls-rprx-vision&security=reality&sni=blueridgelink.top&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8&fp=safari##🇺🇸
+DROP duplicate :: hysteria2://910f9c9d-a631-4227-bfca-f5cb65501c48@189.74.114.215:54183?sni=edge.rivenelo.top##🇳🇱
 DROP unsupported/blocked :: https://pozor.bond/sub/hocyo2cp32gb
 DROP unsupported/blocked :: https://pozor.bond/sub/hocyo2cp32gb
 DROP unsupported/blocked :: #profile-title:🍏 CID VPN 🍏
@@ -1087,17 +1050,18 @@ DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp1c09qQVFYbXlScWN
 DROP unsupported/blocked :: #profile-title: WL RUS (wl.txt)
 DROP unsupported/blocked :: #profile-update-interval: 24
 DROP unsupported/blocked :: #announce: Сервера из подписки должны использоваться ТОЛЬКО при белых списках!
-DROP unsupported/blocked :: # Обновлено: 01:53 | 22.12.2026
-DROP unsupported/blocked :: # Всего конфигов: 434
+DROP unsupported/blocked :: # Обновлено: 09:03 | 22.12.2026
+DROP unsupported/blocked :: # Всего конфигов: 437
 DROP unsupported/blocked :: ##################################################
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1jZmI6R2VyZWdldFI4Y3ZRSHpZcg==@5.188.181.201:9030#69.%20SS%20%7C%20CIDR%3A%20VK%20%7C%20TG%3A%20%40wlrustg
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1jZmI6Qk5tQVhYeEFIWXBUUmR6dQ==@5.188.181.201:9020#70.%20SS%20%7C%20CIDR%3A%20VK%20%7C%20TG%3A%20%40wlrustg
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1jZmI6UzdLd1V1N3lCeTU4UzNHYQ==@5.188.181.201:9042#72.%20SS%20%7C%20CIDR%3A%20VK%20%7C%20TG%3A%20%40wlrustg
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1jZmI6YTNHRll0MzZTbTgyVnlzOQ==@5.188.181.201:9000#74.%20SS%20%7C%20CIDR%3A%20VK%20%7C%20TG%3A%20%40wlrustg
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@45.129.133.9:19999#98.%20SS%20%7C%20CIDR%3A%20%3F%20%7C%20TG%3A%20%40wlrustg
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp1c09qQVFYbXlScWNZOGFSQUZGZ2hueVJS@83.166.250.6:51287#312.%20%F0%9F%87%B7%F0%9F%87%BA%20SS%20%7C%20CIDR%3A%20VK%20%7C%20TG%3A%20%40wlrustg
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1jZmI6R2VyZWdldFI4Y3ZRSHpZcg==@5.188.181.201:9030#1.%20SS%20%7C%20CIDR%3A%20VK%20%7C%20TG%3A%20%40wlrustg
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1jZmI6Qk5tQVhYeEFIWXBUUmR6dQ==@5.188.181.201:9020#2.%20SS%20%7C%20CIDR%3A%20VK%20%7C%20TG%3A%20%40wlrustg
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1jZmI6UzdLd1V1N3lCeTU4UzNHYQ==@5.188.181.201:9042#4.%20SS%20%7C%20CIDR%3A%20VK%20%7C%20TG%3A%20%40wlrustg
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1jZmI6YTNHRll0MzZTbTgyVnlzOQ==@5.188.181.201:9000#6.%20SS%20%7C%20CIDR%3A%20VK%20%7C%20TG%3A%20%40wlrustg
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@91.219.212.162:19999?udp=1#206.%20%F0%9F%87%BA%F0%9F%87%B8%20SS%20%7C%20CIDR%3A%20%3F%20%7C%20TG%3A%20%40wlrustg
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@45.129.133.9:19999#207.%20SS%20%7C%20CIDR%3A%20%3F%20%7C%20TG%3A%20%40wlrustg
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp1c09qQVFYbXlScWNZOGFSQUZGZ2hueVJS@83.166.250.6:51287#315.%20%F0%9F%87%B7%F0%9F%87%BA%20SS%20%7C%20CIDR%3A%20VK%20%7C%20TG%3A%20%40wlrustg
 DROP unsupported/blocked :: # profile-title: 🏳️ БЕЛЫЕ СПИСКИ 🏳️ WHITE LISTS | CIDR | Mobile-150-(1)
 DROP unsupported/blocked :: # profile-update-interval: 1
-DROP unsupported/blocked :: # Date/Time: 2026-12-22 / 06:39 (Moscow)
-DROP unsupported/blocked :: # Количество: 78
+DROP unsupported/blocked :: # Date/Time: 2026-12-22 / 18:15 (Moscow)
+DROP unsupported/blocked :: # Количество: 36
 DROP unsupported/blocked :: # For more info and VPN-configs - visit: www.github.com/igareck/vpn-configs-for-russia
