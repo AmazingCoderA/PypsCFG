@@ -193,25 +193,16 @@ OK 23ms 37.1.214.101:28671 cached
 OK 161ms nl.fatvenv.space:443 cached
 OK 120ms usa.fatvenv.space:443 cached
 OK 45ms dem.fatvenv.space:443 cached
-OK 133ms 185.86.145.118:2053 cached
-OK 155ms 185.86.145.118:443
-OK 99ms 45.90.59.15:443 cached
 OK 124ms 31.177.111.156:443 cached
-OK 167ms 79.174.92.101:443
 OK 130ms 185.86.145.43:7443 cached
-OK 142ms 87.228.33.106:443
-OK 100ms 46.28.71.247:443 cached
-OK 121ms 95.129.236.212:443
-OK 113ms 91.215.41.72:443
+OK 121ms 95.129.236.212:443 cached
 OK 95ms 145.223.68.58:443 cached
-OK 117ms 85.90.197.220:443 cached
-OK 111ms 82.118.16.187:443 cached
+OK 185ms 82.202.178.131:443
 OK 89ms 51.158.206.34:23576 cached
 OK 86ms 51.158.206.26:23576 cached
-OK 120ms 82.118.22.161:443 cached
+OK 146ms 5.178.85.33:443 cached
 OK 127ms 150.251.113.34:443 cached
 OK 121ms 45.9.24.170:443 cached
-OK 146ms 5.178.85.33:443
 OK 7ms 47.253.226.114:443 cached
 OK 71ms 15.204.97.219:23576 cached
 OK 60ms 47.251.108.158:443 cached
@@ -467,183 +458,72 @@ OK 120ms 196.196.204.171:443 cached
 OK 6ms 104.20.5.93:443 cached
 OK 100ms 208.69.78.222:443 cached
 OK 9ms 104.18.30.133:8080 cached
-OK 156ms u1.000000805.kdns.fr:443 cached
-OK 193ms u6.000000805.kdns.fr:443 cached
-OK 108ms 187.55.20.211:2083 cached
-OK 96ms 189.73.45.217:2083 cached
-OK 102ms 200.138.37.191:2083 cached
-OK 231ms 4d4f0et.ee5.tidalnest.shop:443 cached
+OK 6ms 199.34.228.50:443
+OK 113ms cloudflare-ech.com:443
+OK 125ms a3196936.de36.h1clayd.shop:443
+OK 153ms 188.95.52.5:30004
+OK 117ms 143.246.211.66:443
+OK 204ms dh4vwwgmsx80v.cloudfront.net:443
 OK 47ms relieved-alexia-voice-google-7eb68f94.koyeb.app:443 cached
 OK 17ms 104.16.231.132:443 cached
-OK 41ms lay-prairie-corporation-lines.trycloudflare.com:443 cached
-OK 91ms 160.21.150.180:2083 cached
-OK 93ms 179.69.116.216:2083 cached
-OK 100ms 189.31.10.196:2083 cached
-OK 349ms star-tunn4.nuzqav.ir:2012 cached
-OK 265ms 1907f0t.pl14.hopnode.icu:443 cached
-OK 253ms 5f3c83g.pl14.hopnode.icu:443 cached
-OK 204ms 79.182.72.75:443
-OK 227ms cc74a7x.pl14.hopnode.icu:443 cached
+OK 121ms 193.43.104.157:443
+OK 296ms 652d3et.ee5.h1clayd.shop:443
+OK 37ms 172.66.44.95:443
+OK 43ms 172.66.47.161:443
+OK 34ms 104.21.6.186:443 cached
 OK 18ms 104.21.0.1:443 cached
 OK 36ms 104.21.0.87:443 cached
-OK 20ms 104.21.219.160:443 cached
-OK 35ms 104.21.33.59:443 cached
-OK 35ms 104.21.34.106:443 cached
-OK 34ms 104.21.6.186:443 cached
-OK 13ms 104.21.70.21:443
-OK 12ms 104.21.70.228:443
 OK 23ms 172.67.156.147:443 cached
 OK 7ms 172.67.217.240:443 cached
 OK 37ms 188.114.96.3:443 cached
-OK 12ms 188.114.97.3:443
-OK 33ms 188.114.99.137:443 cached
 OK 34ms 172.67.159.162:443 cached
+OK 153ms 109.66.98.32:443
+OK 291ms b99f90x.es2.hopnode.icu:443
+OK 343ms ec5a2bg.es2.hopnode.icu:443
+OK 265ms 1907f0t.pl14.hopnode.icu:443 cached
+OK 253ms 5f3c83g.pl14.hopnode.icu:443 cached
 OK 336ms 19636dx.pl6.hopnode.icu:443 cached
 OK 231ms c739cet.pl6.hopnode.icu:443 cached
 OK 377ms dc56f0g.pl6.hopnode.icu:443 cached
 OK 254ms 19636dx.pl15.hollins.pics:443 cached
-OK 437ms 55661dt.nl15.fenwould.pics:443
-OK 319ms 55661dt.nl15.hopnode.icu:443
-OK 601ms 55661dt.nl9.hopnode.icu:443
-OK 346ms a5f590g.nl15.fenwould.pics:443
+OK 437ms 55661dt.nl15.fenwould.pics:443 cached
+OK 319ms 55661dt.nl15.hopnode.icu:443 cached
+OK 601ms 55661dt.nl9.hopnode.icu:443 cached
+OK 346ms a5f590g.nl15.fenwould.pics:443 cached
 OK 698ms a5f590g.nl15.hopnode.icu:443 cached
-OK 955ms a5f590g.nl26.hopnode.icu:443
-OK 611ms ba59b8x.nl15.fenwould.pics:443
-OK 697ms ba59b8x.nl15.hopnode.icu:443
-OK 748ms ba59b8x.nl9.hopnode.icu:443
+OK 955ms a5f590g.nl26.hopnode.icu:443 cached
+OK 611ms ba59b8x.nl15.fenwould.pics:443 cached
+OK 697ms ba59b8x.nl15.hopnode.icu:443 cached
+OK 279ms ba59b8x.nl26.hopnode.icu:443
+OK 748ms ba59b8x.nl9.hopnode.icu:443 cached
+OK 301ms 0ab0aax.nl22.marrowby.pics:443
+OK 34ms 172.66.40.229:2096
+OK 39ms 104.17.70.206:8443
 OK 9ms 104.19.0.1:443 cached
-OK 12ms 104.17.3.81:80
-OK 17ms 104.16.118.43:2095 cached
-OK 9ms 104.16.6.70:2095 cached
-OK 8ms 104.16.62.25:2095 cached
-OK 9ms 104.17.21.111:2095 cached
-OK 8ms 104.18.139.67:2095 cached
-OK 10ms 170.114.45.239:2095 cached
-OK 33ms 188.114.97.6:2095 cached
+OK 327ms free.server.darknetlk.com:443
+OK 406ms eaf8a1x.es18.fenwould.pics:443
+OK 89ms 195.206.235.200:443
+OK 125ms 109.66.98.202:443
+OK 255ms ab9f61x.de27.hopnode.icu:443
+OK 254ms c2a3fcg.de27.hopnode.icu:443
+OK 339ms c3c488t.de27.hopnode.icu:443
+OK 473ms renderer-bridge-1-707.mirra.now:443 cached
+OK 261ms 3635cct.nl20.h1clayd.shop:443
 OK 72ms cf.meiqiu816.top:2083 cached
-OK 37ms 104.21.79.7:443 cached
-OK 18ms 172.67.139.78:443 cached
-OK 366ms n0.x99999999x-s.kdns.fr:443 cached
-OK 353ms n1.x99999999x-s.kdns.fr:443 cached
-OK 479ms n2.x99999999x-s.kdns.fr:443 cached
-OK 338ms n3.x99999999x-s.kdns.fr:443 cached
-OK 349ms n4.x99999999x-s.kdns.fr:443 cached
-OK 459ms n5.x99999999x-s.kdns.fr:443 cached
-OK 375ms n6.x99999999x-s.kdns.fr:443 cached
-OK 299ms n7.x99999999x-s.kdns.fr:443 cached
-OK 544ms n8.x99999999x-s.kdns.fr:443 cached
-OK 583ms n9.x99999999x-s.kdns.fr:443 cached
-OK 186ms u0.000000805.kdns.fr:443 cached
-OK 171ms u2.000000805.kdns.fr:443 cached
-OK 207ms u3.000000805.kdns.fr:443 cached
-OK 211ms u4.000000805.kdns.fr:443 cached
-OK 194ms u5.000000805.kdns.fr:443 cached
-OK 182ms u7.000000805.kdns.fr:443 cached
-OK 240ms u9.000000805.kdns.fr:443 cached
-OK 35ms 104.21.4.63:443 cached
-OK 35ms 172.67.154.13:443 cached
-OK 204ms h0.1xu.ccwu.cc:443 cached
-OK 160ms h1.1xu.ccwu.cc:443 cached
-OK 187ms h2.1xu.ccwu.cc:443 cached
-OK 188ms h3.1xu.ccwu.cc:443 cached
-OK 237ms hh.1xu.ccwu.cc:443 cached
-OK 215ms u1.0k0.ccwu.cc:443
-OK 153ms u2.0k0.ccwu.cc:443 cached
-OK 213ms u3.0k0.ccwu.cc:443 cached
-OK 212ms u4.0k0.ccwu.cc:443 cached
-OK 236ms u5.0k0.ccwu.cc:443 cached
-OK 244ms u8.0k0.ccwu.cc:443 cached
-OK 243ms u9.0k0.ccwu.cc:443 cached
-OK 54ms www.npmjs.com:443 cached
-OK 36ms 172.67.167.226:443 cached
-OK 203ms b0.000097x.kdns.fr:443
-OK 365ms b2.000097x.kdns.fr:443 cached
-OK 260ms b3.000097x.kdns.fr:443 cached
-OK 201ms b6.w-6.de5.net:443 cached
-OK 249ms h7.y3o.kdns.fr:443 cached
-OK 508ms n0.2034.kdns.fr:443
-OK 455ms n4.2034.kdns.fr:443 cached
-OK 741ms n6.2034.kdns.fr:443
-OK 193ms v8.x99999999x-i.kdns.fr:443 cached
-OK 170ms x1.000016.kdns.fr:443 cached
-OK 458ms b5.000097x.kdns.fr:443
-OK 300ms b6.000097x.kdns.fr:443
-OK 542ms b8.000097x.kdns.fr:443
-OK 273ms b8.w-6.de5.net:443
-OK 388ms h0.y3o.kdns.fr:443 cached
-OK 150ms h1.y3o.kdns.fr:443 cached
-OK 265ms h3.y3o.kdns.fr:443 cached
-OK 677ms h5.y3o.kdns.fr:443
-OK 333ms h8.y3o.kdns.fr:443 cached
-OK 453ms h9.y3o.kdns.fr:443
-OK 333ms n5.2034.kdns.fr:443 cached
-OK 247ms v1.x99999999x-i.kdns.fr:443
-OK 176ms v3.x99999999x-i.kdns.fr:443 cached
-OK 220ms v4.x99999999x-i.kdns.fr:443 cached
-OK 285ms v5.x99999999x-i.kdns.fr:443
-OK 251ms v6.x99999999x-i.kdns.fr:443
-OK 152ms v9.x99999999x-i.kdns.fr:443 cached
-OK 356ms x3.000016.kdns.fr:443
-OK 233ms x5.000016.kdns.fr:443
-OK 179ms x6.000016.kdns.fr:443 cached
-OK 184ms x7.000016.kdns.fr:443 cached
-OK 463ms x8.000016.kdns.fr:443
-OK 208ms x9.000016.kdns.fr:443 cached
-OK 78ms q.99944444.xyz:443 cached
-OK 56ms qq.99944444.xyz:443 cached
-OK 42ms qqq.99944444.xyz:443 cached
-OK 60ms qqqq.99944444.xyz:443 cached
-OK 61ms qqqqq.99944444.xyz:443 cached
-OK 52ms qqqqqqqq.99944444.xyz:443 cached
-OK 204ms s.0ab62183-3cf1-45db-9b75-fc16b366e4af.ccwu.cc:443 cached
-OK 158ms ss.0ab62183-3cf1-45db-9b75-fc16b366e4af.ccwu.cc:443 cached
-OK 145ms sss.0ab62183-3cf1-45db-9b75-fc16b366e4af.ccwu.cc:443 cached
-OK 135ms ssss.0ab62183-3cf1-45db-9b75-fc16b366e4af.ccwu.cc:443 cached
-OK 151ms sssss.0ab62183-3cf1-45db-9b75-fc16b366e4af.ccwu.cc:443 cached
-OK 63ms sssss.444411111.xyz:443 cached
-OK 38ms ssssss.0ab62183-3cf1-45db-9b75-fc16b366e4af.ccwu.cc:443 cached
-OK 263ms d6.j-9.de5.net:443 cached
-OK 210ms g8.j-9.de5.net:443 cached
-OK 116ms l3.j-9.de5.net:443 cached
-OK 253ms n1.w-8.de5.net:443 cached
-OK 278ms n6.w-8.de5.net:443 cached
-OK 171ms r7.w-8.de5.net:443 cached
-OK 175ms r8.w-8.de5.net:443 cached
-OK 127ms r9.w-8.de5.net:443 cached
-OK 105ms t0.w-8.de5.net:443 cached
-OK 120ms t1.w-8.de5.net:443 cached
-OK 152ms x0.j-9.de5.net:443 cached
-OK 248ms n1.w-9.de5.net:443 cached
-OK 284ms n6.w-9.de5.net:443 cached
-OK 178ms r8.w-9.de5.net:443 cached
-OK 62ms t3.w-9.de5.net:443 cached
-OK 308ms 4cbbbbt.nl28.kettlemoor.icu:443
-OK 327ms 64fcdag.nl28.kettlemoor.icu:443
-OK 799ms 4cbbbbt.nl28.hopnode.icu:443 cached
-OK 93ms 82.24.154.216:443 cached
-OK 530ms 39fa1bx.nl28.hopnode.icu:443 cached
-OK 498ms 64fcdag.nl28.hopnode.icu:443 cached
-OK 85ms cdnjs.com:2095 cached
-OK 35ms 104.21.13.111:443 cached
-OK 64ms 172.64.80.1:443 cached
-OK 35ms 172.67.155.224:443 cached
-OK 119ms proxy.csctvawtfagent.com:443 cached
-OK 13ms 104.21.83.169:443
-OK 34ms 172.67.179.59:443 cached
-OK 470ms f1.w-2.de5.net:443
-OK 189ms f6.w-2.de5.net:443 cached
-OK 127ms r9.w-5.de5.net:443 cached
-OK 556ms h1.w-5.de5.net:443
-OK 128ms h4.w-5.de5.net:443 cached
-OK 407ms h7.w-5.de5.net:443
-OK 189ms h8.w-5.de5.net:443 cached
-OK 382ms r5.w-5.de5.net:443
-OK 9ms 104.17.145.145:2053 cached
-OK 35ms 104.26.14.111:2053 cached
-OK 6ms 172.67.67.89:2053 cached
-OK 352ms ad70fbx.nl4.garnetvale.icu:443
-OK 48ms hong-size-half-pdt.trycloudflare.com:443 cached
-OK 219ms upload.appstop.link:443 cached
+OK 136ms 45.88.161.91:443
+OK 141ms 83.141.95.186:2096
+OK 41ms 193.151.163.7:52014
+OK 92ms 82.24.154.57:443
+OK 163ms 79.182.72.116:443
+OK 123ms 179.236.128.213:8443
+OK 121ms 179.236.128.65:8443
+OK 338ms f490dex.de3.brisbyne.shop:443
+OK 54ms 178.93.212.169:52014
+OK 54ms 178.93.212.196:52014
+OK 122ms 151.242.31.133:52014
+OK 545ms saas.sin.fan:443 cached
 OK 16ms 104.21.84.217:443 cached
-OK 160ms unpkg.com:443
+OK 40ms 188.114.99.0:443
+OK 160ms unpkg.com:443 cached
 OK 125ms ws.holograms.media:443 cached
+OK 35ms 104.21.34.106:443 cached
