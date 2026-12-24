@@ -491,8 +491,8 @@ DROP unsupported/blocked :: #profile-web-page-url:https://t.me/CID_VPN
 DROP unsupported/blocked :: #subscription-userinfo: upload=0; download=0; total=0; expire=0
 DROP unsupported/blocked :: # profile-title: 🏴 ЧЕРНЫЕ СПИСКИ 🏴 BLACK LISTS | Полная • Full | VLESS
 DROP unsupported/blocked :: # profile-update-interval: 1
-DROP unsupported/blocked :: # Date/Time: 2026-12-23 / 22:54 (Moscow)
-DROP unsupported/blocked :: # Количество: 227
+DROP unsupported/blocked :: # Date/Time: 2026-12-24 / 06:35 (Moscow)
+DROP unsupported/blocked :: # Количество: 3290
 DROP unsupported/blocked :: # For more info and VPN-configs - visit: www.github.com/igareck/vpn-configs-for-russia
 DROP unsupported/blocked :: #profile-title: WL RUS (selected)
 DROP unsupported/blocked :: #profile-update-interval: 24
@@ -501,15 +501,13 @@ DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp1c09qQVFYbXlScWN
 DROP unsupported/blocked :: #profile-title: WL RUS (wl.txt)
 DROP unsupported/blocked :: #profile-update-interval: 24
 DROP unsupported/blocked :: #announce: Сервера из подписки должны использоваться ТОЛЬКО при белых списках!
-DROP unsupported/blocked :: # Обновлено: 20:07 | 23.12.2026
-DROP unsupported/blocked :: # Всего конфигов: 407
+DROP unsupported/blocked :: # Обновлено: 01:42 | 24.12.2026
+DROP unsupported/blocked :: # Всего конфигов: 411
 DROP unsupported/blocked :: ##################################################
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpEQURlNXd1OTc3M0syTVJBRnVKNjFD@91.219.23.181:34011#183.%20SS%20%7C%20CIDR%3A%20%3F%20%7C%20TG%3A%20%40wlrustg
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpEQURlNXd1OTc3M0syTVJBRnVKNjFD@91.219.23.181:34011#184.%20SS%20%7C%20CIDR%3A%20%3F%20%7C%20TG%3A%20%40wlrustg
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpEQURlNXd1OTc3M0syTVJBRnVKNjFD@91.219.23.181:34011#185.%20SS%20%7C%20CIDR%3A%20%3F%20%7C%20TG%3A%20%40wlrustg
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@91.219.212.162:19999#186.%20SS%20%7C%20CIDR%3A%20%3F%20%7C%20TG%3A%20%40wlrustg
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@91.219.212.162:19999#187.%20SS%20%7C%20CIDR%3A%20%3F%20%7C%20TG%3A%20%40wlrustg
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp1c09qQVFYbXlScWNZOGFSQUZGZ2hueVJS@83.166.250.6:51287#285.%20%F0%9F%87%B7%F0%9F%87%BA%20SS%20%7C%20CIDR%3A%20VK%20%7C%20TG%3A%20%40wlrustg
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpEQURlNXd1OTc3M0syTVJBRnVKNjFD@91.219.23.181:34011#85.%20SS%20%7C%20CIDR%3A%20%3F%20%7C%20TG%3A%20%40wlrustg
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@91.219.212.162:19999#86.%20SS%20%7C%20CIDR%3A%20%3F%20%7C%20TG%3A%20%40wlrustg
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@91.219.212.162:19999#87.%20SS%20%7C%20CIDR%3A%20%3F%20%7C%20TG%3A%20%40wlrustg
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp1c09qQVFYbXlScWNZOGFSQUZGZ2hueVJS@83.166.250.6:51287#289.%20%F0%9F%87%B7%F0%9F%87%BA%20SS%20%7C%20CIDR%3A%20VK%20%7C%20TG%3A%20%40wlrustg
 DROP unsupported/blocked :: #announce: Обновлено: 2026-10-18 14:05:51
 DROP unsupported/blocked :: #profile-web-page-url: https://github.com/terik21/HiddifySubs-VlessKeys
 DROP unsupported/blocked :: #profile-title: WhiteKeys
@@ -522,12 +520,12 @@ DROP unsupported/blocked :: #profile-web-page-url:https://t.me/CID_VPN
 DROP unsupported/blocked :: #subscription-userinfo: upload=0; download=0; total=0; expire=0
 DROP unsupported/blocked :: # profile-title: 🏳️ БЕЛЫЕ СПИСКИ 🏳️ WHITE LISTS | CIDR | Только VK, Yandex, CDNvideo, Beeline
 DROP unsupported/blocked :: # profile-update-interval: 1
-DROP unsupported/blocked :: # Date/Time: 2026-12-23 / 23:27 (Moscow)
+DROP unsupported/blocked :: # Date/Time: 2026-12-24 / 06:20 (Moscow)
 DROP unsupported/blocked :: # Количество: 0
 DROP unsupported/blocked :: # For more info and VPN-configs - visit: www.github.com/igareck/vpn-configs-for-russia
 DROP unsupported/blocked :: # profile-title: 🏳️ БЕЛЫЕ СПИСКИ 🏳️ WHITE LISTS | CIDR | Mobile-150-(1)
 DROP unsupported/blocked :: # profile-update-interval: 1
-DROP unsupported/blocked :: # Date/Time: 2026-12-23 / 23:27 (Moscow)
+DROP unsupported/blocked :: # Date/Time: 2026-12-24 / 06:20 (Moscow)
 DROP unsupported/blocked :: # Количество: 10
 DROP unsupported/blocked :: # For more info and VPN-configs - visit: www.github.com/igareck/vpn-configs-for-russia
 DROP unsupported/blocked :: #profile-update-interval: 1
@@ -537,19 +535,19 @@ DROP unsupported/blocked :: #profile-web-page-url: https://t.me/GhostVpn_net
 DROP unsupported/blocked :: #announce: base64:8J+RuyBHaG9zdFZQTiAtINCR0YvRgdGC0YDRi9C5INC4INCd0LDQtNGR0LbQvdGL0Lkg0JLQn9CdCuKciO+4jyDQotC10LvQtdCz0YDQsNC8OiBAR2hvc3RWcG5fbmV0
 DROP unsupported/blocked :: # profile-title: 🏳️ БЕЛЫЕ СПИСКИ 🏳️ WHITE LISTS | CIDR | Полная • Full
 DROP unsupported/blocked :: # profile-update-interval: 1
-DROP unsupported/blocked :: # Date/Time: 2026-12-23 / 23:27 (Moscow)
+DROP unsupported/blocked :: # Date/Time: 2026-12-24 / 06:20 (Moscow)
 DROP unsupported/blocked :: # Количество: 10
 DROP unsupported/blocked :: # For more info and VPN-configs - visit: www.github.com/igareck/vpn-configs-for-russia
-DROP duplicate :: vless://3b90c5a6-31f9-45e7-bcc3-e875221810a6@185.149.240.133:443?type=xhttp&security=reality&pbk=R0z0ZRW9YQyxW7iiG0zZJRl5R_Ujr9NISD8UoCbc9D4&sid=74442fccfc&sni=splcdn.sbp.vg&path=%2Ffiles&mode=packet-up&fp=chrome##🇩🇪
-DROP duplicate :: vless://3b90c5a6-31f9-45e7-bcc3-e875221810a6@185.149.240.133:443?type=xhttp&security=reality&pbk=R0z0ZRW9YQyxW7iiG0zZJRl5R_Ujr9NISD8UoCbc9D4&sid=74442fccfc&sni=splcdn.sbp.vg&path=%2Ffiles&mode=packet-up&fp=edge##🇩🇪
-DROP duplicate :: vless://3b90c5a6-31f9-45e7-bcc3-e875221810a6@185.149.240.133:443?type=xhttp&security=reality&pbk=R0z0ZRW9YQyxW7iiG0zZJRl5R_Ujr9NISD8UoCbc9D4&sid=74442fccfc&sni=splcdn.sbp.vg&path=%2Ffiles&mode=packet-up&fp=firefox##🇩🇪
-DROP duplicate :: vless://3b90c5a6-31f9-45e7-bcc3-e875221810a6@185.149.240.133:443?type=xhttp&security=reality&pbk=R0z0ZRW9YQyxW7iiG0zZJRl5R_Ujr9NISD8UoCbc9D4&sid=74442fccfc&sni=splcdn.sbp.vg&path=%2Ffiles&mode=packet-up&fp=ios##🇩🇪
-DROP duplicate :: vless://3b90c5a6-31f9-45e7-bcc3-e875221810a6@185.149.240.133:443?type=xhttp&security=reality&pbk=R0z0ZRW9YQyxW7iiG0zZJRl5R_Ujr9NISD8UoCbc9D4&sid=74442fccfc&sni=splcdn.sbp.vg&path=%2Ffiles&mode=packet-up&fp=qq##🇩🇪
-DROP duplicate :: vless://11cc4152-d5a2-2139-9d2a-9b97e5b1aedf@153.79.180.173:443?flow=xtls-rprx-vision&security=tls&sni=entry20.hagrid-connected.com&alpn=h2%2Chttp%2F1.1&allowInsecure=0&fp=ios##🇺🇸
-DROP duplicate :: vless://11cc4152-d5a2-2139-9d2a-9b97e5b1aedf@153.79.180.173:443?flow=xtls-rprx-vision&security=tls&sni=entry20.hagrid-connected.com&alpn=h2%2Chttp%2F1.1&allowInsecure=0&fp=android##🇺🇸
-DROP duplicate :: vless://11cc4152-d5a2-2139-9d2a-9b97e5b1aedf@153.79.180.173:443?flow=xtls-rprx-vision&security=tls&sni=entry20.hagrid-connected.com&alpn=h2%2Chttp%2F1.1&allowInsecure=0&fp=chrome##🇺🇸
-DROP duplicate :: vless://11cc4152-d5a2-2139-9d2a-9b97e5b1aedf@153.79.180.173:443?flow=xtls-rprx-vision&security=tls&sni=entry20.hagrid-connected.com&alpn=h2%2Chttp%2F1.1&allowInsecure=0&fp=edge##🇺🇸
-DROP duplicate :: vless://11cc4152-d5a2-2139-9d2a-9b97e5b1aedf@153.79.180.173:443?flow=xtls-rprx-vision&security=tls&sni=entry20.hagrid-connected.com&alpn=h2%2Chttp%2F1.1&allowInsecure=0&fp=safari##🇺🇸
+DROP duplicate :: vless://cda6a573-7501-42c1-931f-39a861bc13d1@185.229.9.156:8444/?type=tcp&encryption=none&flow=xtls-rprx-vision&security=tls&sni=testkknegr.online&fp=safari##🇩🇪
+DROP duplicate :: vless://cda6a573-7501-42c1-931f-39a861bc13d1@185.229.9.156:8444/?type=tcp&encryption=none&flow=xtls-rprx-vision&security=tls&sni=testkknegr.online&fp=android##🇩🇪
+DROP duplicate :: vless://cda6a573-7501-42c1-931f-39a861bc13d1@185.229.9.156:8444/?type=tcp&encryption=none&flow=xtls-rprx-vision&security=tls&sni=testkknegr.online&fp=firefox##🇩🇪
+DROP duplicate :: vless://cda6a573-7501-42c1-931f-39a861bc13d1@185.229.9.156:8444/?type=tcp&encryption=none&flow=xtls-rprx-vision&security=tls&sni=testkknegr.online&fp=ios##🇩🇪
+DROP duplicate :: vless://cda6a573-7501-42c1-931f-39a861bc13d1@185.229.9.156:8444/?type=tcp&encryption=none&flow=xtls-rprx-vision&security=tls&sni=testkknegr.online&fp=qq##🇩🇪
+DROP duplicate :: vless://ec25f1e3-9a28-4222-ab0e-1f2d8ac8d426@178.20.46.61:2053?flow=xtls-rprx-vision&security=reality&sni=spbu.ru&pbk=e-PWE_TTSNjorZpA48yifjGLdzNnlo04IVDOzVHKNnQ&sid=be6f7f3b9e3a816c&fp=android##🇵🇱
+DROP duplicate :: vless://ec25f1e3-9a28-4222-ab0e-1f2d8ac8d426@178.20.46.61:2053?flow=xtls-rprx-vision&security=reality&sni=spbu.ru&pbk=e-PWE_TTSNjorZpA48yifjGLdzNnlo04IVDOzVHKNnQ&sid=be6f7f3b9e3a816c&fp=chrome##🇵🇱
+DROP duplicate :: vless://ec25f1e3-9a28-4222-ab0e-1f2d8ac8d426@178.20.46.61:2053?flow=xtls-rprx-vision&security=reality&sni=spbu.ru&pbk=e-PWE_TTSNjorZpA48yifjGLdzNnlo04IVDOzVHKNnQ&sid=be6f7f3b9e3a816c&fp=firefox##🇵🇱
+DROP duplicate :: vless://ec25f1e3-9a28-4222-ab0e-1f2d8ac8d426@178.20.46.61:2053?flow=xtls-rprx-vision&security=reality&sni=spbu.ru&pbk=e-PWE_TTSNjorZpA48yifjGLdzNnlo04IVDOzVHKNnQ&sid=be6f7f3b9e3a816c&fp=qq##🇵🇱
+DROP duplicate :: vless://ec25f1e3-9a28-4222-ab0e-1f2d8ac8d426@178.20.46.61:2053?flow=xtls-rprx-vision&security=reality&sni=spbu.ru&pbk=e-PWE_TTSNjorZpA48yifjGLdzNnlo04IVDOzVHKNnQ&sid=be6f7f3b9e3a816c&fp=safari##🇵🇱
 DROP unsupported/blocked :: https://pozor.bond/sub/hocyo2cp32gb
 DROP unsupported/blocked :: https://pozor.bond/sub/hocyo2cp32gb
 DROP unsupported/blocked :: #profile-title:🍏 CID VPN 🍏
@@ -1023,17 +1021,15 @@ DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp1c09qQVFYbXlScWN
 DROP unsupported/blocked :: #profile-title: WL RUS (wl.txt)
 DROP unsupported/blocked :: #profile-update-interval: 24
 DROP unsupported/blocked :: #announce: Сервера из подписки должны использоваться ТОЛЬКО при белых списках!
-DROP unsupported/blocked :: # Обновлено: 20:07 | 23.12.2026
-DROP unsupported/blocked :: # Всего конфигов: 407
+DROP unsupported/blocked :: # Обновлено: 01:42 | 24.12.2026
+DROP unsupported/blocked :: # Всего конфигов: 411
 DROP unsupported/blocked :: ##################################################
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpEQURlNXd1OTc3M0syTVJBRnVKNjFD@91.219.23.181:34011#183.%20SS%20%7C%20CIDR%3A%20%3F%20%7C%20TG%3A%20%40wlrustg
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpEQURlNXd1OTc3M0syTVJBRnVKNjFD@91.219.23.181:34011#184.%20SS%20%7C%20CIDR%3A%20%3F%20%7C%20TG%3A%20%40wlrustg
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpEQURlNXd1OTc3M0syTVJBRnVKNjFD@91.219.23.181:34011#185.%20SS%20%7C%20CIDR%3A%20%3F%20%7C%20TG%3A%20%40wlrustg
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@91.219.212.162:19999#186.%20SS%20%7C%20CIDR%3A%20%3F%20%7C%20TG%3A%20%40wlrustg
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@91.219.212.162:19999#187.%20SS%20%7C%20CIDR%3A%20%3F%20%7C%20TG%3A%20%40wlrustg
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp1c09qQVFYbXlScWNZOGFSQUZGZ2hueVJS@83.166.250.6:51287#285.%20%F0%9F%87%B7%F0%9F%87%BA%20SS%20%7C%20CIDR%3A%20VK%20%7C%20TG%3A%20%40wlrustg
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpEQURlNXd1OTc3M0syTVJBRnVKNjFD@91.219.23.181:34011#85.%20SS%20%7C%20CIDR%3A%20%3F%20%7C%20TG%3A%20%40wlrustg
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@91.219.212.162:19999#86.%20SS%20%7C%20CIDR%3A%20%3F%20%7C%20TG%3A%20%40wlrustg
+DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@91.219.212.162:19999#87.%20SS%20%7C%20CIDR%3A%20%3F%20%7C%20TG%3A%20%40wlrustg
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp1c09qQVFYbXlScWNZOGFSQUZGZ2hueVJS@83.166.250.6:51287#289.%20%F0%9F%87%B7%F0%9F%87%BA%20SS%20%7C%20CIDR%3A%20VK%20%7C%20TG%3A%20%40wlrustg
 DROP unsupported/blocked :: # profile-title: 🏳️ БЕЛЫЕ СПИСКИ 🏳️ WHITE LISTS | CIDR | Mobile-150-(1)
 DROP unsupported/blocked :: # profile-update-interval: 1
-DROP unsupported/blocked :: # Date/Time: 2026-12-23 / 23:27 (Moscow)
+DROP unsupported/blocked :: # Date/Time: 2026-12-24 / 06:20 (Moscow)
 DROP unsupported/blocked :: # Количество: 10
 DROP unsupported/blocked :: # For more info and VPN-configs - visit: www.github.com/igareck/vpn-configs-for-russia
