@@ -491,8 +491,8 @@ DROP unsupported/blocked :: #profile-web-page-url:https://t.me/CID_VPN
 DROP unsupported/blocked :: #subscription-userinfo: upload=0; download=0; total=0; expire=0
 DROP unsupported/blocked :: # profile-title: 🏴 ЧЕРНЫЕ СПИСКИ 🏴 BLACK LISTS | Полная • Full | VLESS
 DROP unsupported/blocked :: # profile-update-interval: 1
-DROP unsupported/blocked :: # Date/Time: 2026-12-24 / 19:29 (Moscow)
-DROP unsupported/blocked :: # Количество: 227
+DROP unsupported/blocked :: # Date/Time: 2026-12-25 / 05:14 (Moscow)
+DROP unsupported/blocked :: # Количество: 3418
 DROP unsupported/blocked :: # For more info and VPN-configs - visit: www.github.com/igareck/vpn-configs-for-russia
 DROP unsupported/blocked :: #profile-title: WL RUS (selected)
 DROP unsupported/blocked :: #profile-update-interval: 24
@@ -501,15 +501,11 @@ DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp1c09qQVFYbXlScWN
 DROP unsupported/blocked :: #profile-title: WL RUS (wl.txt)
 DROP unsupported/blocked :: #profile-update-interval: 24
 DROP unsupported/blocked :: #announce: Сервера из подписки должны использоваться ТОЛЬКО при белых списках!
-DROP unsupported/blocked :: # Обновлено: 16:31 | 24.12.2026
-DROP unsupported/blocked :: # Всего конфигов: 408
+DROP unsupported/blocked :: # Обновлено: 02:59 | 25.12.2026
+DROP unsupported/blocked :: # Всего конфигов: 419
 DROP unsupported/blocked :: ##################################################
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpEQURlNXd1OTc3M0syTVJBRnVKNjFD@91.219.23.181:34011#184.%20SS%20%7C%20CIDR%3A%20%3F%20%7C%20TG%3A%20%40wlrustg
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@91.219.212.162:19999#185.%20SS%20%7C%20CIDR%3A%20%3F%20%7C%20TG%3A%20%40wlrustg
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@91.219.212.186:19999#186.%20SS%20%7C%20CIDR%3A%20%3F%20%7C%20TG%3A%20%40wlrustg
-DROP unsupported/blocked :: ss://chacha20-ietf-poly1305:RKuVgHaluo23jSF0gBHVQh8p_E7Udos6@45.15.155.221:1080#187.%20SS%20%7C%20CIDR%3A%20%3F%20%7C%20TG%3A%20%40wlrustg
-DROP unsupported/blocked :: ss://chacha20-ietf-poly1305:fXUHsnzuJp4TRu6i25SkmYnYNpz2C1hT@45.15.155.221:1080#188.%20SS%20%7C%20CIDR%3A%20%3F%20%7C%20TG%3A%20%40wlrustg
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp1c09qQVFYbXlScWNZOGFSQUZGZ2hueVJS@83.166.250.6:51287#286.%20%F0%9F%87%B7%F0%9F%87%BA%20SS%20%7C%20CIDR%3A%20VK%20%7C%20TG%3A%20%40wlrustg
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpEQURlNXd1OTc3M0syTVJBRnVKNjFD@91.219.23.181:34011#192.%20SS%20%7C%20CIDR%3A%20%3F%20%7C%20TG%3A%20%40wlrustg
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp1c09qQVFYbXlScWNZOGFSQUZGZ2hueVJS@83.166.250.6:51287#297.%20%F0%9F%87%B7%F0%9F%87%BA%20SS%20%7C%20CIDR%3A%20VK%20%7C%20TG%3A%20%40wlrustg
 DROP unsupported/blocked :: #announce: Обновлено: 2026-10-18 14:05:51
 DROP unsupported/blocked :: #profile-web-page-url: https://github.com/terik21/HiddifySubs-VlessKeys
 DROP unsupported/blocked :: #profile-title: WhiteKeys
@@ -522,13 +518,13 @@ DROP unsupported/blocked :: #profile-web-page-url:https://t.me/CID_VPN
 DROP unsupported/blocked :: #subscription-userinfo: upload=0; download=0; total=0; expire=0
 DROP unsupported/blocked :: # profile-title: 🏳️ БЕЛЫЕ СПИСКИ 🏳️ WHITE LISTS | CIDR | Только VK, Yandex, CDNvideo, Beeline
 DROP unsupported/blocked :: # profile-update-interval: 1
-DROP unsupported/blocked :: # Date/Time: 2026-12-24 / 20:58 (Moscow)
+DROP unsupported/blocked :: # Date/Time: 2026-12-25 / 06:51 (Moscow)
 DROP unsupported/blocked :: # Количество: 0
 DROP unsupported/blocked :: # For more info and VPN-configs - visit: www.github.com/igareck/vpn-configs-for-russia
 DROP unsupported/blocked :: # profile-title: 🏳️ БЕЛЫЕ СПИСКИ 🏳️ WHITE LISTS | CIDR | Mobile-150-(1)
 DROP unsupported/blocked :: # profile-update-interval: 1
-DROP unsupported/blocked :: # Date/Time: 2026-12-24 / 20:58 (Moscow)
-DROP unsupported/blocked :: # Количество: 11
+DROP unsupported/blocked :: # Date/Time: 2026-12-25 / 06:51 (Moscow)
+DROP unsupported/blocked :: # Количество: 46
 DROP unsupported/blocked :: # For more info and VPN-configs - visit: www.github.com/igareck/vpn-configs-for-russia
 DROP unsupported/blocked :: #profile-update-interval: 1
 DROP unsupported/blocked :: #profile-title: 👻GhostVPN
@@ -537,20 +533,55 @@ DROP unsupported/blocked :: #profile-web-page-url: https://t.me/GhostVpn_net
 DROP unsupported/blocked :: #announce: base64:8J+RuyBHaG9zdFZQTiAtINCR0YvRgdGC0YDRi9C5INC4INCd0LDQtNGR0LbQvdGL0Lkg0JLQn9CdCuKciO+4jyDQotC10LvQtdCz0YDQsNC8OiBAR2hvc3RWcG5fbmV0
 DROP unsupported/blocked :: # profile-title: 🏳️ БЕЛЫЕ СПИСКИ 🏳️ WHITE LISTS | CIDR | Полная • Full
 DROP unsupported/blocked :: # profile-update-interval: 1
-DROP unsupported/blocked :: # Date/Time: 2026-12-24 / 20:58 (Moscow)
-DROP unsupported/blocked :: # Количество: 16
+DROP unsupported/blocked :: # Date/Time: 2026-12-25 / 06:51 (Moscow)
+DROP unsupported/blocked :: # Количество: 46
 DROP unsupported/blocked :: # For more info and VPN-configs - visit: www.github.com/igareck/vpn-configs-for-russia
-DROP duplicate :: vless://277dd0f2-2a43-43bd-b5f1-a5c5d44c3124@176.108.243.97:9881?type=grpc&security=reality&pbk=Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0&sid=aabb&sni=dl.google.com&mode=gun&serviceName=grpc-tunnel&fp=safari##🇳🇴
-DROP duplicate :: vless://277dd0f2-2a43-43bd-b5f1-a5c5d44c3124@176.108.243.97:9881?type=grpc&security=reality&pbk=Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0&sid=aabb&sni=dl.google.com&mode=gun&serviceName=grpc-tunnel&fp=chrome##🇳🇴
-DROP duplicate :: vless://277dd0f2-2a43-43bd-b5f1-a5c5d44c3124@176.108.243.97:9881?type=grpc&security=reality&pbk=Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0&sid=aabb&sni=dl.google.com&mode=gun&serviceName=grpc-tunnel&fp=edge##🇳🇴
-DROP duplicate :: vless://277dd0f2-2a43-43bd-b5f1-a5c5d44c3124@176.108.243.97:9881?type=grpc&security=reality&pbk=Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0&sid=aabb&sni=dl.google.com&mode=gun&serviceName=grpc-tunnel&fp=ios##🇳🇴
-DROP duplicate :: vless://277dd0f2-2a43-43bd-b5f1-a5c5d44c3124@176.108.243.97:9881?type=grpc&security=reality&pbk=Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0&sid=aabb&sni=dl.google.com&mode=gun&serviceName=grpc-tunnel&fp=qq##🇳🇴
-DROP duplicate :: vless://db926f99-480c-4ae1-96d5-145570b01a93@66.90.90.164:443?type=xhttp&security=tls&encryption=none&sni=db926f99.ferrin.uk&alpn=h2&path=%2F&mode=auto&fp=android##🇳🇱
-DROP duplicate :: vless://db926f99-480c-4ae1-96d5-145570b01a93@66.90.90.164:443?type=xhttp&security=tls&encryption=none&sni=db926f99.ferrin.uk&alpn=h2&path=%2F&mode=auto&fp=edge##🇳🇱
-DROP duplicate :: vless://db926f99-480c-4ae1-96d5-145570b01a93@66.90.90.164:443?type=xhttp&security=tls&encryption=none&sni=db926f99.ferrin.uk&alpn=h2&path=%2F&mode=auto&fp=firefox##🇳🇱
-DROP duplicate :: vless://db926f99-480c-4ae1-96d5-145570b01a93@66.90.90.164:443?type=xhttp&security=tls&encryption=none&sni=db926f99.ferrin.uk&alpn=h2&path=%2F&mode=auto&fp=ios##🇳🇱
-DROP duplicate :: vless://db926f99-480c-4ae1-96d5-145570b01a93@66.90.90.164:443?type=xhttp&security=tls&encryption=none&sni=db926f99.ferrin.uk&alpn=h2&path=%2F&mode=auto&fp=safari##🇳🇱
-DROP duplicate :: hysteria2://40ee5fb3-dff2-42ae-9655-0928c3239ead@46.8.210.117:18241/?sni=work.sywl2live.us##🌐
+DROP duplicate :: vless://f8d52ece-fad4-478d-875d-df6eed3befa7@r7.pythonmakemigreat.wiki:8443?security=reality&type=xhttp&path=%2F&host=cdn.study.golangwikito.cfd&packetEncoding=none&sni=cdn.study.golangwikito.cfd&sid=40a4b9403abe554c&pbk=QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI&mode=packet-up&extra=%7B%22xPaddingBytes%22%3A%22100-500%22%7D&fp=chrome##.𖥔
+DROP duplicate :: vless://f8d52ece-fad4-478d-875d-df6eed3befa7@r7.pythonmakemigreat.wiki:8443?security=reality&type=xhttp&path=%2F&host=cdn.study.golangwikito.cfd&packetEncoding=none&sni=cdn.study.golangwikito.cfd&sid=40a4b9403abe554c&pbk=QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI&mode=packet-up&extra=%7B%22xPaddingBytes%22%3A%22100-500%22%7D&fp=edge##.𖥔
+DROP duplicate :: vless://f8d52ece-fad4-478d-875d-df6eed3befa7@r7.pythonmakemigreat.wiki:8443?security=reality&type=xhttp&path=%2F&host=cdn.study.golangwikito.cfd&packetEncoding=none&sni=cdn.study.golangwikito.cfd&sid=40a4b9403abe554c&pbk=QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI&mode=packet-up&extra=%7B%22xPaddingBytes%22%3A%22100-500%22%7D&fp=firefox##.𖥔
+DROP duplicate :: vless://f8d52ece-fad4-478d-875d-df6eed3befa7@r7.pythonmakemigreat.wiki:8443?security=reality&type=xhttp&path=%2F&host=cdn.study.golangwikito.cfd&packetEncoding=none&sni=cdn.study.golangwikito.cfd&sid=40a4b9403abe554c&pbk=QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI&mode=packet-up&extra=%7B%22xPaddingBytes%22%3A%22100-500%22%7D&fp=ios##.𖥔
+DROP duplicate :: vless://f8d52ece-fad4-478d-875d-df6eed3befa7@r7.pythonmakemigreat.wiki:8443?security=reality&type=xhttp&path=%2F&host=cdn.study.golangwikito.cfd&packetEncoding=none&sni=cdn.study.golangwikito.cfd&sid=40a4b9403abe554c&pbk=QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI&mode=packet-up&extra=%7B%22xPaddingBytes%22%3A%22100-500%22%7D&fp=safari##.𖥔
+DROP duplicate :: vless://f8d52ece-fad4-478d-875d-df6eed3befa7@r8.pythonmakemigreat.wiki:443?type=xhttp&security=reality&encryption=none&sni=cdn.study.golangwikito.cfd&path=%2F&pbk=QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI&mode=packet-up&extra=%7B&fp=android##.𖥔
+DROP duplicate :: vless://f8d52ece-fad4-478d-875d-df6eed3befa7@r8.pythonmakemigreat.wiki:443?type=xhttp&security=reality&encryption=none&sni=cdn.study.golangwikito.cfd&path=%2F&pbk=QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI&mode=packet-up&extra=%7B&fp=edge##.𖥔
+DROP duplicate :: vless://f8d52ece-fad4-478d-875d-df6eed3befa7@r8.pythonmakemigreat.wiki:443?type=xhttp&security=reality&encryption=none&sni=cdn.study.golangwikito.cfd&path=%2F&pbk=QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI&mode=packet-up&extra=%7B&fp=firefox##.𖥔
+DROP duplicate :: vless://f8d52ece-fad4-478d-875d-df6eed3befa7@r8.pythonmakemigreat.wiki:443?type=xhttp&security=reality&encryption=none&sni=cdn.study.golangwikito.cfd&path=%2F&pbk=QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI&mode=packet-up&extra=%7B&fp=ios##.𖥔
+DROP duplicate :: vless://f8d52ece-fad4-478d-875d-df6eed3befa7@r8.pythonmakemigreat.wiki:443?type=xhttp&security=reality&encryption=none&sni=cdn.study.golangwikito.cfd&path=%2F&pbk=QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI&mode=packet-up&extra=%7B&fp=safari##.𖥔
+DROP duplicate :: vless://2b10f340-9fe5-46c8-8440-55251f2fc32b@66.90.90.11:443?security=tls&sni=2b10f340.ferrin.uk&alpn=h2&type=xhttp&path=%2Fai&mode=stream-one&fp=android##🇵🇱
+DROP duplicate :: vless://2b10f340-9fe5-46c8-8440-55251f2fc32b@66.90.90.11:443?security=tls&sni=2b10f340.ferrin.uk&alpn=h2&type=xhttp&path=%2Fai&mode=stream-one&fp=edge##🇵🇱
+DROP duplicate :: vless://2b10f340-9fe5-46c8-8440-55251f2fc32b@66.90.90.11:443?security=tls&sni=2b10f340.ferrin.uk&alpn=h2&type=xhttp&path=%2Fai&mode=stream-one&fp=ios##🇵🇱
+DROP duplicate :: vless://2b10f340-9fe5-46c8-8440-55251f2fc32b@66.90.90.11:443?security=tls&sni=2b10f340.ferrin.uk&alpn=h2&type=xhttp&path=%2Fai&mode=stream-one&fp=safari##🇵🇱
+DROP duplicate :: vless://2b10f340-9fe5-46c8-8440-55251f2fc32b@66.90.90.11:443?type=xhttp&security=tls&sni=2b10f340.ferrin.uk&path=%2Fai&mode=stream-one&encryption=none&fp=android##🇵🇱
+DROP duplicate :: vless://2b10f340-9fe5-46c8-8440-55251f2fc32b@66.90.90.11:443?type=xhttp&security=tls&sni=2b10f340.ferrin.uk&path=%2Fai&mode=stream-one&encryption=none&fp=firefox##🇵🇱
+DROP duplicate :: vless://2b10f340-9fe5-46c8-8440-55251f2fc32b@66.90.90.11:443?type=xhttp&security=tls&sni=2b10f340.ferrin.uk&path=%2Fai&mode=stream-one&encryption=none&fp=ios##🇵🇱
+DROP duplicate :: vless://2b10f340-9fe5-46c8-8440-55251f2fc32b@66.90.90.11:443?type=xhttp&security=tls&sni=2b10f340.ferrin.uk&path=%2Fai&mode=stream-one&encryption=none&fp=safari##🇵🇱
+DROP duplicate :: vless://2b10f340-9fe5-46c8-8440-55251f2fc32b@66.90.90.11:443?security=tls&sni=2b10f340.ferrin.uk&alpn=h2&type=xhttp&path=%2Fai&mode=stream-one&fp=firefox##🇵🇱
+DROP duplicate :: vless://2b10f340-9fe5-46c8-8440-55251f2fc32b@66.90.90.11:443?type=xhttp&security=tls&sni=2b10f340.ferrin.uk&path=%2Fai&mode=stream-one&encryption=none&fp=edge##🇵🇱
+DROP duplicate :: vless://f8d52ece-fad4-478d-875d-df6eed3befa7@r7.pythonmakemigreat.wiki:8443?encryption=none&extra=%7B%22xmux%22%3A+%7B%22maxConnections%22%3A+3%7D%2C+%22xPaddingBytes%22%3A+%22100-500%22%2C+%22scMaxBufferedPosts%22%3A+10%2C+%22scMaxEachPostBytes%22%3A+%22500000-1000000%22%2C+%22scMinPostsIntervalMs%22%3A+%2220-40%22%7D&mode=packet-up&path=%2F&pbk=QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI&security=reality&sid=40a4b9403abe554c&sni=cdn.study.golangwikito.cfd&type=xhttp&fp=ios##🇳🇱
+DROP duplicate :: vless://f8d52ece-fad4-478d-875d-df6eed3befa7@r7.pythonmakemigreat.wiki:8443?encryption=none&extra=%7B%22xmux%22%3A+%7B%22maxConnections%22%3A+3%7D%2C+%22xPaddingBytes%22%3A+%22100-500%22%2C+%22scMaxBufferedPosts%22%3A+10%2C+%22scMaxEachPostBytes%22%3A+%22500000-1000000%22%2C+%22scMinPostsIntervalMs%22%3A+%2220-40%22%7D&mode=packet-up&path=%2F&pbk=QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI&security=reality&sid=40a4b9403abe554c&sni=cdn.study.golangwikito.cfd&type=xhttp&fp=android##🇳🇱
+DROP duplicate :: vless://f8d52ece-fad4-478d-875d-df6eed3befa7@r7.pythonmakemigreat.wiki:8443?encryption=none&extra=%7B%22xmux%22%3A+%7B%22maxConnections%22%3A+3%7D%2C+%22xPaddingBytes%22%3A+%22100-500%22%2C+%22scMaxBufferedPosts%22%3A+10%2C+%22scMaxEachPostBytes%22%3A+%22500000-1000000%22%2C+%22scMinPostsIntervalMs%22%3A+%2220-40%22%7D&mode=packet-up&path=%2F&pbk=QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI&security=reality&sid=40a4b9403abe554c&sni=cdn.study.golangwikito.cfd&type=xhttp&fp=chrome##🇳🇱
+DROP duplicate :: vless://f8d52ece-fad4-478d-875d-df6eed3befa7@r7.pythonmakemigreat.wiki:8443?encryption=none&extra=%7B%22xmux%22%3A+%7B%22maxConnections%22%3A+3%7D%2C+%22xPaddingBytes%22%3A+%22100-500%22%2C+%22scMaxBufferedPosts%22%3A+10%2C+%22scMaxEachPostBytes%22%3A+%22500000-1000000%22%2C+%22scMinPostsIntervalMs%22%3A+%2220-40%22%7D&mode=packet-up&path=%2F&pbk=QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI&security=reality&sid=40a4b9403abe554c&sni=cdn.study.golangwikito.cfd&type=xhttp&fp=edge##🇳🇱
+DROP duplicate :: vless://f8d52ece-fad4-478d-875d-df6eed3befa7@r7.pythonmakemigreat.wiki:8443?encryption=none&extra=%7B%22xmux%22%3A+%7B%22maxConnections%22%3A+3%7D%2C+%22xPaddingBytes%22%3A+%22100-500%22%2C+%22scMaxBufferedPosts%22%3A+10%2C+%22scMaxEachPostBytes%22%3A+%22500000-1000000%22%2C+%22scMinPostsIntervalMs%22%3A+%2220-40%22%7D&mode=packet-up&path=%2F&pbk=QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI&security=reality&sid=40a4b9403abe554c&sni=cdn.study.golangwikito.cfd&type=xhttp&fp=safari##🇳🇱
+DROP duplicate :: vless://f8d52ece-fad4-478d-875d-df6eed3befa7@r8.pythonmakemigreat.wiki:8443?type=xhttp&security=reality&pbk=QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI&sni=cdn.study.golangwikito.cfd&mode=packet-up&extra=&fp=chrome##🇳🇱
+DROP duplicate :: vless://f8d52ece-fad4-478d-875d-df6eed3befa7@r8.pythonmakemigreat.wiki:8443?type=xhttp&security=reality&pbk=QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI&sni=cdn.study.golangwikito.cfd&mode=packet-up&extra=&fp=firefox##🇳🇱
+DROP duplicate :: vless://f8d52ece-fad4-478d-875d-df6eed3befa7@r8.pythonmakemigreat.wiki:8443?type=xhttp&security=reality&pbk=QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI&sni=cdn.study.golangwikito.cfd&mode=packet-up&extra=&fp=ios##🇳🇱
+DROP duplicate :: vless://f8d52ece-fad4-478d-875d-df6eed3befa7@r8.pythonmakemigreat.wiki:8443?type=xhttp&security=reality&pbk=QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI&sni=cdn.study.golangwikito.cfd&mode=packet-up&extra=&fp=qq##🇳🇱
+DROP duplicate :: vless://f8d52ece-fad4-478d-875d-df6eed3befa7@r8.pythonmakemigreat.wiki:8443?type=xhttp&security=reality&pbk=QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI&sni=cdn.study.golangwikito.cfd&mode=packet-up&extra=&fp=safari##🇳🇱
+DROP duplicate :: vless://2b10f340-9fe5-46c8-8440-55251f2fc32b@66.90.90.11:443?security=tls&sni=2b10f340.ferrin.uk&alpn=h2&type=xhttp&path=%2F&mode=auto&fp=android##🇳🇱
+DROP duplicate :: vless://2b10f340-9fe5-46c8-8440-55251f2fc32b@66.90.90.11:443?security=tls&sni=2b10f340.ferrin.uk&alpn=h2&type=xhttp&path=%2F&mode=auto&fp=chrome##🇳🇱
+DROP duplicate :: vless://2b10f340-9fe5-46c8-8440-55251f2fc32b@66.90.90.11:443?security=tls&sni=2b10f340.ferrin.uk&alpn=h2&type=xhttp&path=%2F&mode=auto&fp=ios##🇳🇱
+DROP duplicate :: vless://2b10f340-9fe5-46c8-8440-55251f2fc32b@66.90.90.11:443?security=tls&sni=2b10f340.ferrin.uk&alpn=h2&type=xhttp&path=%2F&mode=auto&fp=qq##🇳🇱
+DROP duplicate :: vless://b7090f8f-13e9-4171-9671-04c12f634397@66.90.91.162:443?type=xhttp&security=tls&encryption=none&sni=b7090f8f.ferrin.uk&alpn=h2&path=%2F&mode=auto&allowInsecure=0&fp=chrome##🇳🇱
+DROP duplicate :: vless://b7090f8f-13e9-4171-9671-04c12f634397@66.90.91.162:443?type=xhttp&security=tls&encryption=none&sni=b7090f8f.ferrin.uk&alpn=h2&path=%2F&mode=auto&allowInsecure=0&fp=qq##🇳🇱
+DROP duplicate :: vless://b7090f8f-13e9-4171-9671-04c12f634397@66.90.91.162:443?type=xhttp&security=tls&encryption=none&sni=b7090f8f.ferrin.uk&alpn=h2&path=%2F&mode=auto&allowInsecure=0&fp=safari##🇳🇱
+DROP duplicate :: vless://b7090f8f-13e9-4171-9671-04c12f634397@66.90.91.162:443?type=xhttp&security=tls&sni=b7090f8f.ferrin.uk&mode=auto&fp=android##🇳🇱
+DROP duplicate :: vless://b7090f8f-13e9-4171-9671-04c12f634397@66.90.91.162:443?type=xhttp&security=tls&sni=b7090f8f.ferrin.uk&mode=auto&fp=chrome##🇳🇱
+DROP duplicate :: vless://b7090f8f-13e9-4171-9671-04c12f634397@66.90.91.162:443?type=xhttp&security=tls&sni=b7090f8f.ferrin.uk&mode=auto&fp=edge##🇳🇱
+DROP duplicate :: vless://b7090f8f-13e9-4171-9671-04c12f634397@66.90.91.162:443?type=xhttp&security=tls&sni=b7090f8f.ferrin.uk&mode=auto&fp=ios##🇳🇱
+DROP duplicate :: vless://b7090f8f-13e9-4171-9671-04c12f634397@66.90.91.162:443?type=xhttp&security=tls&sni=b7090f8f.ferrin.uk&mode=auto&fp=qq##🇳🇱
+DROP duplicate :: vless://2b10f340-9fe5-46c8-8440-55251f2fc32b@66.90.90.11:443?security=tls&sni=2b10f340.ferrin.uk&alpn=h2&type=xhttp&path=%2F&mode=auto&fp=edge##🇳🇱
+DROP duplicate :: vless://b7090f8f-13e9-4171-9671-04c12f634397@66.90.91.162:443?type=xhttp&security=tls&encryption=none&sni=b7090f8f.ferrin.uk&alpn=h2&path=%2F&mode=auto&allowInsecure=0&fp=firefox##🇳🇱
+DROP duplicate :: vless://b7090f8f-13e9-4171-9671-04c12f634397@66.90.91.162:443?type=xhttp&security=tls&encryption=none&sni=b7090f8f.ferrin.uk&alpn=h2&path=%2F&mode=auto&allowInsecure=0&fp=ios##🇳🇱
+DROP duplicate :: vless://b7090f8f-13e9-4171-9671-04c12f634397@66.90.91.162:443?type=xhttp&security=tls&sni=b7090f8f.ferrin.uk&mode=auto&fp=firefox##🇳🇱
 DROP unsupported/blocked :: https://pozor.bond/sub/hocyo2cp32gb
 DROP unsupported/blocked :: https://pozor.bond/sub/hocyo2cp32gb
 DROP unsupported/blocked :: #profile-title:🍏 CID VPN 🍏
@@ -1024,19 +1055,15 @@ DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp1c09qQVFYbXlScWN
 DROP unsupported/blocked :: #profile-title: WL RUS (wl.txt)
 DROP unsupported/blocked :: #profile-update-interval: 24
 DROP unsupported/blocked :: #announce: Сервера из подписки должны использоваться ТОЛЬКО при белых списках!
-DROP unsupported/blocked :: # Обновлено: 16:31 | 24.12.2026
-DROP unsupported/blocked :: # Всего конфигов: 408
+DROP unsupported/blocked :: # Обновлено: 02:59 | 25.12.2026
+DROP unsupported/blocked :: # Всего конфигов: 419
 DROP unsupported/blocked :: ##################################################
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpEQURlNXd1OTc3M0syTVJBRnVKNjFD@91.219.23.181:34011#184.%20SS%20%7C%20CIDR%3A%20%3F%20%7C%20TG%3A%20%40wlrustg
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@91.219.212.162:19999#185.%20SS%20%7C%20CIDR%3A%20%3F%20%7C%20TG%3A%20%40wlrustg
-DROP unsupported/blocked :: ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@91.219.212.186:19999#186.%20SS%20%7C%20CIDR%3A%20%3F%20%7C%20TG%3A%20%40wlrustg
-DROP unsupported/blocked :: ss://chacha20-ietf-poly1305:RKuVgHaluo23jSF0gBHVQh8p_E7Udos6@45.15.155.221:1080#187.%20SS%20%7C%20CIDR%3A%20%3F%20%7C%20TG%3A%20%40wlrustg
-DROP unsupported/blocked :: ss://chacha20-ietf-poly1305:fXUHsnzuJp4TRu6i25SkmYnYNpz2C1hT@45.15.155.221:1080#188.%20SS%20%7C%20CIDR%3A%20%3F%20%7C%20TG%3A%20%40wlrustg
-DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp1c09qQVFYbXlScWNZOGFSQUZGZ2hueVJS@83.166.250.6:51287#286.%20%F0%9F%87%B7%F0%9F%87%BA%20SS%20%7C%20CIDR%3A%20VK%20%7C%20TG%3A%20%40wlrustg
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpEQURlNXd1OTc3M0syTVJBRnVKNjFD@91.219.23.181:34011#192.%20SS%20%7C%20CIDR%3A%20%3F%20%7C%20TG%3A%20%40wlrustg
+DROP unsupported/blocked :: ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp1c09qQVFYbXlScWNZOGFSQUZGZ2hueVJS@83.166.250.6:51287#297.%20%F0%9F%87%B7%F0%9F%87%BA%20SS%20%7C%20CIDR%3A%20VK%20%7C%20TG%3A%20%40wlrustg
 DROP unsupported/blocked :: # profile-title: 🏳️ БЕЛЫЕ СПИСКИ 🏳️ WHITE LISTS | CIDR | Mobile-150-(1)
 DROP unsupported/blocked :: # profile-update-interval: 1
-DROP unsupported/blocked :: # Date/Time: 2026-12-24 / 20:58 (Moscow)
-DROP unsupported/blocked :: # Количество: 11
+DROP unsupported/blocked :: # Date/Time: 2026-12-25 / 06:51 (Moscow)
+DROP unsupported/blocked :: # Количество: 46
 DROP unsupported/blocked :: # For more info and VPN-configs - visit: www.github.com/igareck/vpn-configs-for-russia
 DROP dead endpoint :: 184.170.131.163:443
 DROP dead endpoint :: 85.239.49.68:4443
@@ -1744,20 +1771,16 @@ DROP dead endpoint :: lol-rou-0001.api.neuralrelay.stream:443
 DROP dead endpoint :: 167.253.153.147:443
 DROP dead endpoint :: 72.56.34.155:9443
 DROP dead endpoint :: 218.152.227.25:12000
-DROP dead endpoint :: ee.prosetupvideo.shop:61374
-DROP dead endpoint :: ee-b1.pythonmakemigreat.wiki:61374
 DROP dead endpoint :: 19636dx.pl15.hollins.pics:443
 DROP dead endpoint :: 19636dx.pl15.hollins.pics:443
 DROP dead endpoint :: 19636dx.pl15.hollins.pics:443
 DROP dead endpoint :: 19636dx.pl15.hollins.pics:443
 DROP dead endpoint :: 19636dx.pl15.hollins.pics:443
 DROP dead endpoint :: 19636dx.pl15.hollins.pics:443
-DROP dead endpoint :: a5f590g.nl26.hopnode.icu:443
-DROP dead endpoint :: cli3211.ch2-dlw31.wcloud.su:443
-DROP dead endpoint :: cli3211.ch2-dlw31.wcloud.su:8443
-DROP dead endpoint :: cli3211.ch2-dlw31.wcloud.su:8443
-DROP dead endpoint :: cli3211.ch2-dlw31.wcloud.su:8443
-DROP dead endpoint :: cli3211.ch2-dlw31.wcloud.su:8443
+DROP dead endpoint :: 141.0.187.166:2053
+DROP dead endpoint :: proxyip.jp.cmliussss.net:443
+DROP dead endpoint :: proxyip.jp.cmliussss.net:443
+DROP dead endpoint :: 87.120.106.70:8443
 DROP dead endpoint :: 84.252.149.198:4436
 DROP dead endpoint :: 176.114.122.24:4436
 DROP dead endpoint :: 217.16.21.98:27472
@@ -2002,14 +2025,6 @@ DROP dead endpoint :: 91.219.227.200:7443
 DROP dead endpoint :: 79.174.95.135:5447
 DROP dead endpoint :: 79.174.95.135:5443
 DROP dead endpoint :: 79.174.95.135:5447
-DROP dead endpoint :: 51.250.64.186:443
-DROP dead endpoint :: 84.201.131.144:443
-DROP dead endpoint :: 158.160.105.121:51102
-DROP dead endpoint :: 51.250.51.104:443
-DROP dead endpoint :: 158.160.105.121:8443
-DROP dead endpoint :: 158.160.105.121:51102
-DROP dead endpoint :: 51.250.65.209:443
-DROP dead endpoint :: 158.160.221.132:51102
 DROP dead endpoint :: 51.250.0.147:443
 DROP dead endpoint :: 217.16.25.180:9090
 DROP dead endpoint :: 217.16.25.180:8443
@@ -2077,6 +2092,21 @@ DROP dead endpoint :: 37.139.34.145:443
 DROP dead endpoint :: 37.139.34.145:8443
 DROP dead endpoint :: 95.163.212.112:443
 DROP dead endpoint :: 217.16.27.216:8443
+DROP dead endpoint :: 51.250.64.186:443
+DROP dead endpoint :: 84.201.131.144:443
+DROP dead endpoint :: 158.160.105.121:51102
+DROP dead endpoint :: 51.250.51.104:443
+DROP dead endpoint :: 158.160.105.121:8443
+DROP dead endpoint :: 158.160.105.121:51102
+DROP dead endpoint :: 51.250.65.209:443
+DROP dead endpoint :: 158.160.221.132:51102
+DROP dead endpoint :: 176.108.243.97:9881
+DROP dead endpoint :: 176.108.243.97:9881
+DROP dead endpoint :: 176.108.243.97:9881
+DROP dead endpoint :: 176.108.243.97:9881
+DROP dead endpoint :: 176.108.243.97:9881
+DROP dead endpoint :: 176.108.243.97:9881
+DROP dead endpoint :: 176.108.243.97:9881
 DROP dead endpoint :: 109.120.132.6:443
 DROP dead endpoint :: 109.120.179.99:443
 DROP dead endpoint :: 89.208.230.173:443
@@ -2193,7 +2223,14 @@ DROP dead endpoint :: 176.108.246.73:9873
 DROP dead endpoint :: 109.120.177.84:443
 DROP dead endpoint :: 78.159.245.51:6443
 DROP dead endpoint :: 45.15.165.61:443
+DROP dead endpoint :: 45.15.155.221:660
+DROP dead endpoint :: 45.15.155.221:660
 DROP dead endpoint :: 5.188.190.252:22324
+DROP dead endpoint :: 45.15.155.221:660
+DROP dead endpoint :: 45.15.155.221:660
+DROP dead endpoint :: 45.15.155.221:660
+DROP dead endpoint :: 45.15.155.221:660
+DROP dead endpoint :: 45.15.155.221:660
 DROP dead endpoint :: 217.16.21.98:27472
 DROP dead endpoint :: 79.174.95.135:5443
 DROP dead endpoint :: 79.174.95.135:5447
@@ -2673,12 +2710,26 @@ DROP dead endpoint :: srv168.towersflowerss.com:443
 DROP dead endpoint :: kz.appav.online:2083
 DROP dead endpoint :: usp.musicperec.ru:443
 DROP dead endpoint :: hk.chinablog.xyz:8080
-DROP dead endpoint :: 176.108.243.97:9881
-DROP dead endpoint :: 176.108.243.97:9881
-DROP dead endpoint :: 176.108.243.97:9881
-DROP dead endpoint :: 176.108.243.97:9881
-DROP dead endpoint :: 176.108.243.97:9881
-DROP dead endpoint :: 46.8.210.117:18241
+DROP dead endpoint :: r7.pythonmakemigreat.wiki:8443
+DROP dead endpoint :: r7.pythonmakemigreat.wiki:8443
+DROP dead endpoint :: r7.pythonmakemigreat.wiki:8443
+DROP dead endpoint :: r7.pythonmakemigreat.wiki:8443
+DROP dead endpoint :: r7.pythonmakemigreat.wiki:8443
+DROP dead endpoint :: r8.pythonmakemigreat.wiki:443
+DROP dead endpoint :: r8.pythonmakemigreat.wiki:443
+DROP dead endpoint :: r8.pythonmakemigreat.wiki:443
+DROP dead endpoint :: r8.pythonmakemigreat.wiki:443
+DROP dead endpoint :: r8.pythonmakemigreat.wiki:443
+DROP dead endpoint :: r7.pythonmakemigreat.wiki:8443
+DROP dead endpoint :: r7.pythonmakemigreat.wiki:8443
+DROP dead endpoint :: r7.pythonmakemigreat.wiki:8443
+DROP dead endpoint :: r7.pythonmakemigreat.wiki:8443
+DROP dead endpoint :: r7.pythonmakemigreat.wiki:8443
+DROP dead endpoint :: r8.pythonmakemigreat.wiki:8443
+DROP dead endpoint :: r8.pythonmakemigreat.wiki:8443
+DROP dead endpoint :: r8.pythonmakemigreat.wiki:8443
+DROP dead endpoint :: r8.pythonmakemigreat.wiki:8443
+DROP dead endpoint :: r8.pythonmakemigreat.wiki:8443
 DROP dead endpoint :: 85.136.80.77:443
 DROP dead endpoint :: ru.fatvenv.space:8443
 DROP dead endpoint :: 85.136.81.101:8443
@@ -3163,14 +3214,6 @@ DROP dead endpoint :: 91.219.227.200:7443
 DROP dead endpoint :: 79.174.95.135:5447
 DROP dead endpoint :: 79.174.95.135:5443
 DROP dead endpoint :: 79.174.95.135:5447
-DROP dead endpoint :: 51.250.64.186:443
-DROP dead endpoint :: 84.201.131.144:443
-DROP dead endpoint :: 158.160.105.121:51102
-DROP dead endpoint :: 51.250.51.104:443
-DROP dead endpoint :: 158.160.105.121:8443
-DROP dead endpoint :: 158.160.105.121:51102
-DROP dead endpoint :: 51.250.65.209:443
-DROP dead endpoint :: 158.160.221.132:51102
 DROP dead endpoint :: 51.250.0.147:443
 DROP dead endpoint :: 217.16.25.180:9090
 DROP dead endpoint :: 217.16.25.180:8443
@@ -3238,6 +3281,21 @@ DROP dead endpoint :: 37.139.34.145:443
 DROP dead endpoint :: 37.139.34.145:8443
 DROP dead endpoint :: 95.163.212.112:443
 DROP dead endpoint :: 217.16.27.216:8443
+DROP dead endpoint :: 51.250.64.186:443
+DROP dead endpoint :: 84.201.131.144:443
+DROP dead endpoint :: 158.160.105.121:51102
+DROP dead endpoint :: 51.250.51.104:443
+DROP dead endpoint :: 158.160.105.121:8443
+DROP dead endpoint :: 158.160.105.121:51102
+DROP dead endpoint :: 51.250.65.209:443
+DROP dead endpoint :: 158.160.221.132:51102
+DROP dead endpoint :: 176.108.243.97:9881
+DROP dead endpoint :: 176.108.243.97:9881
+DROP dead endpoint :: 176.108.243.97:9881
+DROP dead endpoint :: 176.108.243.97:9881
+DROP dead endpoint :: 176.108.243.97:9881
+DROP dead endpoint :: 176.108.243.97:9881
+DROP dead endpoint :: 176.108.243.97:9881
 DROP dead endpoint :: 109.120.132.6:443
 DROP dead endpoint :: 109.120.179.99:443
 DROP dead endpoint :: 89.208.230.173:443
@@ -3354,7 +3412,14 @@ DROP dead endpoint :: 176.108.246.73:9873
 DROP dead endpoint :: 109.120.177.84:443
 DROP dead endpoint :: 78.159.245.51:6443
 DROP dead endpoint :: 45.15.165.61:443
+DROP dead endpoint :: 45.15.155.221:660
+DROP dead endpoint :: 45.15.155.221:660
 DROP dead endpoint :: 5.188.190.252:22324
+DROP dead endpoint :: 45.15.155.221:660
+DROP dead endpoint :: 45.15.155.221:660
+DROP dead endpoint :: 45.15.155.221:660
+DROP dead endpoint :: 45.15.155.221:660
+DROP dead endpoint :: 45.15.155.221:660
 DROP dead endpoint :: 217.16.21.98:27472
 DROP dead endpoint :: 79.174.95.135:5443
 DROP dead endpoint :: 79.174.95.135:5447
@@ -3548,9 +3613,23 @@ DROP dead endpoint :: 91.219.227.200:7443
 DROP dead endpoint :: 79.174.95.135:5447
 DROP dead endpoint :: 79.174.95.135:5443
 DROP dead endpoint :: 79.174.95.135:5447
-DROP dead endpoint :: 176.108.243.97:9881
-DROP dead endpoint :: 176.108.243.97:9881
-DROP dead endpoint :: 176.108.243.97:9881
-DROP dead endpoint :: 176.108.243.97:9881
-DROP dead endpoint :: 176.108.243.97:9881
-DROP dead endpoint :: 46.8.210.117:18241
+DROP dead endpoint :: r7.pythonmakemigreat.wiki:8443
+DROP dead endpoint :: r7.pythonmakemigreat.wiki:8443
+DROP dead endpoint :: r7.pythonmakemigreat.wiki:8443
+DROP dead endpoint :: r7.pythonmakemigreat.wiki:8443
+DROP dead endpoint :: r7.pythonmakemigreat.wiki:8443
+DROP dead endpoint :: r8.pythonmakemigreat.wiki:443
+DROP dead endpoint :: r8.pythonmakemigreat.wiki:443
+DROP dead endpoint :: r8.pythonmakemigreat.wiki:443
+DROP dead endpoint :: r8.pythonmakemigreat.wiki:443
+DROP dead endpoint :: r8.pythonmakemigreat.wiki:443
+DROP dead endpoint :: r7.pythonmakemigreat.wiki:8443
+DROP dead endpoint :: r7.pythonmakemigreat.wiki:8443
+DROP dead endpoint :: r7.pythonmakemigreat.wiki:8443
+DROP dead endpoint :: r7.pythonmakemigreat.wiki:8443
+DROP dead endpoint :: r7.pythonmakemigreat.wiki:8443
+DROP dead endpoint :: r8.pythonmakemigreat.wiki:8443
+DROP dead endpoint :: r8.pythonmakemigreat.wiki:8443
+DROP dead endpoint :: r8.pythonmakemigreat.wiki:8443
+DROP dead endpoint :: r8.pythonmakemigreat.wiki:8443
+DROP dead endpoint :: r8.pythonmakemigreat.wiki:8443
