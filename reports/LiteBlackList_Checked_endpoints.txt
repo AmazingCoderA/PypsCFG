@@ -126,7 +126,6 @@ OK 350ms 13.141.36.10:443 cached
 OK 211ms lux.mjt001.com:443 cached
 OK 161ms 144.31.171.12:443 cached
 OK 6ms 188.114.99.137:2083 cached
-OK 453ms cmcc.877774.xyz:443 cached
 OK 126ms 51.24.252.205:443 cached
 OK 188ms 216.238.104.154:443 cached
 OK 6ms 104.18.152.50:443 cached
@@ -223,7 +222,7 @@ OK 33ms 176.126.194.7:52014 cached
 OK 39ms jp1.sanfen001.pics:443 cached
 OK 158ms 144.31.130.140:443 cached
 OK 6ms 104.17.138.33:2083 cached
-OK 18ms xx.jimobenpao.com:443 cached
+OK 185ms xx.jimobenpao.com:443
 OK 153ms 158.173.197.16:52014 cached
 OK 7ms 216.106.186.46:443 cached
 OK 205ms 82.41.162.246:443 cached
@@ -290,11 +289,11 @@ OK 133ms 45.141.46.82:465 cached
 OK 580ms 83.229.121.78:8443 cached
 OK 71ms 216.122.186.34:52014 cached
 OK 166ms 94.183.234.245:443 cached
-OK 160ms 132.243.65.76:8443 cached
+OK 110ms 132.243.65.76:8443
 OK 91ms 5.104.83.202:443 cached
 OK 362ms es1.efv.me:443 cached
 OK 457ms germanyhetz.onlineblog.ir:443 cached
-OK 7ms 104.19.151.219:443 cached
+OK 7ms 104.19.151.219:443
 OK 165ms 103.27.157.212:8443 cached
 OK 172ms 212.17.236.177:443 cached
 OK 126ms 82.47.148.7:52014 cached
@@ -373,18 +372,18 @@ OK 156ms 141.164.37.134:52014 cached
 OK 32ms 169.197.142.126:52014 cached
 OK 151ms 217.217.212.43:52014 cached
 OK 196ms 146.190.86.235:443 cached
-OK 668ms 64fcdag.nl28.hopnode.icu:443 cached
+OK 532ms 64fcdag.nl28.hopnode.icu:443
 OK 61ms hkt.mjt001.com:443 cached
 OK 75ms 66.163.122.30:443 cached
 OK 399ms 5852aax.pl7.fernpath.top:443 cached
 OK 243ms starlink-cl.251313.xyz:443 cached
-OK 252ms quasarzone.com:443 cached
+OK 372ms quasarzone.com:443
 OK 205ms 2.56.204.246:443 cached
 OK 22ms 66.163.114.245:443 cached
 OK 194ms by1.nfnpx.online:443 cached
 OK 89ms aws48-a255.ir-learn.com:443 cached
 OK 7ms 216.106.186.155:443 cached
-OK 387ms cfip.1323123.xyz:443 cached
+OK 678ms cfip.1323123.xyz:443
 OK 158ms 82.153.62.179:52014 cached
 OK 165ms 178.83.209.61:52014 cached
 OK 31ms 154.9.239.44:443 cached
@@ -430,8 +429,8 @@ OK 173ms 185.156.44.99:443 cached
 OK 180ms 84.75.64.160:443 cached
 OK 164ms 193.23.218.192:443 cached
 OK 142ms 158.180.71.69:443 cached
-OK 7ms 172.64.145.58:443 cached
-OK 7ms 104.18.37.57:443 cached
+OK 27ms 172.64.145.58:443
+OK 6ms 104.18.37.57:443
 OK 89ms 31.76.91.98:443 cached
 OK 113ms 45.63.127.213:443 cached
 OK 80ms 5.161.16.83:443 cached
@@ -451,7 +450,7 @@ OK 207ms precise-bream.otter826.click:443 cached
 OK 174ms 195.206.235.222:443 cached
 OK 178ms 164.37.224.51:443 cached
 OK 32ms 176.126.194.25:52014 cached
-OK 742ms 55661dt.nl9.hopnode.icu:443 cached
+OK 688ms 55661dt.nl9.hopnode.icu:443
 OK 185ms 194.147.173.117:443 cached
 OK 194ms 150.95.109.109:2086 cached
 OK 148ms 151.242.31.43:52014 cached
@@ -505,8 +504,8 @@ OK 151ms 167.17.64.245:52014 cached
 OK 238ms 5.180.52.135:443 cached
 OK 198ms pl.zhabulik.ru:443 cached
 OK 130ms 168.138.212.80:443 cached
-OK 768ms 55661dt.nl26.hopnode.icu:443 cached
-OK 7ms 104.26.0.1:443 cached
+OK 690ms 55661dt.nl26.hopnode.icu:443
+OK 6ms 104.26.0.1:443
 OK 185ms 188.166.252.91:443 cached
 OK 6ms 104.18.152.77:443 cached
 OK 165ms 208.69.78.222:443 cached
@@ -538,13 +537,13 @@ OK 171ms 45.91.171.116:443 cached
 OK 174ms 79.182.70.232:443 cached
 OK 152ms 87.86.210.7:52014 cached
 OK 6ms 104.17.50.53:443 cached
-OK 106ms www.digitalocean.com:443 cached
+OK 289ms www.digitalocean.com:443
 OK 136ms aws32-6220.ir-learn.com:443 cached
 OK 23ms www.speedtest.net:443 cached
 OK 76ms 185.230.230.16:52014 cached
 OK 141ms 66.163.127.215:443 cached
 OK 218ms 43.133.61.219:443 cached
-OK 13ms 104.16.20.118:443 cached
+OK 16ms 104.16.20.118:443
 OK 65ms 216.106.176.180:52014 cached
 OK 175ms 213.165.38.7:8443 cached
 OK 9ms 104.17.145.145:2083 cached
@@ -582,7 +581,7 @@ OK 51ms 207.210.125.43:52014 cached
 OK 189ms 157.245.159.88:443 cached
 OK 17ms ip.sb:8443 cached
 OK 41ms 185.116.172.16:52014 cached
-OK 155ms 84.32.154.60:443 cached
+OK 110ms 84.32.154.60:443
 OK 235ms www.vpslook.com:443 cached
 OK 6ms 104.19.12.94:443 cached
 OK 148ms 64.204.147.142:52014 cached
@@ -608,7 +607,7 @@ OK 52ms 170.101.101.19:443 cached
 OK 154ms 51.15.19.206:8443 cached
 OK 177ms 159.195.207.238:49313 cached
 OK 31ms 104.160.44.203:443 cached
-OK 8ms 162.159.152.81:443 cached
+OK 7ms 162.159.152.81:443
 OK 178ms 91.124.168.7:52014 cached
 OK 196ms clash.zehh.de5.net:443 cached
 OK 158ms 178.208.178.7:52014 cached
@@ -650,7 +649,7 @@ OK 172ms 201.8.64.254:443 cached
 OK 170ms 164.37.224.246:443 cached
 OK 34ms sg03.170203.xyz:443 cached
 OK 52ms 207.210.125.25:52014 cached
-OK 36ms www.price.com.hk:443 cached
+OK 187ms www.price.com.hk:443
 OK 152ms 141.164.34.105:8443 cached
 OK 153ms 163.172.214.188:80 cached
 OK 164ms 37.48.65.144:443 cached
@@ -664,7 +663,7 @@ OK 34ms 45.86.48.7:52014 cached
 OK 158ms 80.174.120.7:52014 cached
 OK 32ms 45.86.49.16:52014 cached
 OK 291ms 95.174.68.188:14430 cached
-OK 428ms ct.090227.xyz:443 cached
+OK 832ms ct.090227.xyz:443
 OK 80ms us2.555199.xyz:443 cached
 OK 134ms 124.156.208.160:443 cached
 OK 168ms 31.77.10.49:443 cached
@@ -689,11 +688,11 @@ OK 67ms blog.findlocaljobnetworkandbuildcommunityconnections.com:443 cached
 OK 26ms 182.255.94.9:443 cached
 OK 6ms 104.18.46.158:443 cached
 OK 29ms 179.255.132.69:443 cached
-OK 364ms a5f590g.nl15.fenwould.pics:443 cached
+OK 251ms a5f590g.nl15.fenwould.pics:443
 OK 148ms 147.90.31.7:52014 cached
 OK 172ms 151.247.88.70:52014 cached
 OK 218ms au-1.tr202613.com:443 cached
-OK 475ms ba59b8x.nl15.hopnode.icu:443 cached
+OK 478ms ba59b8x.nl15.hopnode.icu:443
 OK 221ms starlink-de1.251313.xyz:443 cached
 OK 157ms 158.247.239.153:52014 cached
 OK 61ms kr02.170203.xyz:443 cached
@@ -734,7 +733,7 @@ OK 64ms 67.220.85.109:52014 cached
 OK 142ms 95.155.131.133:52014 cached
 OK 173ms 45.86.158.235:443 cached
 OK 55ms 216.152.155.23:443 cached
-OK 389ms 55661dt.nl15.hopnode.icu:443 cached
+OK 264ms 55661dt.nl15.hopnode.icu:443
 OK 140ms 193.108.119.134:443 cached
 OK 168ms 185.103.164.69:8010 cached
 OK 263ms fi1.detectivegame.world:8010 cached
@@ -803,7 +802,7 @@ OK 363ms 3635cct.nl20.h1clayd.shop:443 cached
 OK 6ms 104.16.0.1:443 cached
 OK 202ms 159.223.41.212:443 cached
 OK 396ms 154.9.247.40:443 cached
-OK 82ms www.garmin.com:443 cached
+OK 216ms www.garmin.com:443
 OK 107ms lfk45ky1.zibayeman.com:8443 cached
 OK 6ms 104.21.47.176:443 cached
 OK 182ms 178.83.114.52:52014 cached
@@ -814,10 +813,10 @@ OK 216ms sc-thenetherlands1.09vpn.com:80 cached
 OK 22ms 76.9.109.25:52014 cached
 OK 6ms 104.18.0.181:2052 cached
 OK 358ms jp.iamnotagoodman.com:443 cached
-OK 448ms cloudflare-ip.mofashi.ltd:443 cached
+OK 613ms cloudflare-ip.mofashi.ltd:443
 OK 175ms 62.60.151.252:8443 cached
 OK 200ms 103.72.96.55:443 cached
-OK 7ms 104.25.251.142:443 cached
+OK 6ms 104.25.251.142:443
 OK 156ms 210.203.60.190:443 cached
 OK 130ms 185.222.43.175:443 cached
 OK 35ms 67.220.70.102:52014 cached
@@ -842,17 +841,17 @@ OK 6ms 104.19.33.25:443 cached
 OK 34ms 23.157.40.70:8443 cached
 OK 75ms 66.163.122.26:443 cached
 OK 118ms 52.210.159.34:443 cached
-OK 7ms 172.67.136.139:2083 cached
+OK 25ms 172.67.136.139:2083
 OK 140ms 193.108.119.34:443 cached
 OK 140ms 193.108.119.78:443 cached
-OK 8ms 162.159.152.53:443 cached
+OK 7ms 162.159.152.53:443
 OK 7ms 173.232.201.16:52014 cached
 OK 152ms 172.99.189.151:8443 cached
 OK 63ms 216.106.176.28:52014 cached
 OK 19ms 64.181.255.215:443 cached
 OK 25ms 43.169.19.179:443 cached
 OK 156ms 158.173.198.16:52014 cached
-OK 6ms 188.164.248.18:443 cached
+OK 25ms 188.164.248.18:443
 OK 605ms 6eceedt.tr2.safetunn.shop:443 cached
 OK 183ms 82.47.142.16:52014 cached
 OK 209ms 196.196.148.85:443 cached
@@ -911,24 +910,24 @@ OK 182ms 202.61.195.167:443 cached
 OK 89ms 169.197.140.208:443 cached
 OK 139ms 20.255.152.222:443 cached
 OK 172ms 95.179.160.153:8443 cached
-OK 7ms 162.159.153.144:443 cached
+OK 6ms 162.159.153.144:443
 OK 92ms 16.8.9.3:443 cached
 OK 180ms 191.217.244.98:443 cached
 OK 154ms 87.86.210.16:52014 cached
 OK 160ms 196.196.149.4:443 cached
 OK 90ms 169.197.140.157:52014 cached
 OK 7ms 216.106.186.66:443 cached
-OK 7ms 162.159.128.248:8443 cached
+OK 6ms 162.159.128.248:8443
 OK 166ms 208.69.78.33:443 cached
 OK 44ms 216.227.161.95:7443 cached
-OK 7ms 172.64.150.17:443 cached
+OK 27ms 172.64.150.17:443
 OK 72ms 169.197.141.210:52014 cached
 OK 172ms 13.141.37.181:443 cached
 OK 80ms 31.56.102.16:52014 cached
 OK 25ms 199.193.125.72:443 cached
 OK 68ms 185.215.132.7:52014 cached
 OK 215ms 45.92.161.22:2053 cached
-OK 13ms 104.17.136.107:443 cached
+OK 15ms 104.17.136.107:443
 OK 355ms c3c488t.de27.hopnode.icu:443 cached
 OK 107ms ar.mjt001.com:443 cached
 OK 74ms 151.242.20.25:52014 cached
@@ -948,7 +947,7 @@ OK 130ms 45.153.245.181:443 cached
 OK 166ms 86.106.119.23:443 cached
 OK 35ms 66.163.112.147:443 cached
 OK 174ms 161.35.66.220:443 cached
-OK 8ms 104.17.72.165:443 cached
+OK 16ms 104.17.72.165:443
 OK 76ms 151.242.20.16:52014 cached
 OK 32ms 176.126.192.7:52014 cached
 OK 29ms 185.143.235.200:443 cached
@@ -957,10 +956,10 @@ OK 179ms checkout.salu.lalibobi.online:443 cached
 OK 166ms 178.94.213.16:52014 cached
 OK 26ms vn5.myviefast.viefast.net:443 cached
 OK 157ms 158.173.199.16:52014 cached
-OK 605ms cf.0sm.com:443 cached
+OK 796ms cf.0sm.com:443
 OK 174ms 18.143.76.130:443 cached
 OK 62ms 172.111.38.173:52014 cached
-OK 8ms 104.18.37.154:443 cached
+OK 21ms 104.18.37.154:443
 OK 6ms 104.21.0.1:443 cached
 OK 162ms 132.243.65.220:8443 cached
 OK 30ms unpkg.com:443 cached
@@ -973,7 +972,7 @@ OK 157ms 178.93.91.16:52014 cached
 OK 56ms 178.93.212.205:52014 cached
 OK 187ms 152.53.228.86:443 cached
 OK 7ms 104.17.169.13:443 cached
-OK 449ms b4a5cag.al1.safetunn.shop:443 cached
+OK 361ms b4a5cag.al1.safetunn.shop:443
 OK 214ms kala.bestsellers1.site:443 cached
 OK 137ms 142.202.51.27:52014 cached
 OK 193ms hysteria.udpgw.com:8443 cached
@@ -994,14 +993,14 @@ OK 34ms 50.3.39.7:52014 cached
 OK 53ms 170.101.101.53:443 cached
 OK 100ms 47.253.226.114:443 cached
 OK 153ms 77.247.179.89:443 cached
-OK 739ms 4cbbbbt.nl28.hopnode.icu:443 cached
+OK 676ms 4cbbbbt.nl28.hopnode.icu:443
 OK 164ms 188.191.111.7:52014 cached
 OK 133ms 156.246.91.9:443 cached
 OK 168ms 61.220.126.180:443 cached
 OK 153ms 203.27.106.51:443 cached
 OK 60ms 67.220.73.229:52014 cached
 OK 185ms de-2.tr202605.com:443 cached
-OK 7ms 104.18.94.107:443 cached
+OK 7ms 104.18.94.107:443
 OK 69ms 198.46.187.31:52001 cached
 OK 152ms 82.39.171.12:443 cached
 OK 380ms ad3b88t.se5.h1clayd.shop:443 cached
@@ -1058,7 +1057,7 @@ OK 7ms 216.106.186.82:443 cached
 OK 168ms 82.110.60.43:52014 cached
 OK 141ms 20.255.249.111:443 cached
 OK 68ms 68.67.199.169:52014 cached
-OK 141ms relieved-alexia-voice-google-7eb68f94.koyeb.app:443 cached
+OK 392ms relieved-alexia-voice-google-7eb68f94.koyeb.app:443
 OK 192ms 118.253.167.243:59443 cached
 OK 174ms 13.141.36.136:443 cached
 OK 6ms 104.17.238.76:443 cached
@@ -1075,7 +1074,7 @@ OK 7ms 104.16.10.48:443 cached
 OK 131ms 5.129.235.85:443 cached
 OK 235ms 103.97.91.17:443 cached
 OK 129ms 62.106.75.37:443 cached
-OK 426ms ba59b8x.nl15.fenwould.pics:443 cached
+OK 341ms ba59b8x.nl15.fenwould.pics:443
 OK 172ms 13.141.51.162:443 cached
 OK 55ms 216.152.155.50:443 cached
 OK 6ms 172.67.217.240:443 cached
@@ -1086,7 +1085,7 @@ OK 283ms 199.19.77.70:443 cached
 OK 129ms 185.200.66.193:443 cached
 OK 193ms 212.193.15.207:443 cached
 OK 121ms 82.47.148.34:52014 cached
-OK 7ms 104.18.93.7:443 cached
+OK 6ms 104.18.93.7:443
 OK 33ms 169.197.142.84:52014 cached
 OK 53ms 170.101.101.67:443 cached
 OK 52ms 104.247.222.34:52014 cached
@@ -1131,10 +1130,10 @@ OK 75ms 38.107.226.5:8443 cached
 OK 154ms 57.129.132.223:80 cached
 OK 40ms kr2.sanfen001.pics:443 cached
 OK 7ms 172.64.190.13:443 cached
-OK 13ms 104.17.135.4:443 cached
+OK 22ms 104.17.135.4:443
 OK 127ms 177.3.88.104:46977 cached
 OK 75ms 67.220.95.197:52014 cached
-OK 7ms 104.25.244.43:443 cached
+OK 6ms 104.25.244.43:443
 OK 7ms 172.67.74.177:8443 cached
 OK 296ms sg-1.tr202604.com:443 cached
 OK 6ms 172.67.146.22:443 cached
@@ -1149,7 +1148,7 @@ OK 205ms 203.227.191.97:443 cached
 OK 180ms 176.32.39.29:443 cached
 OK 6ms 104.18.220.84:8443 cached
 OK 158ms 158.247.233.85:52014 cached
-OK 874ms ba59b8x.nl9.hopnode.icu:443 cached
+OK 717ms ba59b8x.nl9.hopnode.icu:443
 OK 61ms upay.com:443 cached
 OK 216ms 150.109.11.223:443 cached
 OK 259ms tk-tr-4.cats22.net:443 cached
@@ -1168,18 +1167,17 @@ OK 167ms 179.254.166.6:443 cached
 OK 164ms 37.46.19.79:8443 cached
 OK 81ms 38.91.107.9:52014 cached
 OK 164ms 84.32.215.27:443 cached
-OK 7ms 104.18.125.141:443 cached
+OK 21ms 104.18.125.141:443
 OK 56ms 216.152.147.93:443 cached
 OK 171ms 31.172.71.23:443 cached
 OK 6ms 104.27.46.35:443 cached
 OK 30ms 45.43.192.16:52014 cached
-OK 99ms www.fiverr.com:443 cached
+OK 249ms www.fiverr.com:443
 OK 165ms 146.56.187.1:8443 cached
 OK 170ms 154.47.19.45:52014 cached
-OK 367ms 55661dt.nl15.fenwould.pics:443 cached
+OK 269ms 55661dt.nl15.fenwould.pics:443
 OK 167ms 82.110.60.7:52014 cached
 OK 158ms 194.124.216.175:443 cached
-OK 423ms ildefrance2.tofreedom.ru:443 cached
 OK 189ms 31.172.71.141:443 cached
 OK 183ms 139.180.220.7:443 cached
 OK 291ms 217.217.207.16:52014 cached
@@ -1211,14 +1209,14 @@ OK 347ms de.jichang.pp.ua:26261 cached
 OK 167ms 147.45.197.78:8443 cached
 OK 84ms 79.127.248.75:52014 cached
 OK 191ms 194.135.23.156:3746 cached
-OK 710ms a5f590g.nl26.hopnode.icu:443 cached
+OK 494ms a5f590g.nl26.hopnode.icu:443
 OK 56ms 38.64.138.51:52014 cached
 OK 151ms 185.107.56.52:443 cached
 OK 188ms node1-vpn.hrzy.me:443 cached
 OK 183ms 91.124.168.16:52014 cached
 OK 103ms 160.16.65.99:443 cached
 OK 114ms bestcf.030101.xyz:443 cached
-OK 7ms 104.21.89.251:443 cached
+OK 6ms 104.21.89.251:443
 OK 7ms 188.114.97.3:443 cached
 OK 196ms superb-perch.otter826.click:443 cached
 OK 147ms 147.90.31.25:52014 cached
@@ -1242,7 +1240,7 @@ OK 194ms 149.88.107.35:52014 cached
 OK 174ms 103.252.116.138:443 cached
 OK 179ms 84.75.64.213:443 cached
 OK 58ms 162.251.60.25:52014 cached
-OK 7ms 104.25.245.106:443 cached
+OK 6ms 104.25.245.106:443
 OK 6ms 104.21.79.143:443 cached
 OK 186ms 212.193.14.110:443 cached
 OK 171ms 91.146.124.16:52014 cached
@@ -1291,7 +1289,7 @@ OK 146ms 66.163.118.166:443 cached
 OK 166ms 64.110.71.6:443 cached
 OK 96ms 149.40.57.135:52014 cached
 OK 244ms node-uk.connectsuite.org:8443 cached
-OK 13ms 104.17.129.181:8443 cached
+OK 22ms 104.17.129.181:8443
 OK 21ms 66.163.114.126:443 cached
 OK 157ms 178.208.186.7:52014 cached
 OK 55ms 38.114.121.13:52014 cached
@@ -1300,16 +1298,16 @@ OK 102ms 160.16.144.90:443 cached
 OK 72ms 216.219.92.181:25323 cached
 OK 56ms 216.152.155.89:52014 cached
 OK 176ms 168.138.165.174:443 cached
-OK 8ms 104.18.99.69:443 cached
+OK 6ms 104.18.99.69:443
 OK 193ms 91.107.187.135:443 cached
 OK 22ms 45.63.89.102:443 cached
 OK 31ms 157.254.18.193:443 cached
-OK 7ms 104.18.40.199:443 cached
+OK 8ms 104.18.40.199:443
 OK 36ms 66.163.112.242:443 cached
 OK 150ms 151.242.31.97:52014 cached
-OK 51ms www.pcmag.com:443 cached
+OK 184ms www.pcmag.com:443
 OK 15ms us01.170203.xyz:443 cached
-OK 171ms 103.27.157.217:8443 cached
+OK 99ms 103.27.157.217:8443
 OK 180ms 178.83.150.7:52014 cached
 OK 7ms 216.106.186.33:443 cached
 OK 173ms 178.208.179.7:52014 cached
@@ -1326,7 +1324,7 @@ OK 110ms 108.160.132.178:443 cached
 OK 60ms il.mjt001.com:443 cached
 OK 7ms 104.21.91.112:443 cached
 OK 236ms 143.110.246.228:443 cached
-OK 7ms 104.17.31.117:443 cached
+OK 14ms 104.17.31.117:443
 OK 60ms ru.mjt001.com:443 cached
 OK 151ms 82.23.165.52:52014 cached
 OK 154ms 158.173.196.80:52014 cached
@@ -1348,7 +1346,7 @@ OK 432ms 9a7c6ct.msk5.hopnode.icu:443 cached
 OK 175ms 31.59.169.9:8443 cached
 OK 148ms 64.204.147.241:52014 cached
 OK 146ms 66.163.118.244:443 cached
-OK 7ms 104.17.145.43:8443 cached
+OK 22ms 104.17.145.43:8443
 OK 199ms 51.79.220.79:443 cached
 OK 6ms 104.16.10.56:443 cached
 OK 165ms 144.31.138.127:443 cached
@@ -1365,7 +1363,7 @@ OK 181ms 109.66.98.63:443 cached
 OK 149ms 50.117.15.225:443 cached
 OK 171ms 138.199.55.246:52014 cached
 OK 165ms 104.224.47.123:443 cached
-OK 199ms blog.cloudflare.com:443 cached
+OK 337ms blog.cloudflare.com:443
 OK 182ms nl-4.tr202604.com:443 cached
 OK 147ms 62.210.24.143:32202 cached
 OK 257ms starlink-il.251313.xyz:443 cached
@@ -1389,7 +1387,7 @@ OK 219ms sclass-01.catcat321.com:20127 cached
 OK 165ms 208.69.78.19:443 cached
 OK 124ms 160.251.136.55:443 cached
 OK 156ms 178.92.58.34:52014 cached
-OK 363ms cu.877774.xyz:443 cached
+OK 707ms cu.877774.xyz:443
 OK 25ms 45.43.206.97:52014 cached
 OK 6ms 104.19.159.144:443 cached
 OK 14ms lay-prairie-corporation-lines.trycloudflare.com:443 cached
@@ -1460,7 +1458,7 @@ OK 172ms 188.68.220.238:443 cached
 OK 168ms nl-1.tr202605.com:443 cached
 OK 94ms 62.106.70.68:443 cached
 OK 220ms usir.vgs.net.tr:443 cached
-OK 609ms 39fa1bx.nl28.hopnode.icu:443 cached
+OK 531ms 39fa1bx.nl28.hopnode.icu:443
 OK 156ms 167.17.64.218:8443 cached
 OK 188ms 31.58.191.140:8443 cached
 OK 181ms 209.97.170.177:443 cached
