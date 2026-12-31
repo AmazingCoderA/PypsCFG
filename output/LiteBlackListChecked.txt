@@ -1,7 +1,7 @@
+vless://b6ce8a51-19b9-4979-91ba-b4298c26d5fc@czu.ksnodes.net:443?type=tcp&security=tls&encryption=none&flow=xtls-rprx-vision&sni=czu.ksnodes.net&alpn=http/1.1%2Ch2#0008 - Unknown @CID_VPN
 vless://cbf10015-d51a-4a7c-b13a-3c6091135d93@nl-bex-1.bexum.fun:443?encryption=none&fp=randomized&mode=auto&packetEncoding=xudp&pbk=j97RCvxVfMu5XWcXuAc4s8TnBTdl8PQrNFrZDQpAkng&security=reality&sni=nl-bex-1.bexum.fun&type=xhttp#0022 - Unknown @CID_VPN
 vless://3e7f67de-648e-4871-b51a-a225214d41ee@8.218.199.24:443?type=tcp&security=reality&encryption=none&fp=chrome&pbk=TRP10HqKUXEQ3O-cfsq93DycfBmbJe9KM36yvSa8Mmw&sid=&sni=cdn-dynmedia-1.microsoft.com&path=&host=&serviceName=&quicSecurity=none#0029 - Unknown @CID_VPN
 vless://7c1d17f5-4f43-4f78-9505-d50c38efc40b@193.34.212.80:443?sni=193.34.212.80.vhub.pro&alpn=h2&type=grpc&serviceName=/sequre/grpc/&fp=chrome&security=tls#0060 - Unknown @CID_VPN
-vless://cbf10015-d51a-4a7c-b13a-3c6091135d93@nl-2.bexum.fun:443?encryption=none&flow=xtls-rprx-vision&fp=randomized&packetEncoding=xudp&pbk=j97RCvxVfMu5XWcXuAc4s8TnBTdl8PQrNFrZDQpAkng&security=reality&sid=68abb912e89c95bd&sni=nl-2.bexum.fun&type=tcp#0081 - Unknown @CID_VPN
 vless://b6ce8a51-19b9-4979-91ba-b4298c26d5fc@trtc.ksnodes.net:443?type=tcp&security=tls&encryption=none&flow=xtls-rprx-vision&sni=trtc.ksnodes.net&alpn=http/1.1%2Ch2#0082 - Unknown @CID_VPN
 vless://b6ce8a51-19b9-4979-91ba-b4298c26d5fc@ukos2.ksnodes.net:443?security=tls&type=tcp&alpn=http%2F1.1%2Ch2&sni=ukos2.ksnodes.net&fp=chrome&flow=xtls-rprx-vision#0090 - Unknown @CID_VPN
 vless://b6ce8a51-19b9-4979-91ba-b4298c26d5fc@ukos2.ksnodes.net:443?type=tcp&headerType=none&security=tls&encryption=none&sni=ukos2.ksnodes.net&alpn=http%2F1.1%2Ch2&flow=xtls-rprx-vision&insecure=1#0091 - Unknown @CID_VPN
@@ -330,6 +330,7 @@ vless://501dd094-eb7e-4c52-9457-04333cc04744@host.taghvimtime.ir:8443?security=t
 trojan://bpb-trojan@159.112.235.48:2083?security=tls&sni=403b3611-99bC-43B7-88d7-26ed5d0825A9-3.PAGes.dEv&fp=&type=tcp#Notorgames_0
 trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@66.163.118.166:443?security=tls&sni=learn.discovergreatjobsandadvanceyourcareer.com&fp=&type=tcp#Notorgames_0
 vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@13.141.37.245:443?security=reality&sni=717252g.nl8.h1clayd.click&fp=firefox&pbk=PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU&sid=d3bd772514c87d28&type=grpc&serviceName=204adda7e3da&packetEncoding=xudp&encryption=none#Notorgames_0
+trojan://eeb6823c-b926-4ea2-866a-5542edd26e59@cmcc.cloudflare.seeck.cn:443?security=tls&sni=tjsp.hhxaf.cc.cd&fp=&type=tcp#Notorgames_0
 trojan://eeb6823c-b926-4ea2-866a-5542edd26e59@149.28.21.106:443?security=tls&sni=tjsp.hhxaf.cc.cd&fp=&type=tcp#Notorgames_0
 vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@79.182.39.135:443?security=reality&sni=15b171g.nl7.h1clayd.click&fp=firefox&pbk=zbz--PMjcIC4Ggr3j-ibDf0fzXRTj0lM_HzjPJyMkVE&sid=50a749f0eccb628c&type=grpc&serviceName=5b79e8a94241&packetEncoding=xudp&encryption=none#Notorgames_0
 trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@193.108.119.96:443?security=tls&sni=learn.iloverussia2026.com&fp=&type=tcp#Notorgames_0
@@ -367,6 +368,7 @@ vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@109.66.98.46:443?security=reality&s
 trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@216.152.156.49:443?security=tls&sni=cdn.healthcarejobshubenhancemedicalprofessionalskillstoday.com&fp=&type=tcp#Notorgames_0
 trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@66.163.127.225:443?security=tls&sni=cdn.indyourperfectremotetechjobfromthecomfortofhome.com&fp=&type=tcp#Notorgames_0
 trojan://B7uhruMgFAykL-yBmo0ary0v1U0BFF9o@185.229.207.104:5443?security=tls&sni=m4.mincreaft.com&alpn=http/1.1&fp=firefox&type=tcp#Notorgames_0
+trojan://4863e1b2-ec2f-4c71-b862-ce533028e57e@trus.moonfree.top:443?security=tls&fp=&type=tcp#Notorgames_0
 trojan://62ab7405-f2f3-4e76-b2d8-b6b1b1fe4fd0@vn5.myviefast.viefast.net:443?security=tls&sni=kdlsupport.zendesk.com&fp=&type=tcp#Notorgames_0
 vless://55bd4521-3f45-4749-9855-6f37d0140984@82.24.154.10:443?security=reality&sni=c739cet.pl6.hopnode.icu&fp=firefox&pbk=KacNsEOTNhsYhKkrscOSYyaMTpauvoIgUUx9KKDS-GI&sid=4fe1be6dc5eb3a59&type=tcp&flow=xtls-rprx-vision&packetEncoding=xudp&encryption=none#Notorgames_0
 trojan://056b39f5-ffb3-4145-8f75-2ffdeb53cb48@bestcdn4.868863.xyz:2083?security=tls&sni=17698512161222.206355.xyz&fp=&type=tcp#Notorgames_0
@@ -392,7 +394,6 @@ vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@91.107.188.129:2083?security=tls&sn
 trojan://8965bbcb-c028-4136-a92d-f3a09f5fac56@sg0001.170203.xyz:443?security=tls&fp=&type=tcp#Notorgames_0
 vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@79.182.70.190:443?security=reality&sni=fc82dfx.nl8.h1clayd.click&fp=firefox&pbk=dtO7khFLUkpFDQOtNzo4Th4hJKLoPSY2VtD_9k4Hgiw&sid=7b2b1a14a6e0630d&type=xhttp&path=/0616f2d729aa&mode=auto&packetEncoding=xudp&encryption=none#Notorgames_0
 trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@66.163.112.121:443?security=tls&sni=www.unlockyourfuturefindyourperfectcareer.com&fp=chrome&type=tcp#Notorgames_0
-vless://adbd32cd-5086-413b-bb93-66b01ac33f7c@voucherportal.cleanfoodshop.org:443?security=tls&sni=voucherportal.cleanfoodshop.org&fp=firefox&type=ws&path=/media/ws/&packetEncoding=xudp&encryption=none#Notorgames_0
 trojan://af4dc66a-ec88-4057-9e46-777b584577f7@lux.mjt001.com:443?security=tls&sni=lux.mjt001.com&fp=&type=tcp#Notorgames_0
 trojan://UX82473651@81.28.13.180:443?security=tls&sni=precise-bream.otter826.click&fp=&type=tcp#Notorgames_0
 vless://c90395e6-2140-47ad-a54d-9b166729d3ef@xinnusvpn.duckdns.org:8443?security=tls&sni=xinnusvpn.duckdns.org&fp=ios&type=ws&path=/wsnl&host=xinnusvpn.duckdns.org&packetEncoding=xudp&encryption=none#Notorgames_0
@@ -440,6 +441,7 @@ trojan://1667f8c9-4b0b-44e9-95f6-a7f1fe6a27ed@hkmax01.170203.xyz:443?security=tl
 trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@66.163.112.13:443?security=tls&sni=blog.unlockyourfuturefindyourperfectcareer.com&fp=&type=tcp#Notorgames_0
 trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@170.101.101.131:443?security=tls&sni=blog.explorecreativejobsandenhanceyourcareerportfolio.com&fp=chrome&type=tcp#Notorgames_0
 vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@172.64.150.13:2083?security=tls&sni=site.check-looks.space&fp=edge&type=ws&path=/&host=site.check-looks.space&packetEncoding=xudp&encryption=none#Notorgames_0
+trojan://b7795ce8-3863-4292-adfc-9c0a7b847774@44tgt5.cloudflare.182682.xyz:443?security=tls&sni=uuu-3-8uuu.ccc3cosmo.top&fp=&type=tcp#Notorgames_0
 trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@216.152.155.131:443?security=tls&sni=www.nextjobopportunityandclaimyouridealrole.com&fp=&type=tcp#Notorgames_0
 trojan://8r%3C%5B9'l6hAO%238ZQi@31.57.105.39:8443?security=tls&sni=Koma-YT.PAGeS.Dev&fp=&type=tcp#Notorgames_0
 vless://55bd4521-3f45-4749-9855-6f37d0140984@196.242.3.52:443?security=reality&sni=da1c91t.es2.hopnode.icu&fp=firefox&pbk=DvIWL_JHH5bv-kBzbR9S6J64hzTmYDg78FsxklNqJlQ&sid=495b02e4ce9bacd3&type=tcp&flow=xtls-rprx-vision&packetEncoding=xudp&encryption=none#Notorgames_0
@@ -491,7 +493,6 @@ trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@167.88.61.85:443?security=tls&sni=reso
 trojan://af4dc66a-ec88-4057-9e46-777b584577f7@br.mjt001.com:443?security=tls&fp=&type=tcp#Notorgames_0
 trojan://80e94af6-e42a-4dbc-8f4b-c5f99bf97d3d@jp1.sanfen001.pics:443?security=tls&fp=&type=tcp#Notorgames_0
 trojan://36d9d131-6319-4758-b4ce-3011f0afc72a@hkt.iamnotagoodman.com:443?security=tls&fp=&type=tcp#Notorgames_0
-trojan://Tn9ytcFXsOnbUsJYKJ@193.8.124.72:443?security=tls&sni=de-2.tr202605.com&fp=&type=tcp#Notorgames_0
 trojan://dba20dcb635e430fa4d3bfc303a149d2@blog.findlocaljobnetworkandbuildcommunityconnections.com:443?security=tls&fp=&type=tcp#Notorgames_0
 trojan://AG4yPUSazj57DBFnKG@de-2.tr202604.com:443?security=tls&sni=de-2.tr202604.com&fp=&type=tcp#Notorgames_0
 trojan://1667f8c9-4b0b-44e9-95f6-a7f1fe6a27ed@sg06.170203.xyz:443?security=tls&fp=&type=tcp#Notorgames_0
@@ -682,7 +683,6 @@ vless://fa8bf33c-5684-499d-a793-83cadaa213c5@172.67.226.201:443?security=tls&sni
 vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@104.24.9.103:2083?security=tls&sni=site.check-looks.space&fp=qq&type=ws&path=/&host=site.check-looks.space&packetEncoding=xudp&encryption=none#Notorgames_0
 vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@172.64.150.13:2083?security=tls&sni=site.check-looks.space&fp=&type=ws&path=/&host=site.check-looks.space&packetEncoding=xudp&encryption=none#Notorgames_0
 vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@717252g.nl8.h1clayd.click:443?security=reality&sni=717252g.nl8.h1clayd.click&fp=chrome&pbk=PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU&sid=d3bd772514c87d28&type=grpc&serviceName=204adda7e3da&packetEncoding=xudp&encryption=none#Notorgames_0
-vless://9c26c094-b48e-4be7-9c91-f960daace09a@144.31.171.12:443?security=tls&sni=pl2.omgcloud.ru&fp=chrome&type=grpc&packetEncoding=xudp&encryption=none#Notorgames_0
 vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@172.64.150.13:2083?security=tls&sni=site.check-looks.space&fp=safari&type=ws&path=/&host=site.check-looks.space&packetEncoding=xudp&encryption=none#Notorgames_0
 vless://a521e547-0a42-48cd-96df-1d366585e303@r7.w-9.de5.net:443?security=tls&sni=r7.w-9.de5.net&fp=chrome&type=xhttp&path=/wlZvv5P7CTbrV2osXoG&host=r7.w-9.de5.net&mode=auto&packetEncoding=xudp&encryption=none#Notorgames_0
 trojan://4c1511d220e1437b234fa40571c43810@tyy129.magiclampcloud.com:59443?security=tls&sni=tyy129.magiclampcloud.com&fp=&type=tcp#Notorgames_0
